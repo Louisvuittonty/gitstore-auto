@@ -2342,25 +2342,25 @@
   },
   "https://github.com/apache/maka/releases/download/nightly-previous/Maka-nightly-ios-arm64.ipa": {
    "bundle": "org.apache.maka.ios",
-   "date": "2026-12-06T08:57:28Z",
+   "date": "2026-12-06T11:10:35Z",
    "minOS": "15.0",
    "name": "Maka",
    "stamp": [
-    28927446,
-    "2026-12-06T08:57:28Z",
-    "2026-12-06T08:57:16Z"
+    28927308,
+    "2026-12-06T11:10:35Z",
+    "2026-12-06T11:10:25Z"
    ],
    "version": "0.3.0"
   },
   "https://github.com/apache/maka/releases/download/nightly/Maka-nightly-ios-arm64.ipa": {
    "bundle": "org.apache.maka.ios",
-   "date": "2026-12-06T08:57:47Z",
+   "date": "2026-12-06T11:10:50Z",
    "minOS": "15.0",
    "name": "Maka",
    "stamp": [
-    28927308,
-    "2026-12-06T08:57:47Z",
-    "2026-12-06T08:57:34Z"
+    28950576,
+    "2026-12-06T11:10:50Z",
+    "2026-12-06T11:10:40Z"
    ],
    "version": "0.3.0"
   },
@@ -4632,6 +4632,18 @@
    ],
    "version": "0.4.2"
   },
+  "https://github.com/sqlpxc/airhand/releases/download/v0.4.2/Airhand_0.4.2_ios-unsigned.ipa": {
+   "bundle": "app.airhand.ios",
+   "date": "2026-12-06T11:03:08Z",
+   "minOS": "17.0",
+   "name": "Airhand",
+   "stamp": [
+    7137739,
+    "2026-12-06T11:03:08Z",
+    "2026-12-06T11:03:06Z"
+   ],
+   "version": "0.4.2"
+  },
   "https://github.com/sunweike/VisionMPV/releases/download/mobile-v1.38.13/VisionMPV-iOS-arm64-v1.38.13-unsigned.ipa": {
    "bundle": "com.visionmpv.visionMpvMobile",
    "date": "2026-12-04T20:07:01Z",
@@ -6014,13 +6026,13 @@
   },
   "https://github.com/zxsos/HGhubX/releases/download/test-pre/HGhubX_3.5.4_ios.ipa": {
    "bundle": "com.hghubx.app",
-   "date": "2026-12-06T09:29:14Z",
+   "date": "2026-12-06T11:13:45Z",
    "minOS": "15.0",
    "name": "HGhubX",
    "stamp": [
-    6115101,
+    6172043,
     "2026-12-05T09:10:12Z",
-    "2026-12-06T09:29:14Z"
+    "2026-12-06T11:13:45Z"
    ],
    "version": "3.5.4"
   },

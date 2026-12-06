@@ -191,10 +191,10 @@
    "versions": [
     {
      "version": "0.4.2",
-     "date": "2026-12-04T08:55:42Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/sqlpxc/airhand/releases/download/v0.4.2-rc.7/Airhand_0.4.2-rc.7_ios-unsigned.ipa",
-     "size": 7137912,
-     "localizedDescription": "Airhand 0.4.2（v0.4.2-rc.7）",
+     "date": "2026-12-06T11:03:08Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/sqlpxc/airhand/releases/download/v0.4.2/Airhand_0.4.2_ios-unsigned.ipa",
+     "size": 7137739,
+     "localizedDescription": "Airhand 0.4.2（v0.4.2）",
      "minOSVersion": "17.0"
     },
     {
@@ -1911,9 +1911,9 @@
    "versions": [
     {
      "version": "3.5.4",
-     "date": "2026-12-06T09:29:14Z",
+     "date": "2026-12-06T11:13:45Z",
      "downloadURL": "https://gh-proxy.com/https://github.com/zxsos/HGhubX/releases/download/test-pre/HGhubX_3.5.4_ios.ipa",
-     "size": 6115101,
+     "size": 6172043,
      "localizedDescription": "HGhubX 3.5.4（test-pre）",
      "minOSVersion": "15.0"
     },
@@ -2683,9 +2683,9 @@
    "versions": [
     {
      "version": "0.3.0",
-     "date": "2026-12-06T08:57:47Z",
+     "date": "2026-12-06T11:10:50Z",
      "downloadURL": "https://gh-proxy.com/https://github.com/apache/maka/releases/download/nightly/Maka-nightly-ios-arm64.ipa",
-     "size": 28927308,
+     "size": 28950576,
      "localizedDescription": "Maka 0.3.0（nightly）",
      "minOSVersion": "15.0"
     }
