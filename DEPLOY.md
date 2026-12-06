@@ -10,6 +10,10 @@
 2. 进入仓库 **Settings → Pages → Build and deployment**，把 **Source** 设为 **GitHub Actions**，不是 **Deploy from a branch**。无需新建个人访问令牌（PAT）或 Secrets，也不要把凭据贴到聊天里。
 3. 进入 **Actions → 更新软件源并发布到 Pages → Run workflow**，选默认分支（通常是 `main`）并运行。首次成功后，即使快照没有变化，也会发布。
 
+## 手动补充项目
+
+原站目录未收录、但公开 GitHub Releases 提供 `.ipa` 的项目，可以添加到仓库根目录的 `extra_repos.json`。每条填写 `owner` 和 `repo`，可选填 `description`、`category` 和 HTTPS `iconURL`。定时更新会同时检查这些项目；原站后来收录同一仓库时不会重复添加。
+
 ## 订阅与排查
 
 以用户 `user`、仓库 `gitstore-auto` 为例，把用户名和仓库名换成自己的，路径不含 `/site/`：

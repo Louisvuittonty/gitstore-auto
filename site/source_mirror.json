@@ -2839,6 +2839,44 @@
    "screenshots": []
   },
   {
+   "bundleIdentifier": "com.mori.downloader",
+   "name": "Mori",
+   "developerName": "coflyn",
+   "description": "开源媒体下载工具，提供 iOS、Android 应用和命令行客户端。",
+   "iconURL": "https://raw.githubusercontent.com/coflyn/Mori/v4.8.0/ios/App/App/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png",
+   "category": "Utilities",
+   "tintColor": "#8E8E93",
+   "versions": [
+    {
+     "version": "4.8.0",
+     "date": "2026-12-04T23:24:59Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/coflyn/Mori/releases/download/v4.8.0/Mori-v4.8.0-iOS-Unsigned.ipa",
+     "size": 2289238,
+     "localizedDescription": "Mori 4.8.0（v4.8.0）",
+     "minOSVersion": "14.0"
+    },
+    {
+     "version": "4.7.0",
+     "date": "2026-11-28T23:55:44Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/coflyn/Mori/releases/download/v4.7.0/Mori-v4.7.0-iOS-Unsigned.ipa",
+     "size": 2257092,
+     "localizedDescription": "Mori 4.7.0（v4.7.0）",
+     "minOSVersion": "14.0"
+    },
+    {
+     "version": "4.6.1",
+     "date": "2026-11-20T23:44:31Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/coflyn/Mori/releases/download/v4.6.1/Mori-v4.6.1-iOS-Unsigned.ipa",
+     "size": 2214932,
+     "localizedDescription": "Mori 4.6.1（v4.6.1）",
+     "minOSVersion": "14.0"
+    }
+   ],
+   "subtitle": "coflyn · 3 个版本",
+   "localizedDescription": "开源媒体下载工具，提供 iOS、Android 应用和命令行客户端。",
+   "screenshots": []
+  },
+  {
    "bundleIdentifier": "com.jiajia2222.moumusic.ios",
    "name": "Moumusic",
    "developerName": "jiajia2222",

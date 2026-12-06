@@ -77,6 +77,33 @@ class UpdateTest(unittest.TestCase):
         self.assertEqual(direct, self.base)
         self.assertFalse((self.root / 'state.json').exists())
 
+    def test_extra_repo_is_updated_even_if_absent_from_catalog(self):
+        extra_repo = 'OwnerC/RepoC'
+        icon = 'https://example.com/icon.png'
+        extras = [{**row(extra_repo), 'iconURL': icon}]
+        (self.root / 'extra_repos.json').write_text(json.dumps(extras), encoding='utf-8')
+        with patch.object(update.upstream, 'fetch_catalog', return_value=[row(self.a), row(self.b)]), \
+             patch.object(update.upstream, 'fetch_versions', return_value=[asset(extra_repo, 'v4')]) as listing, \
+             patch.object(update.ipa_metadata, 'read_info', return_value={
+                 'CFBundleIdentifier': 'com.test.c', 'CFBundleDisplayName': 'New App',
+                 'CFBundleShortVersionString': '4', 'MinimumOSVersion': '14.0'}):
+            direct, mirror = update.sync(self.site, repos=[extra_repo.lower()])
+        listing.assert_called_once_with('OwnerC', 'RepoC')
+        app = next(a for a in direct['apps'] if a['bundleIdentifier'] == 'com.test.c')
+        self.assertEqual(app['iconURL'], icon)
+        self.assertEqual(app['versions'][0]['version'], '4')
+        self.assertEqual([a for a in direct['apps'] if a is not app], self.base['apps'])
+        self.assertEqual(mirror, update.mirror_feed(direct, self.old_mirror))
+
+    def test_extra_repo_is_not_duplicated_when_upstream_adds_it(self):
+        path = self.root / 'extra_repos.json'
+        path.write_text(json.dumps([{'owner': 'ownera', 'repo': 'repoa', 'category': 'media'}]), encoding='utf-8')
+        with patch.object(update.upstream, 'fetch_catalog', return_value=[row(self.a), row(self.b)]):
+            rows = update.catalog_with_extras(path)
+        self.assertEqual([update.key_for_row(r) for r in rows], [self.a.lower(), self.b.lower()])
+        self.assertEqual(rows[0]['category'], 'media')
+        self.assertEqual(rows[0]['ownerUid'], 1)
+
     def test_origin_validation(self):
         known = asset(self.a, 'v4')['url']
         self.assertEqual(update.repo_key(known), self.a.lower())

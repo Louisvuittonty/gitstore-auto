@@ -2712,6 +2712,42 @@
    ],
    "version": "2.9.0"
   },
+  "https://github.com/coflyn/Mori/releases/download/v4.6.1/Mori-v4.6.1-iOS-Unsigned.ipa": {
+   "bundle": "com.mori.downloader",
+   "date": "2026-11-20T23:44:31Z",
+   "minOS": "14.0",
+   "name": "Mori",
+   "stamp": [
+    2214932,
+    "2026-11-20T23:42:35Z",
+    "2026-11-20T23:44:31Z"
+   ],
+   "version": "4.6.1"
+  },
+  "https://github.com/coflyn/Mori/releases/download/v4.7.0/Mori-v4.7.0-iOS-Unsigned.ipa": {
+   "bundle": "com.mori.downloader",
+   "date": "2026-11-28T23:55:44Z",
+   "minOS": "14.0",
+   "name": "Mori",
+   "stamp": [
+    2257092,
+    "2026-11-28T23:53:24Z",
+    "2026-11-28T23:55:44Z"
+   ],
+   "version": "4.7.0"
+  },
+  "https://github.com/coflyn/Mori/releases/download/v4.8.0/Mori-v4.8.0-iOS-Unsigned.ipa": {
+   "bundle": "com.mori.downloader",
+   "date": "2026-12-04T23:24:59Z",
+   "minOS": "14.0",
+   "name": "Mori",
+   "stamp": [
+    2289238,
+    "2026-12-04T23:22:24Z",
+    "2026-12-04T23:24:59Z"
+   ],
+   "version": "4.8.0"
+  },
   "https://github.com/czy0729/Bangumi/releases/download/8.42.3/bangumi_v8.42.2.ipa": {
    "bundle": "tv.bangumi.czy0729",
    "date": "2026-11-22T17:22:01Z",

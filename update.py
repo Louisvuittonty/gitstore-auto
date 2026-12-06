@@ -55,7 +55,40 @@ def key_for_row(row):
     return f"{row['owner']}/{row['repo']}".lower()
 
 
+def catalog_with_extras(path):
+    rows = upstream.fetch_catalog()
+    if not rows:
+        raise ValueError('the iOS catalog is empty; no source was changed')
+    if not path.exists():
+        return rows
+    extras = json.loads(path.read_text(encoding='utf-8'))
+    if not isinstance(extras, list):
+        raise ValueError(f'{path.name}: expected a list of repositories')
+    by_key = {key_for_row(row): row for row in rows}
+    seen = set()
+    for i, row in enumerate(extras, 1):
+        where = f'{path.name}: entry {i}'
+        if not isinstance(row, dict) or not upstream._valid_repo(row.get('owner'), row.get('repo')):
+            raise ValueError(f'{where}: invalid GitHub owner or repository')
+        for field in ('description', 'category', 'iconURL'):
+            if field in row and not isinstance(row[field], str):
+                raise ValueError(f'{where}: expected a string for {field}')
+        if 'iconURL' in row:
+            image = urlsplit(row['iconURL'])
+            if image.scheme != 'https' or not image.hostname or image.username is not None:
+                raise ValueError(f'{where}: iconURL must be a public HTTPS URL')
+        key = key_for_row(row)
+        if key in seen:
+            raise ValueError(f'{where}: duplicate extra repository')
+        seen.add(key)
+        # Only query a project once if the upstream catalog later lists it too.
+        by_key[key] = {**by_key.get(key, {}), **row}
+    return list(by_key.values())
+
+
 def icon_for(row):
+    if row.get('iconURL'):
+        return row['iconURL']
     uid = row.get('ownerUid')
     if uid and str(uid).isdigit():
         avatar = f'https://cdn.jsdelivr.net/gh/in-face/github_imgs@main/avatars/avatar-{uid}.webp'
@@ -238,15 +271,13 @@ def sync(site, *, dry_run=False, repos=(), jobs=8):
     old = read_feed(direct_path)
     old_mirror = read_feed(mirror_path, mirrored=True)
     cache = read_cache(state_path)
-    rows = upstream.fetch_catalog()
+    rows = catalog_with_extras(site.parent / 'extra_repos.json')
     if repos:
         requested = {r.lower() for r in repos}
         rows = [r for r in rows if key_for_row(r) in requested]
         missing = requested - {key_for_row(r) for r in rows}
         if missing:
-            raise ValueError('requested repo was not present in the iOS catalog')
-    if not rows:
-        raise ValueError('the iOS catalog is empty; no source was changed')
+            raise ValueError('requested repo was not present in the iOS catalog or extra_repos.json')
     by_url = baseline_index(old)
     ok = []
     failures = []

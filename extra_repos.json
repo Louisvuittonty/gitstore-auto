@@ -1,0 +1,10 @@
+[
+  {
+    "owner": "coflyn",
+    "repo": "Mori",
+    "ownerUid": 153605562,
+    "description": "开源媒体下载工具，提供 iOS、Android 应用和命令行客户端。",
+    "category": "tool",
+    "iconURL": "https://raw.githubusercontent.com/coflyn/Mori/v4.8.0/ios/App/App/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png"
+  }
+]
