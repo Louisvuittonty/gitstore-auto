@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GitHub Store iOS · 全能签软件源</title>
+<style>
+:root { color-scheme: light dark; font: 16px/1.6 system-ui, sans-serif; }
+body { margin: min(8vw, 3rem) auto; padding: 0 1rem; max-width: 38rem; }
+h1 { line-height: 1.25; }
+section { border: 1px solid #8885; border-radius: 0.9rem; margin: 1rem 0; padding: 1rem; }
+section h2 { margin: 0 0 0.4rem; font-size: 1.1rem; }
+.links { display: flex; align-items: center; flex-wrap: wrap; gap: 0.8rem; }
+button { font: inherit; padding: 0.25em 0.8em; cursor: pointer; }
+a { overflow-wrap: anywhere; }
+</style>
+<main>
+<h1>GitHub Store iOS 软件源</h1>
+<p>从下面复制一个源地址，粘贴到「全能签 → 添加软件源」。以后在全能签里刷新即可读取已同步的版本。</p>
+<section>
+<h2>GitHub 直连</h2>
+<div class="links"><a href="source.json">source.json</a><button hidden>复制地址</button></div>
+</section>
+<section>
+<h2>镜像加速</h2>
+<div class="links"><a href="source_mirror.json">source_mirror.json</a><button hidden>复制地址</button></div>
+</section>
+<p role="status" id="status"></p>
+<p><a href="https://git.hiwiki.org/zh-CN/platform/ios">原始项目目录</a>。两份清单内容相同，区别是 IPA 下载路线；安装包由各项目发布。</p>
+</main>
+<script>
+const status = document.getElementById('status');
+for (const box of document.querySelectorAll('.links')) {
+  const a = box.querySelector('a');
+  a.textContent = a.href;
+  const button = box.querySelector('button');
+  if (!navigator.clipboard) continue;
+  button.hidden = false;
+  button.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(a.href);
+      status.textContent = '已复制，可以粘贴到全能签。';
+    } catch {
+      status.textContent = '复制失败，请长按链接复制地址。';
+    }
+  });
+}
+</script>
+</html>
