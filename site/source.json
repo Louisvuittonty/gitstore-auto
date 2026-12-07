@@ -16,6 +16,14 @@
    "tintColor": "#8E8E93",
    "versions": [
     {
+     "version": "5.2.0",
+     "date": "2026-12-06T23:51:18Z",
+     "downloadURL": "https://github.com/YDERO3452/iOS-ADb/releases/download/v5.2.0/AdbToolkit-5.2.0-unsigned.ipa",
+     "size": 16198892,
+     "localizedDescription": "Adb Toolkit 5.2.0（v5.2.0）",
+     "minOSVersion": "17.0"
+    },
+    {
      "version": "5.0.96",
      "date": "2026-12-05T12:18:47Z",
      "downloadURL": "https://github.com/YDERO3452/iOS-ADb/releases/download/v5.0.96/AdbToolkit-5.0.96-unsigned.ipa",
@@ -24,7 +32,7 @@
      "localizedDescription": "Adb Toolkit 5.0.96（v5.0.96）"
     }
    ],
-   "subtitle": "YDERO3452 · 1 个版本",
+   "subtitle": "YDERO3452 · 2 个版本",
    "localizedDescription": "iOS-ADb 是一款 iOS 17 起的 Swift 应用，用无线 ADB 与 scrcpy 镜像让 iPhone 直接控制安卓设备。",
    "screenshots": []
   },
@@ -478,28 +486,28 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "1.8.2",
+     "date": "2026-12-06T17:02:17Z",
+     "downloadURL": "https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.8.2/ApexDrama-1.8.2_ios_unsigned.ipa",
+     "size": 20733516,
+     "localizedDescription": "Apexduanju 1.8.2（v1.8.2）",
+     "minOSVersion": "15.0"
+    },
+    {
+     "version": "1.8.1",
+     "date": "2026-12-06T14:05:29Z",
+     "downloadURL": "https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.8.1/ApexDrama-1.8.1_ios_unsigned.ipa",
+     "size": 20730997,
+     "localizedDescription": "Apexduanju 1.8.1（v1.8.1）",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "1.8.0",
      "date": "2026-12-05T12:25:30Z",
      "downloadURL": "https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.8.0/ApexDrama-1.8.0_ios_unsigned.ipa",
      "size": 20687358,
      "localizedDescription": "Apexduanju 1.8.0（v1.8.0）",
      "minOSVersion": "15.0"
-    },
-    {
-     "version": "1.7.5",
-     "date": "2026-12-04T16:32:46Z",
-     "downloadURL": "https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.7.5/ApexDrama-1.7.5_ios_unsigned.ipa",
-     "size": 20569916,
-     "localizedDescription": "Apexduanju 1.7.5（v1.7.5）",
-     "minOSVersion": "15.0"
-    },
-    {
-     "version": "1.7.4",
-     "date": "2026-12-03T03:35:30Z",
-     "downloadURL": "https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.7.4/ApexDrama-1.7.4_ios_unsigned.ipa",
-     "size": 20544015,
-     "minOSVersion": "15.0",
-     "localizedDescription": "Apexduanju 1.7.4（v1.7.4）"
     }
    ],
    "subtitle": "Sxuan-Coder · 3 个版本",
@@ -813,10 +821,10 @@
    "versions": [
     {
      "version": "1.3.2",
-     "date": "2026-12-06T05:46:56Z",
-     "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.2%2B6/BiliSail-1.3.2%2B6-ios-arm64-unsigned.ipa",
-     "size": 48635008,
-     "localizedDescription": "BiliSail 1.3.2（v1.3.2+6）",
+     "date": "2026-12-06T15:24:30Z",
+     "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.2%2B7/BiliSail-1.3.2%2B7-ios-arm64-unsigned.ipa",
+     "size": 48670926,
+     "localizedDescription": "BiliSail 1.3.2（v1.3.2+7）",
      "minOSVersion": "15.0"
     }
    ],
@@ -1334,6 +1342,14 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "2.1.1",
+     "date": "2026-12-06T18:53:40Z",
+     "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.1.1/DouDuo-2.1.1-unsigned.ipa",
+     "size": 22110375,
+     "localizedDescription": "DouDuo 2.1.1（v2.1.1）",
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "2.1.0",
      "date": "2026-12-05T20:20:10Z",
      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.1.0/DouDuo-2.1.0-unsigned.ipa",
@@ -1347,14 +1363,6 @@
      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.9/DouDuo-2.0.9-unsigned.ipa",
      "size": 22084386,
      "localizedDescription": "DouDuo 2.0.9（v2.0.9）",
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "2.0.8",
-     "date": "2026-12-03T17:05:00Z",
-     "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.8/DouDuo-2.0.8-unsigned.ipa",
-     "size": 22076053,
-     "localizedDescription": "DouDuo 2.0.8（v2.0.8）",
      "minOSVersion": "26.0"
     }
    ],
@@ -1623,11 +1631,11 @@
    "versions": [
     {
      "version": "0.2.33",
-     "date": "2026-12-03T12:24:57Z",
-     "downloadURL": "https://github.com/Lingyan000/fluxdo/releases/download/v0.2.33-beta.0/fluxdo-unsigned.ipa",
-     "size": 48785878,
-     "minOSVersion": "15.0",
-     "localizedDescription": "FluxDO 0.2.33（v0.2.33-beta.0）"
+     "date": "2026-12-06T11:35:02Z",
+     "downloadURL": "https://github.com/Lingyan000/fluxdo/releases/download/v0.2.33-beta.1/fluxdo-unsigned.ipa",
+     "size": 48853772,
+     "localizedDescription": "FluxDO 0.2.33（v0.2.33-beta.1）",
+     "minOSVersion": "15.0"
     },
     {
      "version": "0.2.32",
@@ -1720,6 +1728,14 @@
    "tintColor": "#8E8E93",
    "versions": [
     {
+     "version": "3.13.0",
+     "date": "2026-12-06T12:40:59Z",
+     "downloadURL": "https://github.com/opengeos/GeoLibre/releases/download/v3.13.0/GeoLibre_3.13.0_ios_app-store.ipa",
+     "size": 52809237,
+     "localizedDescription": "GeoLibre 3.13.0（v3.13.0）",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "3.12.0",
      "date": "2026-12-01T23:53:37Z",
      "downloadURL": "https://github.com/opengeos/GeoLibre/releases/download/v3.12.0/GeoLibre_3.12.0_ios_app-store.ipa",
@@ -1734,14 +1750,6 @@
      "size": 51695178,
      "localizedDescription": "GeoLibre 3.11.0（v3.11.0）",
      "minOSVersion": "15.0"
-    },
-    {
-     "version": "3.10.1",
-     "date": "2026-11-25T19:01:55Z",
-     "downloadURL": "https://github.com/opengeos/GeoLibre/releases/download/v3.10.1/GeoLibre_3.10.1_ios_app-store.ipa",
-     "size": 51443672,
-     "minOSVersion": "15.0",
-     "localizedDescription": "GeoLibre 3.10.1（v3.10.1）"
     }
    ],
    "subtitle": "opengeos · 3 个版本",
@@ -1910,28 +1918,28 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "3.5.7",
+     "date": "2026-12-06T17:36:13Z",
+     "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.5.7/HGhubX_3.5.7_ios.ipa",
+     "size": 6253778,
+     "localizedDescription": "HGhubX 3.5.7（v3.5.7）",
+     "minOSVersion": "15.0"
+    },
+    {
+     "version": "3.5.5",
+     "date": "2026-12-06T14:33:25Z",
+     "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.5.5/HGhubX_3.5.5_ios.ipa",
+     "size": 6202419,
+     "localizedDescription": "HGhubX 3.5.5（v3.5.5）",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "3.5.4",
      "date": "2026-12-06T11:13:45Z",
      "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/test-pre/HGhubX_3.5.4_ios.ipa",
      "size": 6172043,
      "localizedDescription": "HGhubX 3.5.4（test-pre）",
      "minOSVersion": "15.0"
-    },
-    {
-     "version": "3.5.3",
-     "date": "2026-12-06T06:48:32Z",
-     "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.5.3/HGhubX_3.5.3_ios.ipa",
-     "size": 6108530,
-     "localizedDescription": "HGhubX 3.5.3（v3.5.3）",
-     "minOSVersion": "15.0"
-    },
-    {
-     "version": "3.5.1",
-     "date": "2026-12-06T04:35:49Z",
-     "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.5.1/HGhubX_3.5.1_ios.ipa",
-     "size": 6103987,
-     "minOSVersion": "15.0",
-     "localizedDescription": "HGhubX 3.5.1（v3.5.1）"
     }
    ],
    "subtitle": "zxsos · 3 个版本",
@@ -2258,6 +2266,14 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "1.0.15.0",
+     "date": "2026-12-06T12:15:48Z",
+     "downloadURL": "https://github.com/feyakit/iDuanJu/releases/download/v1.0.15.0-android/iDuanJu-1.0.15.0-unsigned.ipa",
+     "size": 60644614,
+     "localizedDescription": "i短剧 1.0.15.0（v1.0.15.0-android）",
+     "minOSVersion": "16.0"
+    },
+    {
      "version": "1.0.13.1",
      "date": "2026-12-06T06:34:30Z",
      "downloadURL": "https://github.com/feyakit/iDuanJu/releases/download/v1.0.13.1-android/iDuanJu-1.0.13.1-unsigned.ipa",
@@ -2272,14 +2288,6 @@
      "size": 60536225,
      "minOSVersion": "16.0",
      "localizedDescription": "i短剧 1.0.13.0（v1.0.13.0-android）"
-    },
-    {
-     "version": "1.0.12.0",
-     "date": "2026-12-04T02:37:53Z",
-     "downloadURL": "https://github.com/feyakit/iDuanJu/releases/download/v1.0.12.0-android/iDuanJu-1.0.12.0-unsigned.ipa",
-     "size": 60253764,
-     "minOSVersion": "16.0",
-     "localizedDescription": "i短剧 1.0.12.0（v1.0.12.0-android）"
     }
    ],
    "subtitle": "feyakit · 3 个版本",
@@ -2348,6 +2356,14 @@
    "tintColor": "#8E8E93",
    "versions": [
     {
+     "version": "2.4.8",
+     "date": "2026-12-06T14:02:10Z",
+     "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.8/Kazumi_ios_2.4.8_no_sign.ipa",
+     "size": 30473508,
+     "localizedDescription": "Kazumi 2.4.8（2.4.8）",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "2.4.7",
      "date": "2026-11-26T05:31:42Z",
      "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.7/Kazumi_ios_2.4.7_no_sign.ipa",
@@ -2362,14 +2378,6 @@
      "size": 30369553,
      "minOSVersion": "15.0",
      "localizedDescription": "Kazumi 2.4.6（2.4.6）"
-    },
-    {
-     "version": "2.4.5",
-     "date": "2026-11-21T05:56:21Z",
-     "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.5/Kazumi_ios_2.4.5_no_sign.ipa",
-     "size": 30370674,
-     "minOSVersion": "15.0",
-     "localizedDescription": "Kazumi 2.4.5（2.4.5）"
     }
    ],
    "subtitle": "Predidit · 3 个版本",
@@ -2462,6 +2470,14 @@
    "tintColor": "#8E8E93",
    "versions": [
     {
+     "version": "2.6.1",
+     "date": "2026-12-06T15:15:33Z",
+     "downloadURL": "https://github.com/Kototoro-app/Kototoro/releases/download/v2.6.1/Kototoro-2.6.1-ios-release-unsigned.ipa",
+     "size": 101538558,
+     "localizedDescription": "Kototoro 2.6.1（v2.6.1）",
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "2.6.0",
      "date": "2026-12-05T19:14:07Z",
      "downloadURL": "https://github.com/Kototoro-app/Kototoro/releases/download/v2.6.0/Kototoro-2.6.0-ios-release-unsigned.ipa",
@@ -2475,14 +2491,6 @@
      "downloadURL": "https://github.com/Kototoro-app/Kototoro/releases/download/v2.5.10/Kototoro-2.5.10-ios-release-unsigned.ipa",
      "size": 100568127,
      "localizedDescription": "Kototoro 2.5.10（v2.5.10）",
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "2.5.9",
-     "date": "2026-12-02T16:37:41Z",
-     "downloadURL": "https://github.com/Kototoro-app/Kototoro/releases/download/v2.5.9/Kototoro-2.5.9-ios-release-unsigned.ipa",
-     "size": 100568941,
-     "localizedDescription": "Kototoro 2.5.9（v2.5.9）",
      "minOSVersion": "26.0"
     }
    ],
@@ -2530,27 +2538,27 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "1.0.66",
+     "date": "2026-12-06T15:00:56Z",
+     "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.66/LiLite-1.0.66-unsigned.ipa",
+     "size": 35999434,
+     "localizedDescription": "LiLite 1.0.66（v1.0.66）",
+     "minOSVersion": "17.0"
+    },
+    {
+     "version": "1.0.65",
+     "date": "2026-12-06T12:17:38Z",
+     "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.65/LiLite-1.0.65-unsigned.ipa",
+     "size": 35969973,
+     "localizedDescription": "LiLite 1.0.65（v1.0.65）",
+     "minOSVersion": "17.0"
+    },
+    {
      "version": "1.0.64",
      "date": "2026-12-06T04:49:53Z",
      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.64/LiLite-1.0.64-unsigned.ipa",
      "size": 35911770,
      "localizedDescription": "LiLite 1.0.64（v1.0.64）",
-     "minOSVersion": "17.0"
-    },
-    {
-     "version": "1.0.63",
-     "date": "2026-12-05T11:58:51Z",
-     "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.63/LiLite-1.0.63-unsigned.ipa",
-     "size": 35833118,
-     "localizedDescription": "LiLite 1.0.63（v1.0.63）",
-     "minOSVersion": "17.0"
-    },
-    {
-     "version": "1.0.62",
-     "date": "2026-12-05T09:50:25Z",
-     "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.62/LiLite-1.0.62-unsigned.ipa",
-     "size": 35824375,
-     "localizedDescription": "LiLite 1.0.62（v1.0.62）",
      "minOSVersion": "17.0"
     }
    ],
@@ -3854,6 +3862,14 @@
    "tintColor": "#8E8E93",
    "versions": [
     {
+     "version": "2.3.1",
+     "date": "2026-12-06T16:37:59Z",
+     "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.3.1/Swift-C001APK-unsigned.ipa",
+     "size": 10563607,
+     "localizedDescription": "S001 2.3.1（v2.3.1）",
+     "minOSVersion": "26.1"
+    },
+    {
      "version": "2.3.0",
      "date": "2026-12-06T10:07:45Z",
      "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.3.0/Swift-C001APK-unsigned.ipa",
@@ -3867,14 +3883,6 @@
      "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.7/Swift-C001APK-unsigned.ipa",
      "size": 10354082,
      "localizedDescription": "S001 2.2.7（v2.2.7）",
-     "minOSVersion": "26.1"
-    },
-    {
-     "version": "2.2.5",
-     "date": "2026-12-02T20:54:48Z",
-     "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.5/Swift-C001APK-unsigned.ipa",
-     "size": 14720338,
-     "localizedDescription": "S001 2.2.5（v2.2.5）",
      "minOSVersion": "26.1"
     }
    ],
@@ -4675,6 +4683,50 @@
    "screenshots": []
   },
   {
+   "bundleIdentifier": "com.github.zly2006.zhihu.ios",
+   "name": "Zhihu++",
+   "developerName": "zly2006",
+   "description": "一款去广告、占用低、AI大模型驱动的知乎安卓第三方客户端，独创本地推荐算法，支持屏蔽词、AI屏蔽回答、沉浸式阅读、内容导出和AIGC标记。",
+   "iconURL": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fin-face%2Fgithub_imgs%40main%2Favatars%2Favatar-66198935.webp&w=160&h=160&output=png&fit=cover",
+   "category": "Utilities",
+   "tintColor": "#8E8E93",
+   "versions": [
+    {
+     "version": "0.32.1",
+     "date": "2026-12-06T22:48:51Z",
+     "downloadURL": "https://github.com/zly2006/zhihu-plus-plus/releases/download/nightly/ZhihuPlusPlus-ios-full-arm64-unsigned.ipa",
+     "size": 40737854,
+     "localizedDescription": "Zhihu++ 0.32.1（nightly）",
+     "minOSVersion": "16.0"
+    }
+   ],
+   "subtitle": "zly2006 · 1 个版本",
+   "localizedDescription": "一款去广告、占用低、AI大模型驱动的知乎安卓第三方客户端，独创本地推荐算法，支持屏蔽词、AI屏蔽回答、沉浸式阅读、内容导出和AIGC标记。",
+   "screenshots": []
+  },
+  {
+   "bundleIdentifier": "com.github.zly2006.zhihu.ios.lite",
+   "name": "Zhihu++ Lite",
+   "developerName": "zly2006",
+   "description": "一款去广告、占用低、AI大模型驱动的知乎安卓第三方客户端，独创本地推荐算法，支持屏蔽词、AI屏蔽回答、沉浸式阅读、内容导出和AIGC标记。",
+   "iconURL": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fin-face%2Fgithub_imgs%40main%2Favatars%2Favatar-66198935.webp&w=160&h=160&output=png&fit=cover",
+   "category": "Utilities",
+   "tintColor": "#8E8E93",
+   "versions": [
+    {
+     "version": "0.32.1",
+     "date": "2026-12-06T22:48:51Z",
+     "downloadURL": "https://github.com/zly2006/zhihu-plus-plus/releases/download/nightly/ZhihuPlusPlusLite-ios-lite-arm64-unsigned.ipa",
+     "size": 21563466,
+     "localizedDescription": "Zhihu++ Lite 0.32.1（nightly）",
+     "minOSVersion": "16.0"
+    }
+   ],
+   "subtitle": "zly2006 · 1 个版本",
+   "localizedDescription": "一款去广告、占用低、AI大模型驱动的知乎安卓第三方客户端，独创本地推荐算法，支持屏蔽词、AI屏蔽回答、沉浸式阅读、内容导出和AIGC标记。",
+   "screenshots": []
+  },
+  {
    "bundleIdentifier": "com.eltavine.zhihuhyperion",
    "name": "Zhihu-Hyperion",
    "developerName": "eltavine",
@@ -4702,6 +4754,28 @@
    ],
    "subtitle": "eltavine · 2 个版本",
    "localizedDescription": "Zhihu-Hyperion 是一款去广告、占用低、AI 加持的第三方知乎客户端，基于 Kotlin Multiplatform 覆盖 Android、iOS 与三大桌面平台，屏蔽推广软文与盐选内容，并用本地推荐算法把信息流主导权交还用户。",
+   "screenshots": []
+  },
+  {
+   "bundleIdentifier": "com.fqapp.fqapp",
+   "name": "什锦铺",
+   "developerName": "ch6vip",
+   "description": "什锦铺（novel-sound）是一个内容聚合 Android 客户端（也有 Windows 桌面版），Flutter UI + 进程内 Rust 核心，小说/短剧/漫剧/听书/漫画一站式、无自建服务器、无需 root。1428 stars。GPL-3.0。",
+   "iconURL": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fin-face%2Fgithub_imgs%40main%2Favatars%2Favatar-111047811.webp&w=160&h=160&output=png&fit=cover",
+   "category": "Entertainment",
+   "tintColor": "#FF2D55",
+   "versions": [
+    {
+     "version": "1.0.207",
+     "date": "2026-12-06T22:47:24Z",
+     "downloadURL": "https://github.com/ch6vip/novel-sound/releases/download/preview/fqapp-ios-v1.0.207-unsigned.ipa",
+     "size": 29817129,
+     "localizedDescription": "什锦铺 1.0.207（preview）",
+     "minOSVersion": "15.0"
+    }
+   ],
+   "subtitle": "ch6vip · 1 个版本",
+   "localizedDescription": "什锦铺（novel-sound）是一个内容聚合 Android 客户端（也有 Windows 桌面版），Flutter UI + 进程内 Rust 核心，小说/短剧/漫剧/听书/漫画一站式、无自建服务器、无需 root。1428 stars。GPL-3.0。",
    "screenshots": []
   },
   {
@@ -5534,6 +5608,14 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "1.38.15",
+     "date": "2026-12-06T14:29:13Z",
+     "downloadURL": "https://github.com/sunweike/VisionMPV/releases/download/v1.38.15/VisionMPV-iOS-arm64-v1.38.15-unsigned.ipa",
+     "size": 41269014,
+     "localizedDescription": "视界 MPV 1.38.15（v1.38.15）",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "1.38.14",
      "date": "2026-12-05T21:10:20Z",
      "downloadURL": "https://github.com/sunweike/VisionMPV/releases/download/v1.38.14/VisionMPV-tvOS-arm64-v1.38.14-b13-unsigned.ipa",
@@ -5548,14 +5630,6 @@
      "size": 40886685,
      "localizedDescription": "视界 MPV 1.38.13（mobile-v1.38.13）",
      "minOSVersion": "15.0"
-    },
-    {
-     "version": "1.0.0",
-     "date": "2026-12-04T20:02:21Z",
-     "downloadURL": "https://github.com/sunweike/VisionMPV/releases/download/tvos-v1.0.0-b7/VisionMPV-tvOS-arm64-v1.0.0-b7-unsigned.ipa",
-     "size": 25627631,
-     "localizedDescription": "视界 MPV 1.0.0（tvos-v1.0.0-b7）",
-     "minOSVersion": "17.0"
     }
    ],
    "subtitle": "sunweike · 3 个版本",
