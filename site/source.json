@@ -206,6 +206,14 @@
    "tintColor": "#8E8E93",
    "versions": [
     {
+     "version": "0.4.3",
+     "date": "2026-12-08T11:08:07Z",
+     "downloadURL": "https://github.com/sqlpxc/airhand/releases/download/v0.4.3/Airhand_0.4.3_ios-unsigned.ipa",
+     "size": 7140132,
+     "localizedDescription": "Airhand 0.4.3（v0.4.3）",
+     "minOSVersion": "17.0"
+    },
+    {
      "version": "0.4.2",
      "date": "2026-12-06T11:03:08Z",
      "downloadURL": "https://github.com/sqlpxc/airhand/releases/download/v0.4.2/Airhand_0.4.2_ios-unsigned.ipa",
@@ -222,7 +230,7 @@
      "localizedDescription": "Airhand 0.4.1（v0.4.1）"
     }
    ],
-   "subtitle": "sqlpxc · 2 个版本",
+   "subtitle": "sqlpxc · 3 个版本",
    "localizedDescription": "Airhand 是用 Rust 写的低延迟远程桌面，画面走 GPU 硬编与 QUIC，最高 120 fps，覆盖桌面、移动端与浏览器。",
    "screenshots": []
   },
@@ -553,6 +561,44 @@
    "screenshots": []
   },
   {
+   "bundleIdentifier": "com.hermesagent.ares",
+   "name": "Ares",
+   "developerName": "rusty4444",
+   "description": "Ares（原 Hermes Android）是一款安卓客户端，用于在手机或平板上通过局域网或 Tailscale 连接 Hermes Agent 会话，随时继续对话与任务。",
+   "iconURL": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fin-face%2Fgithub_imgs%40main%2Favatars%2Favatar-153153585.webp&w=160&h=160&output=png&fit=cover",
+   "category": "Productivity",
+   "tintColor": "#34C759",
+   "versions": [
+    {
+     "version": "5.2.0",
+     "date": "2026-12-08T14:00:28Z",
+     "downloadURL": "https://github.com/rusty4444/ares/releases/download/v5.2.0/Ares-5.2.0-iOS-unsigned.ipa",
+     "size": 24665966,
+     "localizedDescription": "Ares 5.2.0（v5.2.0）",
+     "minOSVersion": "15.0"
+    },
+    {
+     "version": "5.1.2",
+     "date": "2026-12-08T04:38:19Z",
+     "downloadURL": "https://github.com/rusty4444/ares/releases/download/v5.1.2/Ares-5.1.2-iOS-unsigned.ipa",
+     "size": 24274285,
+     "localizedDescription": "Ares 5.1.2（v5.1.2）",
+     "minOSVersion": "15.0"
+    },
+    {
+     "version": "5.1.0",
+     "date": "2026-12-08T01:43:18Z",
+     "downloadURL": "https://github.com/rusty4444/ares/releases/download/v5.1.0/Ares-5.1.0-iOS-unsigned.ipa",
+     "size": 24271719,
+     "localizedDescription": "Ares 5.1.0（v5.1.0）",
+     "minOSVersion": "15.0"
+    }
+   ],
+   "subtitle": "rusty4444 · 3 个版本",
+   "localizedDescription": "Ares（原 Hermes Android）是一款安卓客户端，用于在手机或平板上通过局域网或 Tailscale 连接 Hermes Agent 会话，随时继续对话与任务。",
+   "screenshots": []
+  },
+  {
    "bundleIdentifier": "com.audiobookshelf.app",
    "name": "Audiobookshelf",
    "developerName": "advplyr",
@@ -829,10 +875,10 @@
    "versions": [
     {
      "version": "1.3.2",
-     "date": "2026-12-06T15:24:30Z",
-     "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.2%2B7/BiliSail-1.3.2%2B7-ios-arm64-unsigned.ipa",
-     "size": 48670926,
-     "localizedDescription": "BiliSail 1.3.2（v1.3.2+7）",
+     "date": "2026-12-08T17:42:34Z",
+     "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.2%2B8/BiliSail-1.3.2%2B8-ios-arm64-unsigned.ipa",
+     "size": 48747300,
+     "localizedDescription": "BiliSail 1.3.2（v1.3.2+8）",
      "minOSVersion": "15.0"
     }
    ],
@@ -948,6 +994,14 @@
    "tintColor": "#8E8E93",
    "versions": [
     {
+     "version": "6.6.0",
+     "date": "2026-12-09T04:06:20Z",
+     "downloadURL": "https://github.com/cake-tech/cake_wallet/releases/download/v6.6.0/Cake_Wallet_v6.6.0.ipa",
+     "size": 182922141,
+     "localizedDescription": "Cake Wallet 6.6.0（v6.6.0）",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "6.5.4",
      "date": "2026-11-15T19:18:34Z",
      "downloadURL": "https://github.com/cake-tech/cake_wallet/releases/download/v6.5.4/Cake_Wallet_v6.5.4.ipa",
@@ -962,14 +1016,6 @@
      "size": 182203528,
      "minOSVersion": "15.0",
      "localizedDescription": "Cake Wallet 6.5.3（v6.5.3）"
-    },
-    {
-     "version": "6.5.2",
-     "date": "2026-10-31T01:08:11Z",
-     "downloadURL": "https://github.com/cake-tech/cake_wallet/releases/download/v6.5.2/Cake_Wallet_v6.5.2.ipa",
-     "size": 170573444,
-     "minOSVersion": "15.0",
-     "localizedDescription": "Cake Wallet 6.5.2（v6.5.2）"
     }
    ],
    "subtitle": "cake-tech · 3 个版本",
@@ -1350,6 +1396,14 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "2.2.0",
+     "date": "2026-12-08T08:31:47Z",
+     "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.2.0/DouDuo-2.2.0-unsigned.ipa",
+     "size": 22620807,
+     "localizedDescription": "DouDuo 2.2.0（v2.2.0）",
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "2.1.1",
      "date": "2026-12-06T18:53:40Z",
      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.1.1/DouDuo-2.1.1-unsigned.ipa",
@@ -1363,14 +1417,6 @@
      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.1.0/DouDuo-2.1.0-unsigned.ipa",
      "size": 22087393,
      "localizedDescription": "DouDuo 2.1.0（v2.1.0）",
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "2.0.9",
-     "date": "2026-12-05T16:44:39Z",
-     "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.9/DouDuo-2.0.9-unsigned.ipa",
-     "size": 22084386,
-     "localizedDescription": "DouDuo 2.0.9（v2.0.9）",
      "minOSVersion": "26.0"
     }
    ],
@@ -1524,6 +1570,14 @@
    "tintColor": "#8E8E93",
    "versions": [
     {
+     "version": "2026.12.8",
+     "date": "2026-12-08T09:01:37Z",
+     "downloadURL": "https://github.com/POf-L/Fanqie-novel-Downloader/releases/download/unsigned-v2026.12.8-841-r904/FanqieNovelDownloader-2026.12.8-841-Fanqie.Novel.Downloader.ipa",
+     "size": 8488131,
+     "localizedDescription": "Fanqie Novel Downloader 2026.12.8（unsigned-v2026.12.8-841-r904）",
+     "minOSVersion": "14.0"
+    },
+    {
      "version": "2026.11.28",
      "date": "2026-11-28T04:48:09Z",
      "downloadURL": "https://github.com/POf-L/Fanqie-novel-Downloader/releases/download/unsigned-v2026.11.28-430-r899/FanqieNovelDownloader-2026.11.28-430-Fanqie.Novel.Downloader.ipa",
@@ -1538,14 +1592,6 @@
      "size": 8305005,
      "localizedDescription": "Fanqie Novel Downloader 2026.11.27（unsigned-v2026.11.27-1244-r895）",
      "minOSVersion": "14.0"
-    },
-    {
-     "version": "2026.11.22",
-     "date": "2026-11-22T05:54:53Z",
-     "downloadURL": "https://github.com/POf-L/Fanqie-novel-Downloader/releases/download/unsigned-v2026.11.22-202-r865/FanqieNovelDownloader-2026.11.22-202-Fanqie.Novel.Downloader.ipa",
-     "size": 8242877,
-     "minOSVersion": "14.0",
-     "localizedDescription": "Fanqie Novel Downloader 2026.11.22（unsigned-v2026.11.22-202-r865）"
     }
    ],
    "subtitle": "POf-L · 3 个版本",
@@ -1926,27 +1972,27 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "3.7.0",
+     "date": "2026-12-08T18:58:15Z",
+     "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.7.0/HGhubX_3.7.0_ios.ipa",
+     "size": 6956906,
+     "localizedDescription": "HGhubX 3.7.0（v3.7.0）",
+     "minOSVersion": "15.0"
+    },
+    {
+     "version": "3.6.5",
+     "date": "2026-12-08T15:55:19Z",
+     "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/test-pre/HGhubX_3.6.5_ios.ipa",
+     "size": 6985279,
+     "localizedDescription": "HGhubX 3.6.5（test-pre）",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "3.6.4",
      "date": "2026-12-08T04:00:33Z",
      "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.6.4/HGhubX_3.6.4_ios.ipa",
      "size": 6889641,
      "localizedDescription": "HGhubX 3.6.4（v3.6.4）",
-     "minOSVersion": "15.0"
-    },
-    {
-     "version": "3.6.3",
-     "date": "2026-12-08T03:28:27Z",
-     "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/test-pre/HGhubX_3.6.3_ios.ipa",
-     "size": 6765053,
-     "localizedDescription": "HGhubX 3.6.3（test-pre）",
-     "minOSVersion": "15.0"
-    },
-    {
-     "version": "3.5.7",
-     "date": "2026-12-06T17:36:13Z",
-     "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.5.7/HGhubX_3.5.7_ios.ipa",
-     "size": 6253778,
-     "localizedDescription": "HGhubX 3.5.7（v3.5.7）",
      "minOSVersion": "15.0"
     }
    ],
@@ -2244,6 +2290,14 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "1.0.19",
+     "date": "2026-12-09T04:03:51Z",
+     "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.19-release/STV-1.0.19b20-unsigned.ipa",
+     "size": 60729074,
+     "localizedDescription": "i短剧 1.0.19（v1.0.19-release）",
+     "minOSVersion": "16.0"
+    },
+    {
      "version": "1.0.18",
      "date": "2026-12-07T08:37:50Z",
      "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.18-release/STV-1.0.18b19-unsigned.ipa",
@@ -2257,14 +2311,6 @@
      "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.17-release/STV-1.0.17b18-unsigned.ipa",
      "size": 60658759,
      "localizedDescription": "i短剧 1.0.17（v1.0.17-release）",
-     "minOSVersion": "16.0"
-    },
-    {
-     "version": "1.0.16",
-     "date": "2026-12-07T03:50:27Z",
-     "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.16-release/STV-1.0.16b17-unsigned.ipa",
-     "size": 60661994,
-     "localizedDescription": "i短剧 1.0.16（v1.0.16-release）",
      "minOSVersion": "16.0"
     }
    ],
@@ -2486,6 +2532,14 @@
    "tintColor": "#8E8E93",
    "versions": [
     {
+     "version": "2.6.3",
+     "date": "2026-12-08T17:28:47Z",
+     "downloadURL": "https://github.com/Kototoro-app/Kototoro/releases/download/v2.6.3/Kototoro-2.6.3-ios-release-unsigned.ipa",
+     "size": 101615467,
+     "localizedDescription": "Kototoro 2.6.3（v2.6.3）",
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "2.6.2",
      "date": "2026-12-07T16:27:57Z",
      "downloadURL": "https://github.com/Kototoro-app/Kototoro/releases/download/v2.6.2/Kototoro-2.6.2-ios-release-unsigned.ipa",
@@ -2499,14 +2553,6 @@
      "downloadURL": "https://github.com/Kototoro-app/Kototoro/releases/download/v2.6.1/Kototoro-2.6.1-ios-release-unsigned.ipa",
      "size": 101538558,
      "localizedDescription": "Kototoro 2.6.1（v2.6.1）",
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "2.6.0",
-     "date": "2026-12-05T19:14:07Z",
-     "downloadURL": "https://github.com/Kototoro-app/Kototoro/releases/download/v2.6.0/Kototoro-2.6.0-ios-release-unsigned.ipa",
-     "size": 101243047,
-     "localizedDescription": "Kototoro 2.6.0（v2.6.0）",
      "minOSVersion": "26.0"
     }
    ],
@@ -2707,9 +2753,9 @@
    "versions": [
     {
      "version": "0.3.0",
-     "date": "2026-12-07T19:21:12Z",
+     "date": "2026-12-09T02:38:39Z",
      "downloadURL": "https://github.com/apache/maka/releases/download/nightly/Maka-nightly-ios-arm64.ipa",
-     "size": 29204408,
+     "size": 29219616,
      "localizedDescription": "Maka 0.3.0（nightly）",
      "minOSVersion": "15.0"
     }
@@ -2872,6 +2918,14 @@
    "tintColor": "#8E8E93",
    "versions": [
     {
+     "version": "6.6.0",
+     "date": "2026-12-09T04:06:20Z",
+     "downloadURL": "https://github.com/cake-tech/cake_wallet/releases/download/v6.6.0/Monero_com_v6.6.0.ipa",
+     "size": 85188888,
+     "localizedDescription": "Monero.com 6.6.0（v6.6.0）",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "6.5.4",
      "date": "2026-11-15T19:18:34Z",
      "downloadURL": "https://github.com/cake-tech/cake_wallet/releases/download/v6.5.4/Monero_com_v6.5.4.ipa",
@@ -2886,14 +2940,6 @@
      "size": 84589672,
      "minOSVersion": "15.0",
      "localizedDescription": "Monero.com 6.5.3（v6.5.3）"
-    },
-    {
-     "version": "6.5.2",
-     "date": "2026-10-31T01:08:11Z",
-     "downloadURL": "https://github.com/cake-tech/cake_wallet/releases/download/v6.5.2/Monero_com_v6.5.2.ipa",
-     "size": 80088092,
-     "minOSVersion": "15.0",
-     "localizedDescription": "Monero.com 6.5.2（v6.5.2）"
     }
    ],
    "subtitle": "cake-tech · 3 个版本",
@@ -3024,28 +3070,28 @@
    "tintColor": "#8E8E93",
    "versions": [
     {
+     "version": "0.2.3",
+     "date": "2026-12-08T20:10:13Z",
+     "downloadURL": "https://github.com/XiaoMengXinX/MyGoolApk/releases/download/v0.2.3/mygoolapk-0.2.3-ios.ipa",
+     "size": 12674945,
+     "localizedDescription": "MyGoolApk 0.2.3（v0.2.3）",
+     "minOSVersion": "15.0"
+    },
+    {
+     "version": "0.2.2",
+     "date": "2026-12-08T16:20:26Z",
+     "downloadURL": "https://github.com/XiaoMengXinX/MyGoolApk/releases/download/v0.2.2/mygoolapk-0.2.2-ios.ipa",
+     "size": 12673515,
+     "localizedDescription": "MyGoolApk 0.2.2（v0.2.2）",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "0.2.1",
      "date": "2026-12-07T21:42:47Z",
      "downloadURL": "https://github.com/XiaoMengXinX/MyGoolApk/releases/download/v0.2.1/mygoolapk-0.2.1-ios.ipa",
      "size": 12616839,
      "localizedDescription": "MyGoolApk 0.2.1（v0.2.1）",
      "minOSVersion": "15.0"
-    },
-    {
-     "version": "0.2.0",
-     "date": "2026-12-06T01:20:46Z",
-     "downloadURL": "https://github.com/XiaoMengXinX/MyGoolApk/releases/download/v0.2.0/mygoolapk-0.2.0-ios.ipa",
-     "size": 12712361,
-     "minOSVersion": "15.0",
-     "localizedDescription": "MyGoolApk 0.2.0（v0.2.0）"
-    },
-    {
-     "version": "0.1.12",
-     "date": "2026-12-04T17:39:16Z",
-     "downloadURL": "https://github.com/XiaoMengXinX/MyGoolApk/releases/download/v0.1.12/mygoolapk-0.1.12-ios.ipa",
-     "size": 12173651,
-     "minOSVersion": "15.0",
-     "localizedDescription": "MyGoolApk 0.1.12（v0.1.12）"
     }
    ],
    "subtitle": "XiaoMengXinX · 3 个版本",
@@ -3508,6 +3554,14 @@
    "tintColor": "#8E8E93",
    "versions": [
     {
+     "version": "3.0.1",
+     "date": "2026-12-08T20:23:30Z",
+     "downloadURL": "https://github.com/ucxn/Bili.Libre.Speed/releases/download/3.0.1.5/PiliBro_ios_3.0.1%2B261209-035203.ipa",
+     "size": 33686610,
+     "localizedDescription": "PiliBro 3.0.1（3.0.1.5）",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "3.0.0",
      "date": "2026-12-07T19:04:10Z",
      "downloadURL": "https://github.com/ucxn/Bili.Libre.Speed/releases/download/3.0.0.9/PiliBro_ios_3.0.0%2B261208-015817.ipa",
@@ -3522,14 +3576,6 @@
      "size": 33603758,
      "minOSVersion": "15.0",
      "localizedDescription": "PiliBro 2.9.9（2.9.9）"
-    },
-    {
-     "version": "2.9.8",
-     "date": "2026-12-04T00:55:42Z",
-     "downloadURL": "https://github.com/ucxn/Bili.Libre.Speed/releases/download/2.9.8-test/PiliBro_ios_2.9.8%2B261204-083656.ipa",
-     "size": 33565499,
-     "minOSVersion": "15.0",
-     "localizedDescription": "PiliBro 2.9.8（2.9.8-test）"
     }
    ],
    "subtitle": "ucxn · 3 个版本",
@@ -3856,6 +3902,14 @@
    "tintColor": "#FF9500",
    "versions": [
     {
+     "version": "0.3.1",
+     "date": "2026-12-09T01:44:01Z",
+     "downloadURL": "https://github.com/wszqkzqk/PvZ-Portable/releases/download/0.3.1/pvz-portable-ios-arm64.ipa",
+     "size": 4337383,
+     "localizedDescription": "PvZ Portable 0.3.1（0.3.1）",
+     "minOSVersion": "16.4"
+    },
+    {
      "version": "0.3.0",
      "date": "2026-11-21T05:35:47Z",
      "downloadURL": "https://github.com/wszqkzqk/PvZ-Portable/releases/download/0.3.0/pvz-portable-ios-arm64.ipa",
@@ -3870,14 +3924,6 @@
      "size": 4328679,
      "minOSVersion": "16.4",
      "localizedDescription": "PvZ Portable 0.2.7（0.2.7）"
-    },
-    {
-     "version": "0.2.6",
-     "date": "2026-10-25T01:24:44Z",
-     "downloadURL": "https://github.com/wszqkzqk/PvZ-Portable/releases/download/0.2.6/pvz-portable-ios-arm64.ipa",
-     "size": 4325990,
-     "minOSVersion": "16.4",
-     "localizedDescription": "PvZ Portable 0.2.6（0.2.6）"
     }
    ],
    "subtitle": "wszqkzqk · 3 个版本",
@@ -4098,6 +4144,14 @@
    "tintColor": "#8E8E93",
    "versions": [
     {
+     "version": "1.0.2072",
+     "date": "2026-12-08T09:08:13Z",
+     "downloadURL": "https://github.com/lollipopkit/flutter_server_box/releases/download/v1.0.2072/ServerBox_v1.0.2072_NoSign.ipa",
+     "size": 53730517,
+     "localizedDescription": "ServerBox 1.0.2072（v1.0.2072）",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "1.0.2028",
      "date": "2026-12-04T09:16:20Z",
      "downloadURL": "https://github.com/lollipopkit/flutter_server_box/releases/download/v1.0.2028/ServerBox_v1.0.2028_NoSign.ipa",
@@ -4112,14 +4166,6 @@
      "size": 51047639,
      "localizedDescription": "ServerBox 1.0.2017（v1.0.2017）",
      "minOSVersion": "15.0"
-    },
-    {
-     "version": "1.0.1989",
-     "date": "2026-12-01T04:44:34Z",
-     "downloadURL": "https://github.com/lollipopkit/flutter_server_box/releases/download/v1.0.1989/ServerBox_v1.0.1989_NoSign.ipa",
-     "size": 50437895,
-     "minOSVersion": "15.0",
-     "localizedDescription": "ServerBox 1.0.1989（v1.0.1989）"
     }
    ],
    "subtitle": "lollipopkit · 3 个版本",
@@ -4686,6 +4732,22 @@
    "tintColor": "#34C759",
    "versions": [
     {
+     "version": "0.6.0",
+     "date": "2026-12-08T22:57:46Z",
+     "downloadURL": "https://github.com/debpalash/VoiceStudio/releases/download/v0.6.0/VoiceStudio-0.6.0-ios-unsigned.ipa",
+     "size": 25400488,
+     "localizedDescription": "VoiceStudio 0.6.0（v0.6.0）",
+     "minOSVersion": "17.0"
+    },
+    {
+     "version": "0.5.10",
+     "date": "2026-12-08T17:08:16Z",
+     "downloadURL": "https://github.com/debpalash/VoiceStudio/releases/download/v0.5.10/VoiceStudio-0.5.10-ios-unsigned.ipa",
+     "size": 25354419,
+     "localizedDescription": "VoiceStudio 0.5.10（v0.5.10）",
+     "minOSVersion": "17.0"
+    },
+    {
      "version": "0.5.9",
      "date": "2026-12-01T12:45:42Z",
      "downloadURL": "https://github.com/debpalash/VoiceStudio/releases/download/v0.5.9-beta.12/VoiceStudio-0.5.9-beta.12-ios-unsigned.ipa",
@@ -4694,7 +4756,7 @@
      "localizedDescription": "VoiceStudio 0.5.9（v0.5.9-beta.12）"
     }
    ],
-   "subtitle": "debpalash · 1 个版本",
+   "subtitle": "debpalash · 3 个版本",
    "localizedDescription": "一款完全本地运行的开源AI语音工作室，支持语音克隆、语音设计、视频配音、听写、转录和有声书创作，支持646种语言，是ElevenLabs的开源替代品。",
    "screenshots": []
   },
@@ -4889,9 +4951,9 @@
    "versions": [
     {
      "version": "1.0.207",
-     "date": "2026-12-06T22:47:24Z",
+     "date": "2026-12-08T16:03:19Z",
      "downloadURL": "https://github.com/ch6vip/novel-sound/releases/download/preview/fqapp-ios-v1.0.207-unsigned.ipa",
-     "size": 29817129,
+     "size": 29830075,
      "localizedDescription": "什锦铺 1.0.207（preview）",
      "minOSVersion": "15.0"
     }
@@ -5376,6 +5438,14 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "2.66",
+     "date": "2026-12-08T13:08:17Z",
+     "downloadURL": "https://github.com/lukaschan/guoapp-tvos/releases/download/tvos-v2.66/hongguojian-2.66-tvos-unsigned.ipa",
+     "size": 28043021,
+     "localizedDescription": "火龙果短剧 2.66（tvos-v2.66）",
+     "minOSVersion": "16.0"
+    },
+    {
      "version": "2.65",
      "date": "2026-12-04T05:40:40Z",
      "downloadURL": "https://github.com/lukaschan/guoapp-tvos/releases/download/tvos-v2.65/hongguojian-2.65-tvos-unsigned.ipa",
@@ -5389,14 +5459,6 @@
      "downloadURL": "https://github.com/lukaschan/guoapp-tvos/releases/download/tvos-v2.64/hongguojian-2.64-tvos-unsigned.ipa",
      "size": 27489326,
      "localizedDescription": "火龙果短剧 2.64（tvos-v2.64）",
-     "minOSVersion": "16.0"
-    },
-    {
-     "version": "2.63",
-     "date": "2026-11-28T14:26:22Z",
-     "downloadURL": "https://github.com/lukaschan/guoapp-tvos/releases/download/tvos-v2.63/hongguojian-2.63-tvos-unsigned.ipa",
-     "size": 27458483,
-     "localizedDescription": "火龙果短剧 2.63（tvos-v2.63）",
      "minOSVersion": "16.0"
     }
    ],
@@ -5474,6 +5536,14 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "1.5.6",
+     "date": "2026-12-08T10:50:24Z",
+     "downloadURL": "https://github.com/upchr/meow/releases/download/release-v1.5.6/Meow-unsigned.ipa",
+     "size": 107846525,
+     "localizedDescription": "猫窝 1.5.6（release-v1.5.6）",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "1.5.5",
      "date": "2026-12-07T08:05:55Z",
      "downloadURL": "https://github.com/upchr/meow/releases/download/release-v1.5.5/Meow-unsigned.ipa",
@@ -5488,14 +5558,6 @@
      "size": 105973507,
      "localizedDescription": "猫窝 1.5.4（release-v1.5.4）",
      "minOSVersion": "15.0"
-    },
-    {
-     "version": "1.5.3",
-     "date": "2026-12-06T03:40:27Z",
-     "downloadURL": "https://github.com/upchr/meow/releases/download/release-v1.5.3/Meow-unsigned.ipa",
-     "size": 105961888,
-     "minOSVersion": "15.0",
-     "localizedDescription": "猫窝 1.5.3（release-v1.5.3）"
     }
    ],
    "subtitle": "upchr · 3 个版本",
@@ -5565,11 +5627,11 @@
    "versions": [
     {
      "version": "1.0.0",
-     "date": "2026-12-05T09:32:20Z",
-     "downloadURL": "https://github.com/never88gone/THLRedGuo/releases/download/v1.0.0/THLRedLook-1.0.0-tvos-signed.ipa",
-     "size": 21508242,
+     "date": "2026-12-08T14:46:27Z",
+     "downloadURL": "https://github.com/never88gone/THLRedGuo/releases/download/v1.0.0/THLRedLook-1.0.0%2B263422233-ios.ipa",
+     "size": 47534877,
      "localizedDescription": "糖葫芦Haw 1.0.0（v1.0.0）",
-     "minOSVersion": "17.0"
+     "minOSVersion": "15.1"
     }
    ],
    "subtitle": "never88gone · 1 个版本",
@@ -5836,6 +5898,14 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "1.38.18",
+     "date": "2026-12-08T15:54:18Z",
+     "downloadURL": "https://github.com/sunweike/VisionMPV/releases/download/v1.38.18/VisionMPV-iOS-arm64-v1.38.18-unsigned.ipa",
+     "size": 42887768,
+     "localizedDescription": "视界 MPV 1.38.18（v1.38.18）",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "1.38.17",
      "date": "2026-12-07T15:33:46Z",
      "downloadURL": "https://github.com/sunweike/VisionMPV/releases/download/v1.38.17/VisionMPV-tvOS-arm64-v1.38.17-b19-unsigned.ipa",
@@ -5849,14 +5919,6 @@
      "downloadURL": "https://github.com/sunweike/VisionMPV/releases/download/v1.38.16/VisionMPV-iOS-arm64-v1.38.16-unsigned.ipa",
      "size": 41327697,
      "localizedDescription": "视界 MPV 1.38.16（v1.38.16）",
-     "minOSVersion": "15.0"
-    },
-    {
-     "version": "1.38.15",
-     "date": "2026-12-06T14:29:13Z",
-     "downloadURL": "https://github.com/sunweike/VisionMPV/releases/download/v1.38.15/VisionMPV-iOS-arm64-v1.38.15-unsigned.ipa",
-     "size": 41269014,
-     "localizedDescription": "视界 MPV 1.38.15（v1.38.15）",
      "minOSVersion": "15.0"
     }
    ],
@@ -5874,6 +5936,14 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "6.0",
+     "date": "2026-12-08T08:15:39Z",
+     "downloadURL": "https://github.com/whykang/ssts--Android/releases/download/v6.0/ssts-ios-6.0-unsigned.ipa",
+     "size": 8471925,
+     "localizedDescription": "随身听书 6.0（v6.0）",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "5.8.1",
      "date": "2026-11-25T02:28:55Z",
      "downloadURL": "https://github.com/whykang/ssts--Android/releases/download/v5.8/ssts-ios-5.8.1-unsigned.ipa",
@@ -5888,14 +5958,6 @@
      "size": 4292406,
      "minOSVersion": "16.0",
      "localizedDescription": "随身听书 5.7（v5.7）"
-    },
-    {
-     "version": "5.6.1",
-     "date": "2026-11-06T13:04:14Z",
-     "downloadURL": "https://github.com/whykang/ssts--Android/releases/download/v5.6/ssts-ios-5.6.1-unsigned.ipa",
-     "size": 4258885,
-     "minOSVersion": "16.0",
-     "localizedDescription": "随身听书 5.6.1（v5.6）"
     }
    ],
    "subtitle": "whykang · 3 个版本",
