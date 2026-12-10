@@ -192,6 +192,30 @@
    ],
    "version": "1.11.12"
   },
+  "https://github.com/AimesSoft/NipaPlay-Reload/releases/download/v1.11.13/NipaPlay-1.11.13-tvOS-arm64-sideload.ipa": {
+   "bundle": "com.aimessoft.nipaplay.tvos",
+   "date": "2026-12-10T06:23:03Z",
+   "minOS": "15.0",
+   "name": "NipaPlay",
+   "stamp": [
+    55729856,
+    "2026-12-10T06:20:59Z",
+    "2026-12-10T06:23:03Z"
+   ],
+   "version": "1.11.13"
+  },
+  "https://github.com/AimesSoft/NipaPlay-Reload/releases/download/v1.11.13/NipaPlay_1.11.13_iOS_arm64.ipa": {
+   "bundle": "com.aimessoft.nipaplay",
+   "date": "2026-12-10T06:21:19Z",
+   "minOS": "15.0",
+   "name": "NipaPlay",
+   "stamp": [
+    86748921,
+    "2026-12-10T06:20:59Z",
+    "2026-12-10T06:21:19Z"
+   ],
+   "version": "1.11.13"
+  },
   "https://github.com/AimesSoft/NipaPlay-Reload/releases/download/v2.0.0-alpha.6/NipaPlay-2.0.0-alpha.6-tvOS-arm64-sideload.ipa": {
    "bundle": "com.aimessoft.nipaplay",
    "date": "2026-11-20T15:42:59Z",
@@ -239,6 +263,30 @@
     "2026-11-20T18:57:44Z"
    ],
    "version": "2.0.0.7"
+  },
+  "https://github.com/AimesSoft/NipaPlay-Reload/releases/download/v2.0.0-alpha.8/NipaPlay-2.0.0-alpha.8-tvOS-arm64-sideload.ipa": {
+   "bundle": "com.aimessoft.nipaplay",
+   "date": "2026-12-10T06:40:40Z",
+   "minOS": "15.0",
+   "name": "NipaPlay",
+   "stamp": [
+    63339163,
+    "2026-12-10T06:38:31Z",
+    "2026-12-10T06:40:40Z"
+   ],
+   "version": "2.0.0-alpha.8"
+  },
+  "https://github.com/AimesSoft/NipaPlay-Reload/releases/download/v2.0.0-alpha.8/NipaPlay_2.0.0-alpha.8_iOS_arm64.ipa": {
+   "bundle": "com.aimessoft.nipaplay",
+   "date": "2026-12-10T06:38:35Z",
+   "minOS": "15.0",
+   "name": "NipaPlay",
+   "stamp": [
+    96539571,
+    "2026-12-10T06:38:31Z",
+    "2026-12-10T06:38:35Z"
+   ],
+   "version": "2.0.0.8"
   },
   "https://github.com/Aminark/legado-ios/releases/download/v0.1.18/legado-ios-v0.1.18-build33-unsigned.ipa": {
    "bundle": "com.epiboly.legado",
@@ -3122,25 +3170,25 @@
   },
   "https://github.com/apache/maka/releases/download/nightly-previous/Maka-nightly-ios-arm64.ipa": {
    "bundle": "org.apache.maka.ios",
-   "date": "2026-12-10T01:51:57Z",
+   "date": "2026-12-10T07:45:33Z",
    "minOS": "15.0",
    "name": "Maka",
    "stamp": [
-    29222208,
-    "2026-12-10T01:51:57Z",
-    "2026-12-10T01:51:45Z"
+    29931495,
+    "2026-12-10T07:45:33Z",
+    "2026-12-10T07:45:20Z"
    ],
    "version": "0.3.0"
   },
   "https://github.com/apache/maka/releases/download/nightly/Maka-nightly-ios-arm64.ipa": {
    "bundle": "org.apache.maka.ios",
-   "date": "2026-12-10T01:52:20Z",
+   "date": "2026-12-10T07:45:52Z",
    "minOS": "15.0",
    "name": "Maka",
    "stamp": [
-    29221986,
-    "2026-12-10T01:52:20Z",
-    "2026-12-10T01:52:03Z"
+    29934616,
+    "2026-12-10T07:45:52Z",
+    "2026-12-10T07:45:39Z"
    ],
    "version": "0.3.0"
   },
@@ -3263,6 +3311,18 @@
     "2026-12-09T21:00:29Z"
    ],
    "version": "1.101"
+  },
+  "https://github.com/brave/brave-browser/releases/download/v1.102.66/brave-core-ios-1.102.66.ipa": {
+   "bundle": "com.brave.ios.browser.beta",
+   "date": "2026-12-10T07:00:01Z",
+   "minOS": "18.0",
+   "name": "BraveBeta",
+   "stamp": [
+    303443909,
+    "2026-12-10T05:13:15Z",
+    "2026-12-10T07:00:01Z"
+   ],
+   "version": "1.102"
   },
   "https://github.com/brave/brave-browser/releases/download/v1.103.10/brave-core-ios-1.103.10.ipa": {
    "bundle": "com.brave.ios.BrowserBeta",
@@ -5316,6 +5376,18 @@
    ],
    "version": "1.0.19"
   },
+  "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.20-release/STV-1.0.20b21-unsigned.ipa": {
+   "bundle": "com.local.STV",
+   "date": "2026-12-10T07:38:32Z",
+   "minOS": "16.0",
+   "name": "i短剧",
+   "stamp": [
+    60749124,
+    "2026-12-10T07:38:32Z",
+    "2026-12-10T07:38:15Z"
+   ],
+   "version": "1.0.20"
+  },
   "https://github.com/netdoc1978/JiangHaoHuai-TV/releases/download/v2.23.2/JiangHaoHuaiTV-iPad-unsigned.ipa": {
    "bundle": "cn.jianghaohuai.tv",
    "date": "2026-11-16T06:45:13Z",
@@ -6266,13 +6338,13 @@
   },
   "https://github.com/try2love/codex-mobile-bridge/releases/download/v2.2.3-preview.4/Codex-Mobile-Bridge-2.2.3-preview.4-iOS-unsigned.ipa": {
    "bundle": "io.github.try2love.codexbridge.preview",
-   "date": "2026-12-10T00:18:06Z",
+   "date": "2026-12-10T08:01:02Z",
    "minOS": "15.0",
    "name": "Codex Bridge",
    "stamp": [
-    15891977,
+    15899978,
     "2026-12-10T00:18:06Z",
-    "2026-12-10T00:17:31Z"
+    "2026-12-10T08:01:02Z"
    ],
    "version": "2.2.3"
   },

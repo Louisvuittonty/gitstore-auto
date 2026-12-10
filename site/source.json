@@ -931,6 +931,28 @@
    "screenshots": []
   },
   {
+   "bundleIdentifier": "com.brave.ios.browser.beta",
+   "name": "BraveBeta",
+   "developerName": "brave",
+   "description": "Brave Browser 是一款注重隐私保护的开源浏览器，支持 Android、iOS、Linux、macOS 和 Windows，默认拦截广告和跟踪器，提供快速、安全的浏览体验。",
+   "iconURL": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fin-face%2Fgithub_imgs%40main%2Favatars%2Favatar-12301619.webp&w=160&h=160&output=png&fit=cover",
+   "category": "Utilities",
+   "tintColor": "#8E8E93",
+   "versions": [
+    {
+     "version": "1.102",
+     "date": "2026-12-10T07:00:01Z",
+     "downloadURL": "https://github.com/brave/brave-browser/releases/download/v1.102.66/brave-core-ios-1.102.66.ipa",
+     "size": 303443909,
+     "localizedDescription": "BraveBeta 1.102（v1.102.66）",
+     "minOSVersion": "18.0"
+    }
+   ],
+   "subtitle": "brave · 1 个版本",
+   "localizedDescription": "Brave Browser 是一款注重隐私保护的开源浏览器，支持 Android、iOS、Linux、macOS 和 Windows，默认拦截广告和跟踪器，提供快速、安全的浏览体验。",
+   "screenshots": []
+  },
+  {
    "bundleIdentifier": "com.zephyr.breeze",
    "name": "Breeze",
    "developerName": "breeze-project-org",
@@ -1131,9 +1153,9 @@
    "versions": [
     {
      "version": "2.2.3",
-     "date": "2026-12-10T00:18:06Z",
+     "date": "2026-12-10T08:01:02Z",
      "downloadURL": "https://github.com/try2love/codex-mobile-bridge/releases/download/v2.2.3-preview.4/Codex-Mobile-Bridge-2.2.3-preview.4-iOS-unsigned.ipa",
-     "size": 15891977,
+     "size": 15899978,
      "localizedDescription": "Codex Bridge 2.2.3（v2.2.3-preview.4）",
      "minOSVersion": "15.0"
     },
@@ -2328,6 +2350,14 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "1.0.20",
+     "date": "2026-12-10T07:38:32Z",
+     "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.20-release/STV-1.0.20b21-unsigned.ipa",
+     "size": 60749124,
+     "localizedDescription": "i短剧 1.0.20（v1.0.20-release）",
+     "minOSVersion": "16.0"
+    },
+    {
      "version": "1.0.19",
      "date": "2026-12-09T04:03:51Z",
      "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.19-release/STV-1.0.19b20-unsigned.ipa",
@@ -2341,14 +2371,6 @@
      "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.18-release/STV-1.0.18b19-unsigned.ipa",
      "size": 60656020,
      "localizedDescription": "i短剧 1.0.18（v1.0.18-release）",
-     "minOSVersion": "16.0"
-    },
-    {
-     "version": "1.0.17",
-     "date": "2026-12-07T05:43:01Z",
-     "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.17-release/STV-1.0.17b18-unsigned.ipa",
-     "size": 60658759,
-     "localizedDescription": "i短剧 1.0.17（v1.0.17-release）",
      "minOSVersion": "16.0"
     }
    ],
@@ -2791,9 +2813,9 @@
    "versions": [
     {
      "version": "0.3.0",
-     "date": "2026-12-10T01:52:20Z",
+     "date": "2026-12-10T07:45:52Z",
      "downloadURL": "https://github.com/apache/maka/releases/download/nightly/Maka-nightly-ios-arm64.ipa",
-     "size": 29221986,
+     "size": 29934616,
      "localizedDescription": "Maka 0.3.0（nightly）",
      "minOSVersion": "15.0"
     }
@@ -3184,6 +3206,30 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "2.0.0-alpha.8",
+     "date": "2026-12-10T06:40:40Z",
+     "downloadURL": "https://github.com/AimesSoft/NipaPlay-Reload/releases/download/v2.0.0-alpha.8/NipaPlay-2.0.0-alpha.8-tvOS-arm64-sideload.ipa",
+     "size": 63339163,
+     "localizedDescription": "NipaPlay 2.0.0-alpha.8（v2.0.0-alpha.8）",
+     "minOSVersion": "15.0"
+    },
+    {
+     "version": "2.0.0.8",
+     "date": "2026-12-10T06:38:35Z",
+     "downloadURL": "https://github.com/AimesSoft/NipaPlay-Reload/releases/download/v2.0.0-alpha.8/NipaPlay_2.0.0-alpha.8_iOS_arm64.ipa",
+     "size": 96539571,
+     "localizedDescription": "NipaPlay 2.0.0.8（v2.0.0-alpha.8）",
+     "minOSVersion": "15.0"
+    },
+    {
+     "version": "1.11.13",
+     "date": "2026-12-10T06:21:19Z",
+     "downloadURL": "https://github.com/AimesSoft/NipaPlay-Reload/releases/download/v1.11.13/NipaPlay_1.11.13_iOS_arm64.ipa",
+     "size": 86748921,
+     "localizedDescription": "NipaPlay 1.11.13（v1.11.13）",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "2.0.0-alpha.7",
      "date": "2026-11-20T18:57:40Z",
      "downloadURL": "https://github.com/AimesSoft/NipaPlay-Reload/releases/download/v2.0.0-alpha.7/NipaPlay-2.0.0-alpha.7-tvOS-arm64-sideload.ipa",
@@ -3198,30 +3244,6 @@
      "size": 94175160,
      "minOSVersion": "15.0",
      "localizedDescription": "NipaPlay 2.0.0.7（v2.0.0-alpha.7）"
-    },
-    {
-     "version": "2.0.0-alpha.6",
-     "date": "2026-11-20T15:42:59Z",
-     "downloadURL": "https://github.com/AimesSoft/NipaPlay-Reload/releases/download/v2.0.0-alpha.6/NipaPlay-2.0.0-alpha.6-tvOS-arm64-sideload.ipa",
-     "size": 64014227,
-     "minOSVersion": "13.0",
-     "localizedDescription": "NipaPlay 2.0.0-alpha.6（v2.0.0-alpha.6）"
-    },
-    {
-     "version": "2.0.0.6",
-     "date": "2026-11-20T15:42:59Z",
-     "downloadURL": "https://github.com/AimesSoft/NipaPlay-Reload/releases/download/v2.0.0-alpha.6/NipaPlay_2.0.0-alpha.6_iOS_arm64.ipa",
-     "size": 94167173,
-     "minOSVersion": "15.0",
-     "localizedDescription": "NipaPlay 2.0.0.6（v2.0.0-alpha.6）"
-    },
-    {
-     "version": "1.11.12",
-     "date": "2026-11-20T13:13:02Z",
-     "downloadURL": "https://github.com/AimesSoft/NipaPlay-Reload/releases/download/v1.11.12/NipaPlay_1.11.12_iOS_arm64.ipa",
-     "size": 84504368,
-     "minOSVersion": "15.0",
-     "localizedDescription": "NipaPlay 1.11.12（v1.11.12）"
     }
    ],
    "subtitle": "AimesSoft · 5 个版本",
@@ -3238,6 +3260,14 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "1.11.13",
+     "date": "2026-12-10T06:23:03Z",
+     "downloadURL": "https://github.com/AimesSoft/NipaPlay-Reload/releases/download/v1.11.13/NipaPlay-1.11.13-tvOS-arm64-sideload.ipa",
+     "size": 55729856,
+     "localizedDescription": "NipaPlay 1.11.13（v1.11.13）",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "1.11.12",
      "date": "2026-11-20T13:13:02Z",
      "downloadURL": "https://github.com/AimesSoft/NipaPlay-Reload/releases/download/v1.11.12/NipaPlay-1.11.12-tvOS-arm64-sideload.ipa",
@@ -3246,7 +3276,7 @@
      "localizedDescription": "NipaPlay 1.11.12（v1.11.12）"
     }
    ],
-   "subtitle": "AimesSoft · 1 个版本",
+   "subtitle": "AimesSoft · 2 个版本",
    "localizedDescription": "NipaPlay-Reload 是一款基于 Flutter 与 Rust 的现代化跨平台本地视频播放器，覆盖桌面与移动多平台，支持弹幕、多字幕多音轨与新番查看，并可挂载 Emby、Jellyfin 媒体库。",
    "screenshots": []
   },
