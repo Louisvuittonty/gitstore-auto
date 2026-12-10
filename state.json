@@ -7200,6 +7200,18 @@
    ],
    "version": "0.6.10"
   },
+  "https://github.com/zerx-lab/FluxDown/releases/download/v0.6.11/FluxDown-0.6.11-ios-sideload-unsigned.ipa": {
+   "bundle": "com.fluxdown.app",
+   "date": "2026-12-09T09:26:13Z",
+   "minOS": "26.1",
+   "name": "FluxDown",
+   "stamp": [
+    35770848,
+    "2026-12-09T09:26:13Z",
+    "2026-12-09T09:23:56Z"
+   ],
+   "version": "0.6.11"
+  },
   "https://github.com/zhengsh2822/qinglong_app_glass/releases/download/v3.0.0/qinglong_app_ios_unsigned.ipa": {
    "bundle": "com.qlapp.qinglongApp",
    "date": "2026-10-26T12:01:35Z",

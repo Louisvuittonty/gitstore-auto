@@ -6,5 +6,12 @@
     "description": "开源媒体下载工具，提供 iOS、Android 应用和命令行客户端。",
     "category": "tool",
     "iconURL": "https://raw.githubusercontent.com/coflyn/Mori/v4.8.0/ios/App/App/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png"
+  },
+  {
+    "owner": "zerx-lab",
+    "repo": "FluxDown",
+    "ownerUid": 161401688,
+    "description": "一个由 Rust 驱动的多协议下载管理器，支持 HTTP、FTP、BitTorrent、磁力链接及 HLS/DASH 流媒体，提供多线程加速和浏览器集成。",
+    "category": "tool"
   }
 ]

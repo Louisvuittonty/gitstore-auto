@@ -1722,6 +1722,14 @@
    "tintColor": "#8E8E93",
    "versions": [
     {
+     "version": "0.6.11",
+     "date": "2026-12-09T09:26:13Z",
+     "downloadURL": "https://github.com/zerx-lab/FluxDown/releases/download/v0.6.11/FluxDown-0.6.11-ios-sideload-unsigned.ipa",
+     "size": 35770848,
+     "localizedDescription": "FluxDown 0.6.11（v0.6.11）",
+     "minOSVersion": "26.1"
+    },
+    {
      "version": "0.6.10",
      "date": "2026-12-03T15:54:26Z",
      "downloadURL": "https://github.com/zerx-lab/FluxDown/releases/download/v0.6.10/FluxDown-0.6.10-ios-sideload-unsigned.ipa",
@@ -1730,7 +1738,7 @@
      "localizedDescription": "FluxDown 0.6.10（v0.6.10）"
     }
    ],
-   "subtitle": "zerx-lab · 1 个版本",
+   "subtitle": "zerx-lab · 2 个版本",
    "localizedDescription": "一个由Rust驱动的多协议下载管理器，支持HTTP/FTP/BitTorrent/磁力链接及HLS/DASH流媒体，提供智能多线程加速和浏览器集成。",
    "screenshots": []
   },
