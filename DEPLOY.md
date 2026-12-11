@@ -1,6 +1,6 @@
 # GitStore iOS 软件源自动更新
 
-部署包里的 `site/source.json` 和 `site/source_mirror.json` 是可用的初始快照，不会自行刷新。部署后，GitHub Actions 以上次提交的快照为基线，约在每天北京时间 **04:17** 拉取上游、保存变更并发布。定时由 GitHub 执行，可能延迟或偶尔跳过；不需要 iPhone 或 Minis 保持运行。
+部署包里的 `site/source.json` 和 `site/source_mirror.json` 是可用的初始快照，不会自行刷新。部署后，GitHub Actions 以上次提交的快照为基线，计划每天北京时间 **04:17** 拉取上游、保存变更并发布。另有 **12:43** 的备用定时：如果当天已经有一次成功的 Pages 发布（包括手动更新），备用任务不再抓取或发布；无法确认当天已发布时照常补跑。两个定时都由 GitHub 执行，可能延迟或偶尔跳过；不需要 iPhone 或 Minis 保持运行。
 
 ## 首次部署
 

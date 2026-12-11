@@ -2,7 +2,8 @@ name: 更新软件源并发布到 Pages
 
 on:
   schedule:
-    - cron: '17 20 * * *' # UTC 20:17 = 北京时间次日 04:17
+    - cron: '17 20 * * *' # UTC 20:17 = 北京时间次日 04:17（主定时）
+    - cron: '43 4 * * *'  # UTC 04:43 = 北京时间 12:43（备用）
   workflow_dispatch:
 
 permissions: {}
@@ -25,29 +26,44 @@ jobs:
     timeout-minutes: 60
     permissions:
       contents: read
+      actions: read # 仅用于备用任务查询本工作流的成功发布记录
     env:
       SNAPSHOT_ARTIFACT: refreshed-json-${{ github.run_attempt }}
     outputs:
       base_sha: ${{ steps.base.outputs.sha }}
       artifact_name: ${{ env.SNAPSHOT_ARTIFACT }}
+      should_refresh: ${{ steps.backup.outputs.should_refresh }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: ${{ github.ref }}
           persist-credentials: false
 
+      - name: 备用任务检查今天是否已发布
+        id: backup
+        if: github.event_name == 'schedule' && github.event.schedule == '43 4 * * *'
+        timeout-minutes: 2
+        continue-on-error: true # 未确认成功发布时，宁可补跑也不漏更
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_PROMPT_DISABLED: '1'
+        run: python3 -B backup_gate.py
+
       - name: 记录本次更新的起点
         id: base
+        if: steps.backup.outputs.should_refresh != 'false'
         run: |
           sha=$(git rev-parse HEAD)
           printf 'sha=%s\n' "$sha" >> "$GITHUB_OUTPUT"
 
       - name: 运行更新脚本
+        if: steps.backup.outputs.should_refresh != 'false'
         env:
           GH_TOKEN: ${{ github.token }}
         run: python3 update.py
 
       - name: 检查并暂存输出
+        if: steps.backup.outputs.should_refresh != 'false'
         run: |
           python3 - <<'PY'
           import json
@@ -71,6 +87,7 @@ jobs:
           PY
 
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: steps.backup.outputs.should_refresh != 'false'
         with:
           name: ${{ env.SNAPSHOT_ARTIFACT }}
           path: ${{ runner.temp }}/gitstore-refresh
@@ -80,6 +97,7 @@ jobs:
   sync:
     name: 保存快照并打包 Pages
     needs: refresh
+    if: needs.refresh.outputs.should_refresh != 'false'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions:
