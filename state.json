@@ -3084,6 +3084,18 @@
    ],
    "version": "0.2.4"
   },
+  "https://github.com/XiaoMengXinX/MyGoolApk/releases/download/v0.2.5/mygoolapk-0.2.5-ios.ipa": {
+   "bundle": "com.lemonfish.mycoolapkgo",
+   "date": "2026-12-11T08:46:30Z",
+   "minOS": "15.0",
+   "name": "MyGoolApk",
+   "stamp": [
+    12938290,
+    "2026-12-11T08:46:30Z",
+    "2026-12-11T08:46:28Z"
+   ],
+   "version": "0.2.5"
+  },
   "https://github.com/YDERO3452/iOS-ADb/releases/download/v5.0.96/AdbToolkit-5.0.96-unsigned.ipa": {
    "bundle": "com.example.PingTou",
    "date": "2026-12-05T12:18:47Z",
@@ -3252,6 +3264,18 @@
    ],
    "version": "1.3.71"
   },
+  "https://github.com/a54731037/HG-ios/releases/download/v1.3.72-106/Hongguo-1.3.72-106-unsigned.ipa": {
+   "bundle": "com.kapul.hongguo",
+   "date": "2026-12-11T06:32:09Z",
+   "minOS": "17.0",
+   "name": "红果果",
+   "stamp": [
+    8629415,
+    "2026-12-11T06:32:09Z",
+    "2026-12-11T06:32:07Z"
+   ],
+   "version": "1.3.72"
+  },
   "https://github.com/a54731037/hongguo-ios-releases/releases/download/v1.3.59-93/Hongguo-1.3.59-93-unsigned.ipa": {
    "bundle": "com.kapul.hongguo",
    "date": "2026-12-04T05:27:03Z",
@@ -3410,25 +3434,25 @@
   },
   "https://github.com/apache/maka/releases/download/nightly-previous/Maka-nightly-ios-arm64.ipa": {
    "bundle": "org.apache.maka.ios",
-   "date": "2026-12-10T15:42:13Z",
+   "date": "2026-12-11T06:40:41Z",
    "minOS": "15.0",
    "name": "Maka",
    "stamp": [
-    30008035,
-    "2026-12-10T15:42:13Z",
-    "2026-12-10T15:42:00Z"
+    30009943,
+    "2026-12-11T06:40:41Z",
+    "2026-12-11T06:40:26Z"
    ],
    "version": "0.3.0"
   },
   "https://github.com/apache/maka/releases/download/nightly/Maka-nightly-ios-arm64.ipa": {
    "bundle": "org.apache.maka.ios",
-   "date": "2026-12-10T15:42:34Z",
+   "date": "2026-12-11T06:40:59Z",
    "minOS": "15.0",
    "name": "Maka",
    "stamp": [
-    30009943,
-    "2026-12-10T15:42:34Z",
-    "2026-12-10T15:42:20Z"
+    30003108,
+    "2026-12-11T06:40:59Z",
+    "2026-12-11T06:40:46Z"
    ],
    "version": "0.3.0"
   },
@@ -4550,13 +4574,13 @@
   },
   "https://github.com/haikiseven/SwiftPili/releases/download/nightly-develop/SwiftPili-nightly-develop.ipa": {
    "bundle": "com.swiftpili.app",
-   "date": "2026-12-03T07:37:57Z",
+   "date": "2026-12-11T07:34:27Z",
    "minOS": "18.0",
    "name": "SwiftPili",
    "stamp": [
-    61875629,
-    "2026-12-03T07:37:57Z",
-    "2026-12-03T07:37:56Z"
+    62472321,
+    "2026-12-11T07:34:27Z",
+    "2026-12-11T07:34:26Z"
    ],
    "version": "1.0.0"
   },
@@ -4727,6 +4751,18 @@
     "2026-12-05T08:33:47Z"
    ],
    "version": "3.26.12051615"
+  },
+  "https://github.com/huajideshutiao/legado/releases/download/multiplatform-test/legado-3.26.12111544-ios-unsigned.ipa": {
+   "bundle": "shutiao.reader.release",
+   "date": "2026-12-11T09:45:18Z",
+   "minOS": "14.0",
+   "name": "Legado",
+   "stamp": [
+    33167278,
+    "2026-12-11T09:45:08Z",
+    "2026-12-11T09:45:18Z"
+   ],
+   "version": "3.26.12111544"
   },
   "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.0/zhihu-minus-minus-v0.10.0-unsigned.ipa": {
    "bundle": "com.huamurui.ZhihuMinusMinus",
@@ -5711,6 +5747,18 @@
     "2026-12-10T11:03:25Z"
    ],
    "version": "1.0.21"
+  },
+  "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.22-release/STV-1.0.22b23-unsigned.ipa": {
+   "bundle": "com.local.STV",
+   "date": "2026-12-11T08:14:49Z",
+   "minOS": "16.0",
+   "name": "i短剧",
+   "stamp": [
+    60982156,
+    "2026-12-11T08:14:49Z",
+    "2026-12-11T08:14:46Z"
+   ],
+   "version": "1.0.22"
   },
   "https://github.com/netdoc1978/JiangHaoHuai-TV/releases/download/v2.23.2/JiangHaoHuaiTV-iPad-unsigned.ipa": {
    "bundle": "cn.jianghaohuai.tv",
@@ -8148,6 +8196,18 @@
    ],
    "version": "0.6.13"
   },
+  "https://github.com/zerx-lab/FluxDown/releases/download/v0.6.14/FluxDown-0.6.14-ios-sideload-unsigned.ipa": {
+   "bundle": "com.fluxdown.app",
+   "date": "2026-12-11T04:12:44Z",
+   "minOS": "26.1",
+   "name": "FluxDown",
+   "stamp": [
+    35825390,
+    "2026-12-11T04:12:44Z",
+    "2026-12-11T04:11:28Z"
+   ],
+   "version": "0.6.14"
+  },
   "https://github.com/zhengsh2822/qinglong_app_glass/releases/download/v3.0.0/qinglong_app_ios_unsigned.ipa": {
    "bundle": "com.qlapp.qinglongApp",
    "date": "2026-10-26T12:01:35Z",
@@ -8411,6 +8471,18 @@
     "2026-12-10T15:26:40Z"
    ],
    "version": "3.8.0"
+  },
+  "https://github.com/zxsos/HGhubX/releases/download/v3.8.1/HGhubX_3.8.1_ios.ipa": {
+   "bundle": "com.hghubx.app",
+   "date": "2026-12-11T09:05:19Z",
+   "minOS": "15.0",
+   "name": "HGhubX",
+   "stamp": [
+    8056993,
+    "2026-12-11T09:05:19Z",
+    "2026-12-11T09:05:19Z"
+   ],
+   "version": "3.8.1"
   },
   "https://github.com/zxxf18/luoye-artboard/releases/download/v1.12.0/ios-ipad-unsigned-v1.12.0.ipa": {
    "bundle": "cn.com.yebuluo.luoyeartboard",

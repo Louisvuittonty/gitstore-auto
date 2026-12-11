@@ -1788,6 +1788,14 @@
    "tintColor": "#8E8E93",
    "versions": [
     {
+     "version": "0.6.14",
+     "date": "2026-12-11T04:12:44Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/zerx-lab/FluxDown/releases/download/v0.6.14/FluxDown-0.6.14-ios-sideload-unsigned.ipa",
+     "size": 35825390,
+     "localizedDescription": "FluxDown 0.6.14（v0.6.14）",
+     "minOSVersion": "26.1"
+    },
+    {
      "version": "0.6.13",
      "date": "2026-12-10T13:53:56Z",
      "downloadURL": "https://gh-proxy.com/https://github.com/zerx-lab/FluxDown/releases/download/v0.6.13/FluxDown-0.6.13-ios-sideload-unsigned.ipa",
@@ -1802,14 +1810,6 @@
      "size": 35770848,
      "localizedDescription": "FluxDown 0.6.11（v0.6.11）",
      "minOSVersion": "26.1"
-    },
-    {
-     "version": "0.6.10",
-     "date": "2026-12-03T15:54:26Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/zerx-lab/FluxDown/releases/download/v0.6.10/FluxDown-0.6.10-ios-sideload-unsigned.ipa",
-     "size": 35040672,
-     "minOSVersion": "26.1",
-     "localizedDescription": "FluxDown 0.6.10（v0.6.10）"
     }
    ],
    "subtitle": "zerx-lab · 3 个版本",
@@ -2054,6 +2054,14 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "3.8.1",
+     "date": "2026-12-11T09:05:19Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/zxsos/HGhubX/releases/download/v3.8.1/HGhubX_3.8.1_ios.ipa",
+     "size": 8056993,
+     "localizedDescription": "HGhubX 3.8.1（v3.8.1）",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "3.8.0",
      "date": "2026-12-10T15:26:41Z",
      "downloadURL": "https://gh-proxy.com/https://github.com/zxsos/HGhubX/releases/download/v3.8.0/HGhubX_3.8.0_ios.ipa",
@@ -2067,14 +2075,6 @@
      "downloadURL": "https://gh-proxy.com/https://github.com/zxsos/HGhubX/releases/download/v3.7.3/HGhubX_3.7.3_ios.ipa",
      "size": 7434351,
      "localizedDescription": "HGhubX 3.7.3（v3.7.3）",
-     "minOSVersion": "15.0"
-    },
-    {
-     "version": "3.7.2",
-     "date": "2026-12-09T17:21:06Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/zxsos/HGhubX/releases/download/v3.7.2/HGhubX_3.7.2_ios.ipa",
-     "size": 7395577,
-     "localizedDescription": "HGhubX 3.7.2（v3.7.2）",
      "minOSVersion": "15.0"
     }
    ],
@@ -2380,6 +2380,14 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "1.0.22",
+     "date": "2026-12-11T08:14:49Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.22-release/STV-1.0.22b23-unsigned.ipa",
+     "size": 60982156,
+     "localizedDescription": "i短剧 1.0.22（v1.0.22-release）",
+     "minOSVersion": "16.0"
+    },
+    {
      "version": "1.0.21",
      "date": "2026-12-10T11:03:27Z",
      "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.21-release/STV-1.0.21b22-unsigned.ipa",
@@ -2393,14 +2401,6 @@
      "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.20-release/STV-1.0.20b21-unsigned.ipa",
      "size": 60749124,
      "localizedDescription": "i短剧 1.0.20（v1.0.20-release）",
-     "minOSVersion": "16.0"
-    },
-    {
-     "version": "1.0.19",
-     "date": "2026-12-09T04:03:51Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.19-release/STV-1.0.19b20-unsigned.ipa",
-     "size": 60729074,
-     "localizedDescription": "i短剧 1.0.19（v1.0.19-release）",
      "minOSVersion": "16.0"
     }
    ],
@@ -2660,6 +2660,14 @@
    "tintColor": "#8E8E93",
    "versions": [
     {
+     "version": "3.26.12111544",
+     "date": "2026-12-11T09:45:18Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/huajideshutiao/legado/releases/download/multiplatform-test/legado-3.26.12111544-ios-unsigned.ipa",
+     "size": 33167278,
+     "localizedDescription": "Legado 3.26.12111544（multiplatform-test）",
+     "minOSVersion": "14.0"
+    },
+    {
      "version": "3.26.12051615",
      "date": "2026-12-05T08:33:44Z",
      "downloadURL": "https://gh-proxy.com/https://github.com/huajideshutiao/legado/releases/download/multiplatform-test/legado-3.26.12051615-ios-unsigned.ipa",
@@ -2676,7 +2684,7 @@
      "localizedDescription": "legado 3.26.081614（3.26.091512）"
     }
    ],
-   "subtitle": "huajideshutiao · 2 个版本",
+   "subtitle": "huajideshutiao · 3 个版本",
    "localizedDescription": "Legado（开源阅读）是一款基于 Kotlin Multiplatform 构建的自由开源阅读应用，以 Android 为主力平台，同时覆盖桌面端、iOS 与鸿蒙，支持自定义书源、本地 TXT/EPUB 阅读与高度可定制的阅读界面。",
    "screenshots": []
   },
@@ -2843,9 +2851,9 @@
    "versions": [
     {
      "version": "0.3.0",
-     "date": "2026-12-10T15:42:34Z",
+     "date": "2026-12-11T06:40:59Z",
      "downloadURL": "https://gh-proxy.com/https://github.com/apache/maka/releases/download/nightly/Maka-nightly-ios-arm64.ipa",
-     "size": 30009943,
+     "size": 30003108,
      "localizedDescription": "Maka 0.3.0（nightly）",
      "minOSVersion": "15.0"
     }
@@ -3160,6 +3168,14 @@
    "tintColor": "#8E8E93",
    "versions": [
     {
+     "version": "0.2.5",
+     "date": "2026-12-11T08:46:30Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/XiaoMengXinX/MyGoolApk/releases/download/v0.2.5/mygoolapk-0.2.5-ios.ipa",
+     "size": 12938290,
+     "localizedDescription": "MyGoolApk 0.2.5（v0.2.5）",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "0.2.4",
      "date": "2026-12-10T14:22:38Z",
      "downloadURL": "https://gh-proxy.com/https://github.com/XiaoMengXinX/MyGoolApk/releases/download/v0.2.4/mygoolapk-0.2.4-ios.ipa",
@@ -3173,14 +3189,6 @@
      "downloadURL": "https://gh-proxy.com/https://github.com/XiaoMengXinX/MyGoolApk/releases/download/v0.2.3/mygoolapk-0.2.3-ios.ipa",
      "size": 12674945,
      "localizedDescription": "MyGoolApk 0.2.3（v0.2.3）",
-     "minOSVersion": "15.0"
-    },
-    {
-     "version": "0.2.2",
-     "date": "2026-12-08T16:20:26Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/XiaoMengXinX/MyGoolApk/releases/download/v0.2.2/mygoolapk-0.2.2-ios.ipa",
-     "size": 12673515,
-     "localizedDescription": "MyGoolApk 0.2.2（v0.2.2）",
      "minOSVersion": "15.0"
     }
    ],
@@ -4379,10 +4387,10 @@
    "versions": [
     {
      "version": "1.0.0",
-     "date": "2026-12-03T07:48:06Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/haikiseven/SwiftPili/releases/download/v1.0.0/SwiftPili-v1.0.0.ipa",
-     "size": 61876850,
-     "localizedDescription": "SwiftPili 1.0.0（v1.0.0）",
+     "date": "2026-12-11T07:34:27Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/haikiseven/SwiftPili/releases/download/nightly-develop/SwiftPili-nightly-develop.ipa",
+     "size": 62472321,
+     "localizedDescription": "SwiftPili 1.0.0（nightly-develop）",
      "minOSVersion": "18.0"
     }
    ],
