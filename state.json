@@ -1332,6 +1332,18 @@
    ],
    "version": "2.6.5"
   },
+  "https://github.com/Kototoro-app/Kototoro/releases/download/v2.6.6/Kototoro-2.6.6-ios-release-unsigned.ipa": {
+   "bundle": "org.skepsun.kototoro.ios",
+   "date": "2026-12-12T02:34:33Z",
+   "minOS": "26.0",
+   "name": "Kototoro",
+   "stamp": [
+    101842977,
+    "2026-12-12T01:36:44Z",
+    "2026-12-12T02:34:33Z"
+   ],
+   "version": "2.6.6"
+  },
   "https://github.com/L1Xu4n/FocuBili/releases/download/v1.8.1/FocuBili-v1.8.1-ios-unsigned.ipa": {
    "bundle": "com.focubili.app",
    "date": "2026-10-20T17:14:07Z",
@@ -1835,6 +1847,18 @@
     "2026-11-28T04:37:00Z"
    ],
    "version": "2026.11.28"
+  },
+  "https://github.com/POf-L/Fanqie-novel-Downloader/releases/download/unsigned-v2026.12.12-346-r909/FanqieNovelDownloader-2026.12.12-346-Fanqie.Novel.Downloader.ipa": {
+   "bundle": "com.pofl.fanqienoveldownloader",
+   "date": "2026-12-12T04:04:08Z",
+   "minOS": "14.0",
+   "name": "Fanqie Novel Downloader",
+   "stamp": [
+    8596071,
+    "2026-12-12T04:04:08Z",
+    "2026-12-12T03:55:06Z"
+   ],
+   "version": "2026.12.12"
   },
   "https://github.com/POf-L/Fanqie-novel-Downloader/releases/download/unsigned-v2026.12.8-841-r904/FanqieNovelDownloader-2026.12.8-841-Fanqie.Novel.Downloader.ipa": {
    "bundle": "com.pofl.fanqienoveldownloader",
@@ -3494,25 +3518,25 @@
   },
   "https://github.com/apache/maka/releases/download/nightly-previous/Maka-nightly-ios-arm64.ipa": {
    "bundle": "org.apache.maka.ios",
-   "date": "2026-12-11T06:40:41Z",
+   "date": "2026-12-12T05:42:21Z",
    "minOS": "15.0",
    "name": "Maka",
    "stamp": [
-    30009943,
-    "2026-12-11T06:40:41Z",
-    "2026-12-11T06:40:26Z"
+    30003108,
+    "2026-12-12T05:42:21Z",
+    "2026-12-12T05:42:05Z"
    ],
    "version": "0.3.0"
   },
   "https://github.com/apache/maka/releases/download/nightly/Maka-nightly-ios-arm64.ipa": {
    "bundle": "org.apache.maka.ios",
-   "date": "2026-12-11T06:40:59Z",
+   "date": "2026-12-12T05:42:40Z",
    "minOS": "15.0",
    "name": "Maka",
    "stamp": [
-    30003108,
-    "2026-12-11T06:40:59Z",
-    "2026-12-11T06:40:46Z"
+    30033623,
+    "2026-12-12T05:42:40Z",
+    "2026-12-12T05:42:27Z"
    ],
    "version": "0.3.0"
   },
@@ -3551,6 +3575,18 @@
     "2026-12-07T02:16:27Z"
    ],
    "version": "0.4.4"
+  },
+  "https://github.com/bennytsai1234/Night-Reader/releases/download/v0.4.5-beta.87/night-reader-unsigned.ipa": {
+   "bundle": "com.inkpage.reader",
+   "date": "2026-12-12T01:48:58Z",
+   "minOS": "15.0",
+   "name": "夜讀",
+   "stamp": [
+    19916135,
+    "2026-12-12T01:33:34Z",
+    "2026-12-12T01:48:58Z"
+   ],
+   "version": "0.4.5.87"
   },
   "https://github.com/benson-singapore/cineo-flutter/releases/download/v1.3.10/Cineo-v1.3.10-ios-unsigned.ipa": {
    "bundle": "com.benson.cineo.cineoFlutter",
@@ -3693,6 +3729,42 @@
     303808360,
     "2026-12-09T13:20:26Z",
     "2026-12-09T14:42:43Z"
+   ],
+   "version": "1.103"
+  },
+  "https://github.com/brave/brave-browser/releases/download/v1.103.29/brave-core-ios-1.103.29.ipa": {
+   "bundle": "com.brave.ios.BrowserBeta",
+   "date": "2026-12-11T08:53:41Z",
+   "minOS": "18.0",
+   "name": "Brave Nightly",
+   "stamp": [
+    303946051,
+    "2026-12-11T08:52:42Z",
+    "2026-12-11T08:53:41Z"
+   ],
+   "version": "1.103"
+  },
+  "https://github.com/brave/brave-browser/releases/download/v1.103.31/brave-core-ios-1.103.31.ipa": {
+   "bundle": "com.brave.ios.BrowserBeta",
+   "date": "2026-12-11T14:40:26Z",
+   "minOS": "18.0",
+   "name": "Brave Nightly",
+   "stamp": [
+    303946297,
+    "2026-12-11T13:18:57Z",
+    "2026-12-11T14:40:26Z"
+   ],
+   "version": "1.103"
+  },
+  "https://github.com/brave/brave-browser/releases/download/v1.103.34/brave-core-ios-1.103.34.ipa": {
+   "bundle": "com.brave.ios.BrowserBeta",
+   "date": "2026-12-11T20:25:01Z",
+   "minOS": "18.0",
+   "name": "Brave Nightly",
+   "stamp": [
+    304400396,
+    "2026-12-11T20:24:02Z",
+    "2026-12-11T20:25:01Z"
    ],
    "version": "1.103"
   },
@@ -5352,6 +5424,18 @@
    ],
    "version": "1.0.72"
   },
+  "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.73/LiLite-1.0.73-unsigned.ipa": {
+   "bundle": "com.liuliuya.PiliNative",
+   "date": "2026-12-11T23:51:31Z",
+   "minOS": "17.0",
+   "name": "LiLite",
+   "stamp": [
+    38424180,
+    "2026-12-11T23:51:31Z",
+    "2026-12-11T23:51:30Z"
+   ],
+   "version": "1.0.73"
+  },
   "https://github.com/lollipopkit/flutter_server_box/releases/download/v1.0.1989/ServerBox_v1.0.1989_NoSign.ipa": {
    "bundle": "com.lollipopkit.toolbox",
    "date": "2026-12-01T04:44:34Z",
@@ -5457,6 +5541,18 @@
     38816023,
     "2026-12-09T05:05:35Z",
     "2026-12-09T22:22:58Z"
+   ],
+   "version": "4.4.3"
+  },
+  "https://github.com/lovegaoshi/azusa-player-mobile/releases/download/master-build-2026-12-11/APM.ipa": {
+   "bundle": "com.noxplay.noxplayer",
+   "date": "2026-12-11T18:43:53Z",
+   "minOS": "16.6",
+   "name": "APM",
+   "stamp": [
+    38833040,
+    "2026-12-11T18:19:31Z",
+    "2026-12-11T18:43:53Z"
    ],
    "version": "4.4.3"
   },
@@ -5736,6 +5832,18 @@
    ],
    "version": "0.16.0"
   },
+  "https://github.com/moeru-ai/airi/releases/download/v0.16.1/AIRI-0.16.1_.39.-ios.ipa": {
+   "bundle": "ai.moeru.airi-pocket",
+   "date": "2026-12-12T00:19:53Z",
+   "minOS": "15.0",
+   "name": "AIRI",
+   "stamp": [
+    178392102,
+    "2026-12-12T00:06:49Z",
+    "2026-12-12T00:19:53Z"
+   ],
+   "version": "0.16.1"
+  },
   "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.13-release/STV-1.0.13b14-unsigned.ipa": {
    "bundle": "com.local.STV",
    "date": "2026-12-04T12:05:11Z",
@@ -5901,6 +6009,18 @@
     47855862,
     "2026-11-07T15:12:04Z",
     "2026-12-10T13:37:06Z"
+   ],
+   "version": "1.0.0"
+  },
+  "https://github.com/never88gone/THLRedGuo/releases/download/v1.0.0/THLRedLook-1.0.0%2B263461245-ios.ipa": {
+   "bundle": "com.never88gone.redlook",
+   "date": "2026-12-12T04:59:55Z",
+   "minOS": "15.1",
+   "name": "糖葫芦Haw",
+   "stamp": [
+    47862671,
+    "2026-11-07T15:12:04Z",
+    "2026-12-12T04:59:55Z"
    ],
    "version": "1.0.0"
   },
@@ -6662,13 +6782,13 @@
   },
   "https://github.com/swipt-automation/swipt/releases/download/nightly/Swipt.ipa": {
    "bundle": "io.nekohasekai.swipt",
-   "date": "2026-12-09T23:21:53Z",
+   "date": "2026-12-12T02:51:08Z",
    "minOS": "16.4",
    "name": "Swipt",
    "stamp": [
-    65667311,
-    "2026-12-09T23:21:53Z",
-    "2026-12-09T23:21:50Z"
+    65661856,
+    "2026-12-12T02:51:08Z",
+    "2026-12-12T02:51:05Z"
    ],
    "version": "0.1.0"
   },

@@ -244,6 +244,14 @@
    "tintColor": "#34C759",
    "versions": [
     {
+     "version": "0.16.1",
+     "date": "2026-12-12T00:19:53Z",
+     "downloadURL": "https://github.com/moeru-ai/airi/releases/download/v0.16.1/AIRI-0.16.1_.39.-ios.ipa",
+     "size": 178392102,
+     "localizedDescription": "AIRI 0.16.1（v0.16.1）",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "0.16.0",
      "date": "2026-12-04T11:28:23Z",
      "downloadURL": "https://github.com/moeru-ai/airi/releases/download/v0.16.0/AIRI-0.16.0_.38.-ios.ipa",
@@ -258,14 +266,6 @@
      "size": 178697213,
      "minOSVersion": "15.0",
      "localizedDescription": "AIRI 0.15.5（v0.15.5）"
-    },
-    {
-     "version": "0.15.2",
-     "date": "2026-11-09T15:15:06Z",
-     "downloadURL": "https://github.com/moeru-ai/airi/releases/download/v0.15.2/AIRI-0.15.2_.34.-ios.ipa",
-     "size": 176113271,
-     "minOSVersion": "15.0",
-     "localizedDescription": "AIRI 0.15.2（v0.15.2）"
     }
    ],
    "subtitle": "moeru-ai · 3 个版本",
@@ -541,10 +541,10 @@
    "versions": [
     {
      "version": "4.4.3",
-     "date": "2026-12-09T22:22:58Z",
-     "downloadURL": "https://github.com/lovegaoshi/azusa-player-mobile/releases/download/master-build-2026-12-09/APM.ipa",
-     "size": 38816023,
-     "localizedDescription": "APM 4.4.3（master-build-2026-12-09）",
+     "date": "2026-12-11T18:43:53Z",
+     "downloadURL": "https://github.com/lovegaoshi/azusa-player-mobile/releases/download/master-build-2026-12-11/APM.ipa",
+     "size": 38833040,
+     "localizedDescription": "APM 4.4.3（master-build-2026-12-11）",
      "minOSVersion": "16.6"
     },
     {
@@ -919,10 +919,10 @@
    "versions": [
     {
      "version": "1.103",
-     "date": "2026-12-09T14:42:43Z",
-     "downloadURL": "https://github.com/brave/brave-browser/releases/download/v1.103.21/brave-core-ios-1.103.21.ipa",
-     "size": 303808360,
-     "localizedDescription": "Brave Nightly 1.103（v1.103.21）",
+     "date": "2026-12-11T20:25:01Z",
+     "downloadURL": "https://github.com/brave/brave-browser/releases/download/v1.103.34/brave-core-ios-1.103.34.ipa",
+     "size": 304400396,
+     "localizedDescription": "Brave Nightly 1.103（v1.103.34）",
      "minOSVersion": "18.0"
     }
    ],
@@ -1636,6 +1636,14 @@
    "tintColor": "#8E8E93",
    "versions": [
     {
+     "version": "2026.12.12",
+     "date": "2026-12-12T04:04:08Z",
+     "downloadURL": "https://github.com/POf-L/Fanqie-novel-Downloader/releases/download/unsigned-v2026.12.12-346-r909/FanqieNovelDownloader-2026.12.12-346-Fanqie.Novel.Downloader.ipa",
+     "size": 8596071,
+     "localizedDescription": "Fanqie Novel Downloader 2026.12.12（unsigned-v2026.12.12-346-r909）",
+     "minOSVersion": "14.0"
+    },
+    {
      "version": "2026.12.9",
      "date": "2026-12-09T08:33:59Z",
      "downloadURL": "https://github.com/POf-L/Fanqie-novel-Downloader/releases/download/unsigned-v2026.12.9-809-r905/FanqieNovelDownloader-2026.12.9-809-Fanqie.Novel.Downloader.ipa",
@@ -1649,14 +1657,6 @@
      "downloadURL": "https://github.com/POf-L/Fanqie-novel-Downloader/releases/download/unsigned-v2026.12.8-841-r904/FanqieNovelDownloader-2026.12.8-841-Fanqie.Novel.Downloader.ipa",
      "size": 8488131,
      "localizedDescription": "Fanqie Novel Downloader 2026.12.8（unsigned-v2026.12.8-841-r904）",
-     "minOSVersion": "14.0"
-    },
-    {
-     "version": "2026.11.28",
-     "date": "2026-11-28T04:48:09Z",
-     "downloadURL": "https://github.com/POf-L/Fanqie-novel-Downloader/releases/download/unsigned-v2026.11.28-430-r899/FanqieNovelDownloader-2026.11.28-430-Fanqie.Novel.Downloader.ipa",
-     "size": 8340442,
-     "localizedDescription": "Fanqie Novel Downloader 2026.11.28（unsigned-v2026.11.28-430-r899）",
      "minOSVersion": "14.0"
     }
    ],
@@ -2606,6 +2606,14 @@
    "tintColor": "#8E8E93",
    "versions": [
     {
+     "version": "2.6.6",
+     "date": "2026-12-12T02:34:33Z",
+     "downloadURL": "https://github.com/Kototoro-app/Kototoro/releases/download/v2.6.6/Kototoro-2.6.6-ios-release-unsigned.ipa",
+     "size": 101842977,
+     "localizedDescription": "Kototoro 2.6.6（v2.6.6）",
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "2.6.5",
      "date": "2026-12-09T14:39:36Z",
      "downloadURL": "https://github.com/Kototoro-app/Kototoro/releases/download/v2.6.5/Kototoro-2.6.5-ios-release-unsigned.ipa",
@@ -2619,14 +2627,6 @@
      "downloadURL": "https://github.com/Kototoro-app/Kototoro/releases/download/v2.6.4/Kototoro-2.6.4-ios-release-unsigned.ipa",
      "size": 101621115,
      "localizedDescription": "Kototoro 2.6.4（v2.6.4）",
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "2.6.3",
-     "date": "2026-12-08T17:28:47Z",
-     "downloadURL": "https://github.com/Kototoro-app/Kototoro/releases/download/v2.6.3/Kototoro-2.6.3-ios-release-unsigned.ipa",
-     "size": 101615467,
-     "localizedDescription": "Kototoro 2.6.3（v2.6.3）",
      "minOSVersion": "26.0"
     }
    ],
@@ -2682,6 +2682,14 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "1.0.73",
+     "date": "2026-12-11T23:51:31Z",
+     "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.73/LiLite-1.0.73-unsigned.ipa",
+     "size": 38424180,
+     "localizedDescription": "LiLite 1.0.73（v1.0.73）",
+     "minOSVersion": "17.0"
+    },
+    {
      "version": "1.0.72",
      "date": "2026-12-11T14:49:54Z",
      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.72/LiLite-1.0.72-unsigned.ipa",
@@ -2695,14 +2703,6 @@
      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.71/LiLite-1.0.71-unsigned.ipa",
      "size": 37794235,
      "localizedDescription": "LiLite 1.0.71（v1.0.71）",
-     "minOSVersion": "17.0"
-    },
-    {
-     "version": "1.0.70",
-     "date": "2026-12-09T18:18:50Z",
-     "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.70/LiLite-1.0.70-unsigned.ipa",
-     "size": 37697627,
-     "localizedDescription": "LiLite 1.0.70（v1.0.70）",
      "minOSVersion": "17.0"
     }
    ],
@@ -2835,9 +2835,9 @@
    "versions": [
     {
      "version": "0.3.0",
-     "date": "2026-12-11T06:40:59Z",
+     "date": "2026-12-12T05:42:40Z",
      "downloadURL": "https://github.com/apache/maka/releases/download/nightly/Maka-nightly-ios-arm64.ipa",
-     "size": 30003108,
+     "size": 30033623,
      "localizedDescription": "Maka 0.3.0（nightly）",
      "minOSVersion": "15.0"
     }
@@ -4393,9 +4393,9 @@
    "versions": [
     {
      "version": "0.1.0",
-     "date": "2026-12-09T23:21:53Z",
+     "date": "2026-12-12T02:51:08Z",
      "downloadURL": "https://github.com/swipt-automation/swipt/releases/download/nightly/Swipt.ipa",
-     "size": 65667311,
+     "size": 65661856,
      "localizedDescription": "Swipt 0.1.0（nightly）",
      "minOSVersion": "16.4"
     }
@@ -5152,6 +5152,14 @@
    "tintColor": "#34C759",
    "versions": [
     {
+     "version": "0.4.5.87",
+     "date": "2026-12-12T01:48:58Z",
+     "downloadURL": "https://github.com/bennytsai1234/Night-Reader/releases/download/v0.4.5-beta.87/night-reader-unsigned.ipa",
+     "size": 19916135,
+     "localizedDescription": "夜讀 0.4.5.87（v0.4.5-beta.87）",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "0.4.4",
      "date": "2026-12-07T02:16:27Z",
      "downloadURL": "https://github.com/bennytsai1234/Night-Reader/releases/download/v0.4.4/night-reader-unsigned.ipa",
@@ -5165,14 +5173,6 @@
      "downloadURL": "https://github.com/bennytsai1234/Night-Reader/releases/download/v0.4.4-beta.21/night-reader-unsigned.ipa",
      "size": 19578799,
      "localizedDescription": "夜讀 0.4.4.21（v0.4.4-beta.21）",
-     "minOSVersion": "15.0"
-    },
-    {
-     "version": "0.4.3",
-     "date": "2026-11-26T16:45:19Z",
-     "downloadURL": "https://github.com/bennytsai1234/Night-Reader/releases/download/v0.4.3/night-reader-unsigned.ipa",
-     "size": 19552290,
-     "localizedDescription": "夜讀 0.4.3（v0.4.3）",
      "minOSVersion": "15.0"
     }
    ],
@@ -5757,9 +5757,9 @@
    "versions": [
     {
      "version": "1.0.0",
-     "date": "2026-12-10T13:37:06Z",
-     "downloadURL": "https://github.com/never88gone/THLRedGuo/releases/download/v1.0.0/THLRedLook-1.0.0%2B263442125-ios.ipa",
-     "size": 47855862,
+     "date": "2026-12-12T04:59:55Z",
+     "downloadURL": "https://github.com/never88gone/THLRedGuo/releases/download/v1.0.0/THLRedLook-1.0.0%2B263461245-ios.ipa",
+     "size": 47862671,
      "localizedDescription": "糖葫芦Haw 1.0.0（v1.0.0）",
      "minOSVersion": "15.1"
     }
