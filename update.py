@@ -264,6 +264,29 @@ def save_if_changed(path, old, new, *, sorted_keys=False):
         tmp.unlink(missing_ok=True)
 
 
+def apply_version_pins(src, path):
+    """Keep explicitly selected official assets across automatic refreshes."""
+    if not path.exists():
+        return src
+    pins = json.loads(path.read_text(encoding='utf-8'))
+    if not isinstance(pins, dict) or any(not isinstance(k, str) or not repo_key(v) for k, v in pins.items()):
+        raise ValueError('version_pins.json: invalid bundle or official IPA URL')
+    apps = []
+    found = set()
+    for app in src['apps']:
+        bid = app['bundleIdentifier']
+        if bid in pins:
+            versions = [v for v in app['versions'] if v['downloadURL'] == pins[bid]]
+            if len(versions) != 1:
+                raise ValueError('pinned IPA missing from source; refusing to replace it')
+            app = {**app, 'versions': versions, 'subtitle': f"{app['developerName']} · 1 个版本"}
+            found.add(bid)
+        apps.append(app)
+    if found != set(pins):
+        raise ValueError('pinned bundle missing from source')
+    return {**src, 'apps': apps}
+
+
 def sync(site, *, dry_run=False, repos=(), jobs=8):
     direct_path = site / 'source.json'
     mirror_path = site / 'source_mirror.json'
@@ -278,7 +301,8 @@ def sync(site, *, dry_run=False, repos=(), jobs=8):
         missing = requested - {key_for_row(r) for r in rows}
         if missing:
             raise ValueError('requested repo was not present in the iOS catalog or extra_repos.json')
-    by_url = baseline_index(old)
+    pinned = apply_version_pins(old, site.parent / 'version_pins.json')
+    by_url = baseline_index(pinned)
     ok = []
     failures = []
     rejected = 0
@@ -293,7 +317,12 @@ def sync(site, *, dry_run=False, repos=(), jobs=8):
     if not any(entries for _, entries in ok):
         raise RuntimeError('no valid IPA records were confirmed; the last good source was kept')
     new_cache = dict(cache)
-    direct = merge(old, ok, new_cache)
+    pin_path = site.parent / 'version_pins.json'
+    pins = json.loads(pin_path.read_text(encoding='utf-8')) if pin_path.exists() else {}
+    ok = [(row, [item for item in entries
+                 if item[2]['bundle'] not in pins or item[0] == pins[item[2]['bundle']]])
+          for row, entries in ok]
+    direct = apply_version_pins(merge(pinned, ok, new_cache), pin_path)
     mirrored = mirror_feed(direct, old_mirror)
     if len(new_cache) > 3000:
         ordered = sorted(new_cache.items(), key=lambda p: p[1]['date'], reverse=True)

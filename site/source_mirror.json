@@ -2016,22 +2016,6 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
-     "version": "0.16.1",
-     "date": "2026-12-07T17:03:44Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.16.1/HentaiPark-0.16.1-90-ios-arm64-unsigned.ipa",
-     "size": 15545295,
-     "localizedDescription": "HentaiPark 0.16.1（v0.16.1）",
-     "minOSVersion": "15.0"
-    },
-    {
-     "version": "0.16.0",
-     "date": "2026-12-07T13:01:58Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.16.0/HentaiPark-0.16.0-89-ios-arm64-unsigned.ipa",
-     "size": 15463896,
-     "localizedDescription": "HentaiPark 0.16.0（v0.16.0）",
-     "minOSVersion": "15.0"
-    },
-    {
      "version": "0.15.6",
      "date": "2026-12-05T19:42:57Z",
      "downloadURL": "https://gh-proxy.com/https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.15.6/HentaiPark-0.15.6-87-ios-arm64-unsigned.ipa",
@@ -2040,7 +2024,7 @@
      "localizedDescription": "HentaiPark 0.15.6（v0.15.6）"
     }
    ],
-   "subtitle": "twobirdsfly · 3 个版本",
+   "subtitle": "twobirdsfly · 1 个版本",
    "localizedDescription": "HentaiPark 是一款 Android 多站成人内容聚合客户端，把漫画、图集、视频、小说与游戏资源聚到一个应用里，支持多站聚合搜索、排行榜、离线下载与书架追更，内容全部来自第三方站点，仅限成年人使用。",
    "screenshots": []
   },
