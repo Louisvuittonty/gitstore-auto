@@ -168,28 +168,28 @@
    "tintColor": "#8E8E93",
    "versions": [
     {
-     "version": "2.5.2",
-     "date": "2026-10-19T11:35:11Z",
-     "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v2.5.2/airbeep-v2.5.2-unsigned.ipa",
-     "size": 5880046,
-     "minOSVersion": "18.0",
-     "localizedDescription": "AirBeep 2.5.2（v2.5.2）"
+     "version": "3.0.2",
+     "date": "2026-12-12T09:09:22Z",
+     "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.2/airbeep-v3.0.2-unsigned.ipa",
+     "size": 2791863,
+     "localizedDescription": "AirBeep 3.0.2（v3.0.2）",
+     "minOSVersion": "18.1"
     },
     {
-     "version": "2.5.1",
-     "date": "2026-10-18T05:52:54Z",
-     "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v2.5.1/airbeep-v2.5.1-unsigned.ipa",
-     "size": 5876450,
-     "minOSVersion": "18.0",
-     "localizedDescription": "AirBeep 2.5.1（v2.5.1）"
+     "version": "3.0.1",
+     "date": "2026-12-12T08:34:51Z",
+     "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.1/airbeep-v3.0.1-unsigned.ipa",
+     "size": 2780273,
+     "localizedDescription": "AirBeep 3.0.1（v3.0.1）",
+     "minOSVersion": "18.1"
     },
     {
-     "version": "2.4.1",
-     "date": "2026-10-16T16:45:23Z",
-     "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v2.4.1/airbeep-v2.4.1-unsigned.ipa",
-     "size": 5834482,
-     "minOSVersion": "26.0",
-     "localizedDescription": "AirBeep 2.4.1（v2.4.1）"
+     "version": "3.0.0",
+     "date": "2026-12-12T07:48:24Z",
+     "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.0/airbeep-v3.0.0-unsigned.ipa",
+     "size": 2780073,
+     "localizedDescription": "AirBeep 3.0.0（v3.0.0）",
+     "minOSVersion": "18.1"
     }
    ],
    "subtitle": "LinkPass888 · 3 个版本",
@@ -206,6 +206,14 @@
    "tintColor": "#8E8E93",
    "versions": [
     {
+     "version": "0.4.4",
+     "date": "2026-12-12T08:32:32Z",
+     "downloadURL": "https://github.com/sqlpxc/airhand/releases/download/v0.4.4-rc.1/Airhand_0.4.4-rc.1_ios-unsigned.ipa",
+     "size": 7139944,
+     "localizedDescription": "Airhand 0.4.4（v0.4.4-rc.1）",
+     "minOSVersion": "17.0"
+    },
+    {
      "version": "0.4.3",
      "date": "2026-12-08T11:08:07Z",
      "downloadURL": "https://github.com/sqlpxc/airhand/releases/download/v0.4.3/Airhand_0.4.3_ios-unsigned.ipa",
@@ -220,14 +228,6 @@
      "size": 7137739,
      "localizedDescription": "Airhand 0.4.2（v0.4.2）",
      "minOSVersion": "17.0"
-    },
-    {
-     "version": "0.4.1",
-     "date": "2026-11-29T10:07:42Z",
-     "downloadURL": "https://github.com/sqlpxc/airhand/releases/download/v0.4.1/Airhand_0.4.1_ios-unsigned.ipa",
-     "size": 6618587,
-     "minOSVersion": "17.0",
-     "localizedDescription": "Airhand 0.4.1（v0.4.1）"
     }
    ],
    "subtitle": "sqlpxc · 3 个版本",
@@ -874,6 +874,14 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "1.3.3",
+     "date": "2026-12-12T08:35:47Z",
+     "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.3%2B0/BiliSail-1.3.3%2B0-ios-arm64-unsigned.ipa",
+     "size": 48794934,
+     "localizedDescription": "BiliSail 1.3.3（v1.3.3+0）",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "1.3.2",
      "date": "2026-12-10T17:38:04Z",
      "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.2%2B9/BiliSail-1.3.2%2B9-ios-arm64-unsigned.ipa",
@@ -882,7 +890,7 @@
      "minOSVersion": "15.0"
     }
    ],
-   "subtitle": "CKopoer · 1 个版本",
+   "subtitle": "CKopoer · 2 个版本",
    "localizedDescription": "BiliSail（哔帆）是一款基于 Flutter 的跨平台哔哩哔哩第三方客户端，覆盖 Windows、Android、macOS、iOS 与 Linux，用于浏览视频影视与直播、管理弹幕和离线下载。",
    "screenshots": []
   },
@@ -1637,10 +1645,10 @@
    "versions": [
     {
      "version": "2026.12.12",
-     "date": "2026-12-12T04:04:08Z",
-     "downloadURL": "https://github.com/POf-L/Fanqie-novel-Downloader/releases/download/unsigned-v2026.12.12-346-r909/FanqieNovelDownloader-2026.12.12-346-Fanqie.Novel.Downloader.ipa",
-     "size": 8596071,
-     "localizedDescription": "Fanqie Novel Downloader 2026.12.12（unsigned-v2026.12.12-346-r909）",
+     "date": "2026-12-12T07:33:44Z",
+     "downloadURL": "https://github.com/POf-L/Fanqie-novel-Downloader/releases/download/unsigned-v2026.12.12-716-r912/FanqieNovelDownloader-2026.12.12-716-Fanqie.Novel.Downloader.ipa",
+     "size": 8596840,
+     "localizedDescription": "Fanqie Novel Downloader 2026.12.12（unsigned-v2026.12.12-716-r912）",
      "minOSVersion": "14.0"
     },
     {
@@ -2364,27 +2372,27 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
-     "version": "1.0.22",
-     "date": "2026-12-11T08:14:49Z",
-     "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.22-release/STV-1.0.22b23-unsigned.ipa",
-     "size": 60982156,
-     "localizedDescription": "i短剧 1.0.22（v1.0.22-release）",
+     "version": "1.0.26",
+     "date": "2026-12-12T10:13:48Z",
+     "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.26-release/STV-1.0.26b27-unsigned.ipa",
+     "size": 61537895,
+     "localizedDescription": "i短剧 1.0.26（v1.0.26-release）",
      "minOSVersion": "16.0"
     },
     {
-     "version": "1.0.21",
-     "date": "2026-12-10T11:03:27Z",
-     "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.21-release/STV-1.0.21b22-unsigned.ipa",
-     "size": 60809009,
-     "localizedDescription": "i短剧 1.0.21（v1.0.21-release）",
+     "version": "1.0.24",
+     "date": "2026-12-12T08:38:34Z",
+     "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.24-release/STV-1.0.24b25-unsigned.ipa",
+     "size": 61539155,
+     "localizedDescription": "i短剧 1.0.24（v1.0.24-release）",
      "minOSVersion": "16.0"
     },
     {
-     "version": "1.0.20",
-     "date": "2026-12-10T07:38:32Z",
-     "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.20-release/STV-1.0.20b21-unsigned.ipa",
-     "size": 60749124,
-     "localizedDescription": "i短剧 1.0.20（v1.0.20-release）",
+     "version": "1.0.23",
+     "date": "2026-12-12T06:49:46Z",
+     "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.23-release/STV-1.0.23b24-unsigned.ipa",
+     "size": 61310730,
+     "localizedDescription": "i短剧 1.0.23（v1.0.23-release）",
      "minOSVersion": "16.0"
     }
    ],
@@ -2682,6 +2690,14 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "1.0.74",
+     "date": "2026-12-12T07:43:58Z",
+     "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.74/LiLite-1.0.74-unsigned.ipa",
+     "size": 38807774,
+     "localizedDescription": "LiLite 1.0.74（v1.0.74）",
+     "minOSVersion": "17.0"
+    },
+    {
      "version": "1.0.73",
      "date": "2026-12-11T23:51:31Z",
      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.73/LiLite-1.0.73-unsigned.ipa",
@@ -2695,14 +2711,6 @@
      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.72/LiLite-1.0.72-unsigned.ipa",
      "size": 38264595,
      "localizedDescription": "LiLite 1.0.72（v1.0.72）",
-     "minOSVersion": "17.0"
-    },
-    {
-     "version": "1.0.71",
-     "date": "2026-12-11T01:26:00Z",
-     "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.71/LiLite-1.0.71-unsigned.ipa",
-     "size": 37794235,
-     "localizedDescription": "LiLite 1.0.71（v1.0.71）",
      "minOSVersion": "17.0"
     }
    ],
@@ -2962,6 +2970,14 @@
    "tintColor": "#8E8E93",
    "versions": [
     {
+     "version": "1.3.15",
+     "date": "2026-12-12T06:23:33Z",
+     "downloadURL": "https://github.com/sobranie2406/modureader/releases/download/v1.3.15/Modu-1.3.15-ios-arm64.ipa",
+     "size": 70436502,
+     "localizedDescription": "Modu 1.3.15（v1.3.15）",
+     "minOSVersion": "16.0"
+    },
+    {
      "version": "1.3.14",
      "date": "2026-12-05T13:53:20Z",
      "downloadURL": "https://github.com/sobranie2406/modureader/releases/download/v1.3.14/Modu-1.3.14-ios-arm64.ipa",
@@ -2976,14 +2992,6 @@
      "size": 52537520,
      "minOSVersion": "16.0",
      "localizedDescription": "Modu 1.3.13（v1.3.13）"
-    },
-    {
-     "version": "1.3.12",
-     "date": "2026-11-26T03:05:35Z",
-     "downloadURL": "https://github.com/sobranie2406/modureader/releases/download/v1.3.12/Modu-1.3.12-ios-arm64.ipa",
-     "size": 52463638,
-     "minOSVersion": "16.0",
-     "localizedDescription": "Modu 1.3.12（v1.3.12）"
     }
    ],
    "subtitle": "sobranie2406 · 3 个版本",
@@ -4136,6 +4144,14 @@
    "tintColor": "#8E8E93",
    "versions": [
     {
+     "version": "2.5.2",
+     "date": "2026-12-12T09:51:33Z",
+     "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.5.2/Swift-C001APK-unsigned.ipa",
+     "size": 10450528,
+     "localizedDescription": "S001 2.5.2（v2.5.2）",
+     "minOSVersion": "26.1"
+    },
+    {
      "version": "2.3.1",
      "date": "2026-12-06T16:37:59Z",
      "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.3.1/Swift-C001APK-unsigned.ipa",
@@ -4149,14 +4165,6 @@
      "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.3.0/Swift-C001APK-unsigned.ipa",
      "size": 10513051,
      "localizedDescription": "S001 2.3.0（v2.3.0）",
-     "minOSVersion": "26.1"
-    },
-    {
-     "version": "2.2.7",
-     "date": "2026-12-03T14:22:42Z",
-     "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.7/Swift-C001APK-unsigned.ipa",
-     "size": 10354082,
-     "localizedDescription": "S001 2.2.7（v2.2.7）",
      "minOSVersion": "26.1"
     }
    ],
@@ -4838,6 +4846,14 @@
    "tintColor": "#34C759",
    "versions": [
     {
+     "version": "0.6.1",
+     "date": "2026-12-12T06:35:55Z",
+     "downloadURL": "https://github.com/debpalash/VoiceStudio/releases/download/v0.6.1-beta.1/VoiceStudio-0.6.1-beta.1-ios-unsigned.ipa",
+     "size": 25400632,
+     "localizedDescription": "VoiceStudio 0.6.1（v0.6.1-beta.1）",
+     "minOSVersion": "17.0"
+    },
+    {
      "version": "0.6.0",
      "date": "2026-12-08T22:57:46Z",
      "downloadURL": "https://github.com/debpalash/VoiceStudio/releases/download/v0.6.0/VoiceStudio-0.6.0-ios-unsigned.ipa",
@@ -4852,14 +4868,6 @@
      "size": 25354419,
      "localizedDescription": "VoiceStudio 0.5.10（v0.5.10）",
      "minOSVersion": "17.0"
-    },
-    {
-     "version": "0.5.9",
-     "date": "2026-12-01T12:45:42Z",
-     "downloadURL": "https://github.com/debpalash/VoiceStudio/releases/download/v0.5.9-beta.12/VoiceStudio-0.5.9-beta.12-ios-unsigned.ipa",
-     "size": 25269936,
-     "minOSVersion": "17.0",
-     "localizedDescription": "VoiceStudio 0.5.9（v0.5.9-beta.12）"
     }
    ],
    "subtitle": "debpalash · 3 个版本",
@@ -5666,6 +5674,14 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "1.5.9",
+     "date": "2026-12-12T07:09:08Z",
+     "downloadURL": "https://github.com/upchr/meow/releases/download/release-v1.5.9/Meow-unsigned.ipa",
+     "size": 108664060,
+     "localizedDescription": "猫窝 1.5.9（release-v1.5.9）",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "1.5.8",
      "date": "2026-12-11T02:17:54Z",
      "downloadURL": "https://github.com/upchr/meow/releases/download/release-v1.5.8/Meow-unsigned.ipa",
@@ -5679,14 +5695,6 @@
      "downloadURL": "https://github.com/upchr/meow/releases/download/release-v1.5.7/Meow-unsigned.ipa",
      "size": 107848839,
      "localizedDescription": "猫窝 1.5.7（release-v1.5.7）",
-     "minOSVersion": "15.0"
-    },
-    {
-     "version": "1.5.6",
-     "date": "2026-12-08T10:50:24Z",
-     "downloadURL": "https://github.com/upchr/meow/releases/download/release-v1.5.6/Meow-unsigned.ipa",
-     "size": 107846525,
-     "localizedDescription": "猫窝 1.5.6（release-v1.5.6）",
      "minOSVersion": "15.0"
     }
    ],
@@ -5757,9 +5765,9 @@
    "versions": [
     {
      "version": "1.0.0",
-     "date": "2026-12-12T04:59:55Z",
-     "downloadURL": "https://github.com/never88gone/THLRedGuo/releases/download/v1.0.0/THLRedLook-1.0.0%2B263461245-ios.ipa",
-     "size": 47862671,
+     "date": "2026-12-12T07:17:27Z",
+     "downloadURL": "https://github.com/never88gone/THLRedGuo/releases/download/v1.0.0/THLRedLook-1.0.0%2B263461504-ios.ipa",
+     "size": 47862659,
      "localizedDescription": "糖葫芦Haw 1.0.0（v1.0.0）",
      "minOSVersion": "15.1"
     }
