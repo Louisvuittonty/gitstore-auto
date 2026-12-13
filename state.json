@@ -384,6 +384,18 @@
    ],
    "version": "0.1.23"
   },
+  "https://github.com/Aminark/legado-ios/releases/download/v0.1.24/legado-ios-v0.1.24-build39-unsigned.ipa": {
+   "bundle": "com.epiboly.legado",
+   "date": "2026-12-12T20:45:44Z",
+   "minOS": "15.0",
+   "name": "小浣熊阅读",
+   "stamp": [
+    31960557,
+    "2026-12-12T20:45:44Z",
+    "2026-12-12T20:45:24Z"
+   ],
+   "version": "0.1.24"
+  },
   "https://github.com/AneryCoft/course_helper/releases/download/v1.2.4/CourseHelper_1.2.4_unsigned.ipa": {
    "bundle": "com.anerycoft.coursehelper",
    "date": "2026-11-20T01:38:19Z",
@@ -539,6 +551,18 @@
     "2026-12-10T02:39:01Z"
    ],
    "version": "1.14.2"
+  },
+  "https://github.com/AprDeci/bili-music/releases/download/v1.14.3/bili-music-v1.14.3.ipa": {
+   "bundle": "com.example.bilimusic",
+   "date": "2026-12-13T05:02:15Z",
+   "minOS": "15.0",
+   "name": "Bilimusic",
+   "stamp": [
+    17405335,
+    "2026-12-13T04:59:29Z",
+    "2026-12-13T05:02:15Z"
+   ],
+   "version": "1.14.3"
   },
   "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.5/Swift-C001APK-unsigned.ipa": {
    "bundle": "app.asxw.s001.ios",
@@ -789,6 +813,18 @@
     48844074,
     "2026-12-12T14:45:31Z",
     "2026-12-12T14:41:16Z"
+   ],
+   "version": "1.3.3"
+  },
+  "https://github.com/CKopoer/BiliSail/releases/download/v1.3.3%2B2/BiliSail-1.3.3%2B2-ios-arm64-unsigned.ipa": {
+   "bundle": "dev.bilisail.bilisail",
+   "date": "2026-12-13T03:33:37Z",
+   "minOS": "15.0",
+   "name": "BiliSail",
+   "stamp": [
+    48999189,
+    "2026-12-13T03:33:37Z",
+    "2026-12-13T03:14:56Z"
    ],
    "version": "1.3.3"
   },
@@ -1415,6 +1451,18 @@
     "2026-12-12T02:34:33Z"
    ],
    "version": "2.6.6"
+  },
+  "https://github.com/Kototoro-app/Kototoro/releases/download/v2.6.7/Kototoro-2.6.7-ios-release-unsigned.ipa": {
+   "bundle": "org.skepsun.kototoro.ios",
+   "date": "2026-12-13T05:04:32Z",
+   "minOS": "26.0",
+   "name": "Kototoro",
+   "stamp": [
+    102005081,
+    "2026-12-13T04:25:05Z",
+    "2026-12-13T05:04:32Z"
+   ],
+   "version": "2.6.7"
   },
   "https://github.com/L1Xu4n/FocuBili/releases/download/v1.8.1/FocuBili-v1.8.1-ios-unsigned.ipa": {
    "bundle": "com.focubili.app",
@@ -2064,6 +2112,30 @@
    ],
    "version": "2026.12.12"
   },
+  "https://github.com/POf-L/Fanqie-novel-Downloader/releases/download/unsigned-v2026.12.13-351-r917/FanqieNovelDownloader-2026.12.13-351-Fanqie.Novel.Downloader.ipa": {
+   "bundle": "com.pofl.fanqienoveldownloader",
+   "date": "2026-12-13T04:08:04Z",
+   "minOS": "14.0",
+   "name": "Fanqie Novel Downloader",
+   "stamp": [
+    8600830,
+    "2026-12-13T04:08:04Z",
+    "2026-12-13T03:59:48Z"
+   ],
+   "version": "2026.12.13"
+  },
+  "https://github.com/POf-L/Fanqie-novel-Downloader/releases/download/unsigned-v2026.12.13-807-r919/FanqieNovelDownloader-2026.12.13-807-Fanqie.Novel.Downloader.ipa": {
+   "bundle": "com.pofl.fanqienoveldownloader",
+   "date": "2026-12-13T08:23:35Z",
+   "minOS": "14.0",
+   "name": "Fanqie Novel Downloader",
+   "stamp": [
+    8605154,
+    "2026-12-13T08:23:35Z",
+    "2026-12-13T08:14:48Z"
+   ],
+   "version": "2026.12.13"
+  },
   "https://github.com/POf-L/Fanqie-novel-Downloader/releases/download/unsigned-v2026.12.8-841-r904/FanqieNovelDownloader-2026.12.8-841-Fanqie.Novel.Downloader.ipa": {
    "bundle": "com.pofl.fanqienoveldownloader",
    "date": "2026-12-08T09:01:37Z",
@@ -2087,6 +2159,30 @@
     "2026-12-09T08:16:01Z"
    ],
    "version": "2026.12.9"
+  },
+  "https://github.com/Pilipala9919/MarcoMovie/releases/download/appletv-v0.2.1/MarcoMovie-0.2.1-appletv-unsigned.ipa": {
+   "bundle": "com.pilipala.marcoMovie.tv",
+   "date": "2026-12-13T01:35:22Z",
+   "minOS": "16.0",
+   "name": "Marco Movie",
+   "stamp": [
+    4901180,
+    "2026-12-13T01:35:22Z",
+    "2026-12-13T01:34:50Z"
+   ],
+   "version": "0.2.1"
+  },
+  "https://github.com/Pilipala9919/MarcoMovie/releases/download/appletv-v0.2.1/MarcoMovie-0.2.1-tvos-appletv-unsigned.ipa": {
+   "bundle": "com.pilipala.marcoMovie.tv",
+   "date": "2026-12-13T01:35:22Z",
+   "minOS": "16.0",
+   "name": "Marco Movie",
+   "stamp": [
+    4901180,
+    "2026-12-13T01:35:22Z",
+    "2026-12-13T01:34:49Z"
+   ],
+   "version": "0.2.1"
   },
   "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.0/MarcoMovie-0.8.0-ios-iphone-ipad-unsigned.ipa": {
    "bundle": "com.pilipala.marcoMovie",
@@ -2628,6 +2724,30 @@
    ],
    "version": "2.3.7"
   },
+  "https://github.com/Spyou/Zangetsu/releases/download/v2.3.8.1/Zangetsu-v2.3.6%2B23704-apple-tv.ipa": {
+   "bundle": "com.spyou.zangetsu",
+   "date": "2026-12-12T21:14:40Z",
+   "minOS": "15.0",
+   "name": "Zangetsu",
+   "stamp": [
+    29094864,
+    "2026-12-11T20:30:31Z",
+    "2026-12-12T21:14:40Z"
+   ],
+   "version": "2.3.6"
+  },
+  "https://github.com/Spyou/Zangetsu/releases/download/v2.3.8.1/Zangetsu-v2.3.6%2B23704-iOS.ipa": {
+   "bundle": "com.spyou.zangetsu",
+   "date": "2026-12-12T21:16:26Z",
+   "minOS": "15.0",
+   "name": "Zangetsu",
+   "stamp": [
+    69038309,
+    "2026-12-11T20:30:31Z",
+    "2026-12-12T21:16:26Z"
+   ],
+   "version": "2.3.6"
+  },
   "https://github.com/Stapxs/Stapxs-QQ-Lite-2.0/releases/download/v3.4.0/Stapxs.QQ.Lite-3.4.0.ipa": {
    "bundle": "cn.stapxs.webqq",
    "date": "2026-05-08T08:20:51Z",
@@ -2834,13 +2954,13 @@
   },
   "https://github.com/SyncweApp/syncwe/releases/download/v4.5.0%2B2053/syncwe_ios_4.5.0%2B2053.ipa": {
    "bundle": "com.watch.syncwe",
-   "date": "2026-12-12T17:04:49Z",
+   "date": "2026-12-13T06:35:09Z",
    "minOS": "15.4",
    "name": "Syncwe",
    "stamp": [
-    45725114,
+    46105073,
     "2026-12-12T15:09:42Z",
-    "2026-12-12T17:04:49Z"
+    "2026-12-13T06:35:09Z"
    ],
    "version": "4.5.0"
   },
@@ -3791,6 +3911,30 @@
     "2026-12-07T02:16:27Z"
    ],
    "version": "0.4.4"
+  },
+  "https://github.com/bennytsai1234/Night-Reader/releases/download/v0.4.5-beta.109/night-reader-unsigned.ipa": {
+   "bundle": "com.inkpage.reader",
+   "date": "2026-12-13T07:11:12Z",
+   "minOS": "15.0",
+   "name": "夜讀",
+   "stamp": [
+    19973069,
+    "2026-12-13T07:03:54Z",
+    "2026-12-13T07:11:12Z"
+   ],
+   "version": "0.4.5.109"
+  },
+  "https://github.com/bennytsai1234/Night-Reader/releases/download/v0.4.5-beta.110/night-reader-unsigned.ipa": {
+   "bundle": "com.inkpage.reader",
+   "date": "2026-12-13T07:57:34Z",
+   "minOS": "15.0",
+   "name": "夜讀",
+   "stamp": [
+    19972254,
+    "2026-12-13T07:48:38Z",
+    "2026-12-13T07:57:34Z"
+   ],
+   "version": "0.4.5.110"
   },
   "https://github.com/bennytsai1234/Night-Reader/releases/download/v0.4.5-beta.87/night-reader-unsigned.ipa": {
    "bundle": "com.inkpage.reader",
@@ -5952,6 +6096,18 @@
    ],
    "version": "2.66"
   },
+  "https://github.com/maxrave-dev/SimpMusic/releases/download/v2.8.0/SimpMusic-2.8.0-d210293-unsigned.ipa": {
+   "bundle": "com.maxrave.simpmusic",
+   "date": "2026-12-12T10:26:05Z",
+   "minOS": "16.0",
+   "name": "SimpMusic",
+   "stamp": [
+    33894555,
+    "2026-12-12T10:26:05Z",
+    "2026-12-12T09:55:55Z"
+   ],
+   "version": "2.8.0"
+  },
   "https://github.com/mengangs/RubyReel/releases/download/v1.1.0/RubyReel-v1.1.0-unsigned.ipa": {
    "bundle": "com.example.RubyReel",
    "date": "2026-11-27T06:57:11Z",
@@ -6300,6 +6456,18 @@
    ],
    "version": "1.0.26"
   },
+  "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.27-release/STV-1.0.27b28-unsigned.ipa": {
+   "bundle": "com.local.STV",
+   "date": "2026-12-13T05:18:51Z",
+   "minOS": "16.0",
+   "name": "i短剧",
+   "stamp": [
+    61597025,
+    "2026-12-13T05:18:51Z",
+    "2026-12-13T05:18:48Z"
+   ],
+   "version": "1.0.27"
+  },
   "https://github.com/netdoc1978/JiangHaoHuai-TV/releases/download/v2.23.2/JiangHaoHuaiTV-iPad-unsigned.ipa": {
    "bundle": "cn.jianghaohuai.tv",
    "date": "2026-11-16T06:45:13Z",
@@ -6372,15 +6540,27 @@
    ],
    "version": "1.0.0"
   },
+  "https://github.com/never88gone/THLRedGuo/releases/download/v1.0.0/THLRedLook-1.0.0%2B263471341-ios.ipa": {
+   "bundle": "com.never88gone.redlook",
+   "date": "2026-12-13T05:53:25Z",
+   "minOS": "15.1",
+   "name": "糖葫芦Haw",
+   "stamp": [
+    47946303,
+    "2026-11-07T15:12:04Z",
+    "2026-12-13T05:53:25Z"
+   ],
+   "version": "1.0.0"
+  },
   "https://github.com/never88gone/THLRedGuo/releases/download/v1.0.0/THLRedLook-1.0.0-tvos-signed.ipa": {
    "bundle": "com.never88gone.redlook",
-   "date": "2026-12-12T07:10:19Z",
+   "date": "2026-12-13T05:47:48Z",
    "minOS": "17.0",
    "name": "糖葫芦Haw",
    "stamp": [
-    21618270,
+    21619671,
     "2026-11-07T15:12:04Z",
-    "2026-12-12T07:10:19Z"
+    "2026-12-13T05:47:48Z"
    ],
    "version": "1.0.0"
   },
@@ -7178,13 +7358,13 @@
   },
   "https://github.com/swipt-automation/swipt/releases/download/nightly/Swipt.ipa": {
    "bundle": "io.nekohasekai.swipt",
-   "date": "2026-12-12T02:51:08Z",
+   "date": "2026-12-13T01:25:46Z",
    "minOS": "16.4",
    "name": "Swipt",
    "stamp": [
-    65661856,
-    "2026-12-12T02:51:08Z",
-    "2026-12-12T02:51:05Z"
+    65666672,
+    "2026-12-13T01:25:46Z",
+    "2026-12-13T01:25:43Z"
    ],
    "version": "0.1.0"
   },
@@ -7560,6 +7740,18 @@
    ],
    "version": "3.0.1"
   },
+  "https://github.com/ucxn/Bili.Libre.Speed/releases/download/3.0.1.12/PiliBro_ios_3.0.1%2B261213-043459.ipa": {
+   "bundle": "org.BroTech.gege.pilibro",
+   "date": "2026-12-12T23:12:02Z",
+   "minOS": "15.0",
+   "name": "PiliBro",
+   "stamp": [
+    29820950,
+    "2026-12-12T23:12:02Z",
+    "2026-12-12T20:51:00Z"
+   ],
+   "version": "3.0.1"
+  },
   "https://github.com/ucxn/Bili.Libre.Speed/releases/download/3.0.1.5/PiliBro_ios_3.0.1%2B261209-035203.ipa": {
    "bundle": "org.BroTech.gege.pilibro",
    "date": "2026-12-08T20:23:30Z",
@@ -7667,6 +7859,30 @@
     "2026-12-05T03:06:45Z"
    ],
    "version": "1.5.1"
+  },
+  "https://github.com/upchr/meow/releases/download/release-v1.5.11/Meow-unsigned.ipa": {
+   "bundle": "com.meow.player.ios",
+   "date": "2026-12-13T07:30:55Z",
+   "minOS": "15.0",
+   "name": "猫窝",
+   "stamp": [
+    108679379,
+    "2026-12-13T07:30:55Z",
+    "2026-12-13T07:27:18Z"
+   ],
+   "version": "1.5.11"
+  },
+  "https://github.com/upchr/meow/releases/download/release-v1.5.11/MeowTV_03_ios_1.5.11.ipa": {
+   "bundle": "com.meow.player.ios",
+   "date": "2026-12-13T07:30:55Z",
+   "minOS": "15.0",
+   "name": "猫窝",
+   "stamp": [
+    108679379,
+    "2026-12-13T07:30:55Z",
+    "2026-12-13T07:27:18Z"
+   ],
+   "version": "1.5.11"
   },
   "https://github.com/upchr/meow/releases/download/release-v1.5.2/Meow-unsigned.ipa": {
    "bundle": "com.meow.player.ios",
@@ -8990,25 +9206,25 @@
   },
   "https://github.com/zly2006/zhihu-plus-plus/releases/download/nightly/ZhihuPlusPlus-ios-full-arm64-unsigned.ipa": {
    "bundle": "com.github.zly2006.zhihu.ios",
-   "date": "2026-12-12T19:13:41Z",
+   "date": "2026-12-13T05:48:54Z",
    "minOS": "16.0",
    "name": "Zhihu++",
    "stamp": [
-    40901463,
-    "2026-12-12T19:13:38Z",
-    "2026-12-12T19:13:41Z"
+    40920357,
+    "2026-12-13T05:48:51Z",
+    "2026-12-13T05:48:54Z"
    ],
    "version": "0.32.1"
   },
   "https://github.com/zly2006/zhihu-plus-plus/releases/download/nightly/ZhihuPlusPlusLite-ios-lite-arm64-unsigned.ipa": {
    "bundle": "com.github.zly2006.zhihu.ios.lite",
-   "date": "2026-12-12T19:13:41Z",
+   "date": "2026-12-13T05:48:54Z",
    "minOS": "16.0",
    "name": "Zhihu++ Lite",
    "stamp": [
-    21642008,
-    "2026-12-12T19:13:38Z",
-    "2026-12-12T19:13:41Z"
+    21667312,
+    "2026-12-13T05:48:51Z",
+    "2026-12-13T05:48:54Z"
    ],
    "version": "0.32.1"
   },

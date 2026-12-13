@@ -798,6 +798,14 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "1.14.3",
+     "date": "2026-12-13T05:02:15Z",
+     "downloadURL": "https://github.com/AprDeci/bili-music/releases/download/v1.14.3/bili-music-v1.14.3.ipa",
+     "size": 17405335,
+     "localizedDescription": "Bilimusic 1.14.3（v1.14.3）",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "1.14.2",
      "date": "2026-12-10T02:39:01Z",
      "downloadURL": "https://github.com/AprDeci/bili-music/releases/download/v1.14.2/bili-music-v1.14.2.ipa",
@@ -811,14 +819,6 @@
      "downloadURL": "https://github.com/AprDeci/bili-music/releases/download/v1.14.1/bili-music-v1.14.1.ipa",
      "size": 17405651,
      "localizedDescription": "Bilimusic 1.14.1（v1.14.1）",
-     "minOSVersion": "15.0"
-    },
-    {
-     "version": "1.14.0",
-     "date": "2026-12-09T08:31:00Z",
-     "downloadURL": "https://github.com/AprDeci/bili-music/releases/download/v1.14.0/bili-music-v1.14.0.ipa",
-     "size": 17404902,
-     "localizedDescription": "Bilimusic 1.14.0（v1.14.0）",
      "minOSVersion": "15.0"
     }
    ],
@@ -875,10 +875,10 @@
    "versions": [
     {
      "version": "1.3.3",
-     "date": "2026-12-12T14:45:31Z",
-     "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.3%2B1/BiliSail-1.3.3%2B1-ios-arm64-unsigned.ipa",
-     "size": 48844074,
-     "localizedDescription": "BiliSail 1.3.3（v1.3.3+1）",
+     "date": "2026-12-13T03:33:37Z",
+     "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.3%2B2/BiliSail-1.3.3%2B2-ios-arm64-unsigned.ipa",
+     "size": 48999189,
+     "localizedDescription": "BiliSail 1.3.3（v1.3.3+2）",
      "minOSVersion": "15.0"
     },
     {
@@ -1644,6 +1644,14 @@
    "tintColor": "#8E8E93",
    "versions": [
     {
+     "version": "2026.12.13",
+     "date": "2026-12-13T08:23:35Z",
+     "downloadURL": "https://github.com/POf-L/Fanqie-novel-Downloader/releases/download/unsigned-v2026.12.13-807-r919/FanqieNovelDownloader-2026.12.13-807-Fanqie.Novel.Downloader.ipa",
+     "size": 8605154,
+     "localizedDescription": "Fanqie Novel Downloader 2026.12.13（unsigned-v2026.12.13-807-r919）",
+     "minOSVersion": "14.0"
+    },
+    {
      "version": "2026.12.12",
      "date": "2026-12-12T17:13:02Z",
      "downloadURL": "https://github.com/POf-L/Fanqie-novel-Downloader/releases/download/unsigned-v2026.12.12-1624-r916/FanqieNovelDownloader-2026.12.12-1624-Fanqie.Novel.Downloader.ipa",
@@ -1657,14 +1665,6 @@
      "downloadURL": "https://github.com/POf-L/Fanqie-novel-Downloader/releases/download/unsigned-v2026.12.9-809-r905/FanqieNovelDownloader-2026.12.9-809-Fanqie.Novel.Downloader.ipa",
      "size": 8491916,
      "localizedDescription": "Fanqie Novel Downloader 2026.12.9（unsigned-v2026.12.9-809-r905）",
-     "minOSVersion": "14.0"
-    },
-    {
-     "version": "2026.12.8",
-     "date": "2026-12-08T09:01:37Z",
-     "downloadURL": "https://github.com/POf-L/Fanqie-novel-Downloader/releases/download/unsigned-v2026.12.8-841-r904/FanqieNovelDownloader-2026.12.8-841-Fanqie.Novel.Downloader.ipa",
-     "size": 8488131,
-     "localizedDescription": "Fanqie Novel Downloader 2026.12.8（unsigned-v2026.12.8-841-r904）",
      "minOSVersion": "14.0"
     }
    ],
@@ -2372,6 +2372,14 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "1.0.27",
+     "date": "2026-12-13T05:18:51Z",
+     "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.27-release/STV-1.0.27b28-unsigned.ipa",
+     "size": 61597025,
+     "localizedDescription": "i短剧 1.0.27（v1.0.27-release）",
+     "minOSVersion": "16.0"
+    },
+    {
      "version": "1.0.26",
      "date": "2026-12-12T10:13:48Z",
      "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.26-release/STV-1.0.26b27-unsigned.ipa",
@@ -2385,14 +2393,6 @@
      "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.24-release/STV-1.0.24b25-unsigned.ipa",
      "size": 61539155,
      "localizedDescription": "i短剧 1.0.24（v1.0.24-release）",
-     "minOSVersion": "16.0"
-    },
-    {
-     "version": "1.0.23",
-     "date": "2026-12-12T06:49:46Z",
-     "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.23-release/STV-1.0.23b24-unsigned.ipa",
-     "size": 61310730,
-     "localizedDescription": "i短剧 1.0.23（v1.0.23-release）",
      "minOSVersion": "16.0"
     }
    ],
@@ -2614,6 +2614,14 @@
    "tintColor": "#8E8E93",
    "versions": [
     {
+     "version": "2.6.7",
+     "date": "2026-12-13T05:04:32Z",
+     "downloadURL": "https://github.com/Kototoro-app/Kototoro/releases/download/v2.6.7/Kototoro-2.6.7-ios-release-unsigned.ipa",
+     "size": 102005081,
+     "localizedDescription": "Kototoro 2.6.7（v2.6.7）",
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "2.6.6",
      "date": "2026-12-12T02:34:33Z",
      "downloadURL": "https://github.com/Kototoro-app/Kototoro/releases/download/v2.6.6/Kototoro-2.6.6-ios-release-unsigned.ipa",
@@ -2627,14 +2635,6 @@
      "downloadURL": "https://github.com/Kototoro-app/Kototoro/releases/download/v2.6.5/Kototoro-2.6.5-ios-release-unsigned.ipa",
      "size": 101681313,
      "localizedDescription": "Kototoro 2.6.5（v2.6.5）",
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "2.6.4",
-     "date": "2026-12-09T07:37:49Z",
-     "downloadURL": "https://github.com/Kototoro-app/Kototoro/releases/download/v2.6.4/Kototoro-2.6.4-ios-release-unsigned.ipa",
-     "size": 101621115,
-     "localizedDescription": "Kototoro 2.6.4（v2.6.4）",
      "minOSVersion": "26.0"
     }
    ],
@@ -2889,6 +2889,28 @@
     }
    ],
    "subtitle": "Pilipala9919 · 3 个版本",
+   "localizedDescription": "Marco Movie 是 Android TV 遥控器友好播放器（还出 Android / Windows / macOS / iOS），各端独立版本号，纯工具不含影视资源。",
+   "screenshots": []
+  },
+  {
+   "bundleIdentifier": "com.pilipala.marcoMovie.tv",
+   "name": "Marco Movie",
+   "developerName": "Pilipala9919",
+   "description": "Marco Movie 是 Android TV 遥控器友好播放器（还出 Android / Windows / macOS / iOS），各端独立版本号，纯工具不含影视资源。",
+   "iconURL": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fin-face%2Fgithub_imgs%40main%2Favatars%2Favatar-326339322.webp&w=160&h=160&output=png&fit=cover",
+   "category": "Entertainment",
+   "tintColor": "#FF2D55",
+   "versions": [
+    {
+     "version": "0.2.1",
+     "date": "2026-12-13T01:35:22Z",
+     "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/appletv-v0.2.1/MarcoMovie-0.2.1-appletv-unsigned.ipa",
+     "size": 4901180,
+     "localizedDescription": "Marco Movie 0.2.1（appletv-v0.2.1）",
+     "minOSVersion": "16.0"
+    }
+   ],
+   "subtitle": "Pilipala9919 · 1 个版本",
    "localizedDescription": "Marco Movie 是 Android TV 遥控器友好播放器（还出 Android / Windows / macOS / iOS），各端独立版本号，纯工具不含影视资源。",
    "screenshots": []
   },
@@ -3653,10 +3675,10 @@
    "versions": [
     {
      "version": "3.0.1",
-     "date": "2026-12-12T18:11:07Z",
-     "downloadURL": "https://github.com/ucxn/Bili.Libre.Speed/releases/download/3.0.1.11/PiliBro_ios_3.0.1%2B261212-231809.ipa",
-     "size": 30381408,
-     "localizedDescription": "PiliBro 3.0.1（3.0.1.11）",
+     "date": "2026-12-12T23:12:02Z",
+     "downloadURL": "https://github.com/ucxn/Bili.Libre.Speed/releases/download/3.0.1.12/PiliBro_ios_3.0.1%2B261213-043459.ipa",
+     "size": 29820950,
+     "localizedDescription": "PiliBro 3.0.1（3.0.1.12）",
      "minOSVersion": "15.0"
     },
     {
@@ -4287,6 +4309,28 @@
    "screenshots": []
   },
   {
+   "bundleIdentifier": "com.maxrave.simpmusic",
+   "name": "SimpMusic",
+   "developerName": "maxrave-dev",
+   "description": "一款使用 YouTube Music 作为后端的跨平台音乐应用，支持 Android 和桌面，无广告。",
+   "iconURL": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fin-face%2Fgithub_imgs%40main%2Favatars%2Favatar-113747128.webp&w=160&h=160&output=png&fit=cover",
+   "category": "Entertainment",
+   "tintColor": "#FF2D55",
+   "versions": [
+    {
+     "version": "2.8.0",
+     "date": "2026-12-12T10:26:05Z",
+     "downloadURL": "https://github.com/maxrave-dev/SimpMusic/releases/download/v2.8.0/SimpMusic-2.8.0-d210293-unsigned.ipa",
+     "size": 33894555,
+     "localizedDescription": "SimpMusic 2.8.0（v2.8.0）",
+     "minOSVersion": "16.0"
+    }
+   ],
+   "subtitle": "maxrave-dev · 1 个版本",
+   "localizedDescription": "一款使用 YouTube Music 作为后端的跨平台音乐应用，支持 Android 和桌面，无广告。",
+   "screenshots": []
+  },
+  {
    "bundleIdentifier": "io.github.sky22333.skytv",
    "name": "sky-tv",
    "developerName": "sky22333",
@@ -4401,9 +4445,9 @@
    "versions": [
     {
      "version": "0.1.0",
-     "date": "2026-12-12T02:51:08Z",
+     "date": "2026-12-13T01:25:46Z",
      "downloadURL": "https://github.com/swipt-automation/swipt/releases/download/nightly/Swipt.ipa",
-     "size": 65661856,
+     "size": 65666672,
      "localizedDescription": "Swipt 0.1.0（nightly）",
      "minOSVersion": "16.4"
     }
@@ -4461,9 +4505,9 @@
    "versions": [
     {
      "version": "4.5.0",
-     "date": "2026-12-12T17:04:49Z",
+     "date": "2026-12-13T06:35:09Z",
      "downloadURL": "https://github.com/SyncweApp/syncwe/releases/download/v4.5.0%2B2053/syncwe_ios_4.5.0%2B2053.ipa",
-     "size": 45725114,
+     "size": 46105073,
      "localizedDescription": "Syncwe 4.5.0（v4.5.0+2053）",
      "minOSVersion": "15.4"
     },
@@ -4960,20 +5004,20 @@
    "tintColor": "#8E8E93",
    "versions": [
     {
+     "version": "2.3.6",
+     "date": "2026-12-12T21:16:26Z",
+     "downloadURL": "https://github.com/Spyou/Zangetsu/releases/download/v2.3.8.1/Zangetsu-v2.3.6%2B23704-iOS.ipa",
+     "size": 69038309,
+     "localizedDescription": "Zangetsu 2.3.6（v2.3.8.1）",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "2.3.7",
      "date": "2026-11-30T20:18:36Z",
      "downloadURL": "https://github.com/Spyou/Zangetsu/releases/download/v2.3.7/Zangetsu-v2.3.7-iOS.ipa",
      "size": 50443443,
      "localizedDescription": "Zangetsu 2.3.7（v2.3.7）",
      "minOSVersion": "15.0"
-    },
-    {
-     "version": "2.3.6",
-     "date": "2026-11-23T15:16:31Z",
-     "downloadURL": "https://github.com/Spyou/Zangetsu/releases/download/v2.3.7-beta.1/Zangetsu-v2.3.7-beta-tvos.ipa",
-     "size": 27974617,
-     "minOSVersion": "15.0",
-     "localizedDescription": "Zangetsu 2.3.6（v2.3.7-beta.1）"
     }
    ],
    "subtitle": "Spyou · 2 个版本",
@@ -4991,9 +5035,9 @@
    "versions": [
     {
      "version": "0.32.1",
-     "date": "2026-12-12T19:13:41Z",
+     "date": "2026-12-13T05:48:54Z",
      "downloadURL": "https://github.com/zly2006/zhihu-plus-plus/releases/download/nightly/ZhihuPlusPlus-ios-full-arm64-unsigned.ipa",
-     "size": 40901463,
+     "size": 40920357,
      "localizedDescription": "Zhihu++ 0.32.1（nightly）",
      "minOSVersion": "16.0"
     }
@@ -5013,9 +5057,9 @@
    "versions": [
     {
      "version": "0.32.1",
-     "date": "2026-12-12T19:13:41Z",
+     "date": "2026-12-13T05:48:54Z",
      "downloadURL": "https://github.com/zly2006/zhihu-plus-plus/releases/download/nightly/ZhihuPlusPlusLite-ios-lite-arm64-unsigned.ipa",
-     "size": 21642008,
+     "size": 21667312,
      "localizedDescription": "Zhihu++ Lite 0.32.1（nightly）",
      "minOSVersion": "16.0"
     }
@@ -5160,27 +5204,27 @@
    "tintColor": "#34C759",
    "versions": [
     {
+     "version": "0.4.5.110",
+     "date": "2026-12-13T07:57:34Z",
+     "downloadURL": "https://github.com/bennytsai1234/Night-Reader/releases/download/v0.4.5-beta.110/night-reader-unsigned.ipa",
+     "size": 19972254,
+     "localizedDescription": "夜讀 0.4.5.110（v0.4.5-beta.110）",
+     "minOSVersion": "15.0"
+    },
+    {
+     "version": "0.4.5.109",
+     "date": "2026-12-13T07:11:12Z",
+     "downloadURL": "https://github.com/bennytsai1234/Night-Reader/releases/download/v0.4.5-beta.109/night-reader-unsigned.ipa",
+     "size": 19973069,
+     "localizedDescription": "夜讀 0.4.5.109（v0.4.5-beta.109）",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "0.4.5.87",
      "date": "2026-12-12T01:48:58Z",
      "downloadURL": "https://github.com/bennytsai1234/Night-Reader/releases/download/v0.4.5-beta.87/night-reader-unsigned.ipa",
      "size": 19916135,
      "localizedDescription": "夜讀 0.4.5.87（v0.4.5-beta.87）",
-     "minOSVersion": "15.0"
-    },
-    {
-     "version": "0.4.4",
-     "date": "2026-12-07T02:16:27Z",
-     "downloadURL": "https://github.com/bennytsai1234/Night-Reader/releases/download/v0.4.4/night-reader-unsigned.ipa",
-     "size": 19892305,
-     "localizedDescription": "夜讀 0.4.4（v0.4.4）",
-     "minOSVersion": "15.0"
-    },
-    {
-     "version": "0.4.4.21",
-     "date": "2026-11-28T01:08:24Z",
-     "downloadURL": "https://github.com/bennytsai1234/Night-Reader/releases/download/v0.4.4-beta.21/night-reader-unsigned.ipa",
-     "size": 19578799,
-     "localizedDescription": "夜讀 0.4.4.21（v0.4.4-beta.21）",
      "minOSVersion": "15.0"
     }
    ],
@@ -5296,6 +5340,14 @@
    "tintColor": "#34C759",
    "versions": [
     {
+     "version": "0.1.24",
+     "date": "2026-12-12T20:45:44Z",
+     "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.24/legado-ios-v0.1.24-build39-unsigned.ipa",
+     "size": 31960557,
+     "localizedDescription": "小浣熊阅读 0.1.24（v0.1.24）",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "0.1.23",
      "date": "2026-12-12T12:12:17Z",
      "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.23/legado-ios-v0.1.23-build38-unsigned.ipa",
@@ -5309,14 +5361,6 @@
      "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.22/legado-ios-v0.1.22-build37-unsigned.ipa",
      "size": 30550874,
      "localizedDescription": "小浣熊阅读 0.1.22（v0.1.22）",
-     "minOSVersion": "15.0"
-    },
-    {
-     "version": "0.1.21",
-     "date": "2026-12-08T03:01:16Z",
-     "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.21/legado-ios-v0.1.21-build36-unsigned.ipa",
-     "size": 30456190,
-     "localizedDescription": "小浣熊阅读 0.1.21（v0.1.21）",
      "minOSVersion": "15.0"
     }
    ],
@@ -5674,6 +5718,14 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "1.5.11",
+     "date": "2026-12-13T07:30:55Z",
+     "downloadURL": "https://github.com/upchr/meow/releases/download/release-v1.5.11/Meow-unsigned.ipa",
+     "size": 108679379,
+     "localizedDescription": "猫窝 1.5.11（release-v1.5.11）",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "1.5.9",
      "date": "2026-12-12T07:09:08Z",
      "downloadURL": "https://github.com/upchr/meow/releases/download/release-v1.5.9/Meow-unsigned.ipa",
@@ -5687,14 +5739,6 @@
      "downloadURL": "https://github.com/upchr/meow/releases/download/release-v1.5.8/Meow-unsigned.ipa",
      "size": 108619834,
      "localizedDescription": "猫窝 1.5.8（release-v1.5.8）",
-     "minOSVersion": "15.0"
-    },
-    {
-     "version": "1.5.7",
-     "date": "2026-12-10T03:26:33Z",
-     "downloadURL": "https://github.com/upchr/meow/releases/download/release-v1.5.7/Meow-unsigned.ipa",
-     "size": 107848839,
-     "localizedDescription": "猫窝 1.5.7（release-v1.5.7）",
      "minOSVersion": "15.0"
     }
    ],
@@ -5765,9 +5809,9 @@
    "versions": [
     {
      "version": "1.0.0",
-     "date": "2026-12-12T07:17:27Z",
-     "downloadURL": "https://github.com/never88gone/THLRedGuo/releases/download/v1.0.0/THLRedLook-1.0.0%2B263461504-ios.ipa",
-     "size": 47862659,
+     "date": "2026-12-13T05:53:25Z",
+     "downloadURL": "https://github.com/never88gone/THLRedGuo/releases/download/v1.0.0/THLRedLook-1.0.0%2B263471341-ios.ipa",
+     "size": 47946303,
      "localizedDescription": "糖葫芦Haw 1.0.0（v1.0.0）",
      "minOSVersion": "15.1"
     }
