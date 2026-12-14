@@ -54,11 +54,11 @@
    "tintColor": "#8E8E93",
    "versions": [
     {
-     "version": "5.2.8",
-     "date": "2026-12-14T01:07:01Z",
+     "version": "5.3.0",
+     "date": "2026-12-14T20:53:30Z",
      "downloadURL": "https://github.com/YDERO3452/iOS-ADb/releases/download/latest/AdbToolkit.ipa",
-     "size": 45850997,
-     "localizedDescription": "Adb Toolkit 5.2.8（latest）",
+     "size": 46665280,
+     "localizedDescription": "Adb Toolkit 5.3.0（latest）",
      "minOSVersion": "17.0"
     }
    ],
@@ -228,6 +228,14 @@
    "tintColor": "#8E8E93",
    "versions": [
     {
+     "version": "0.4.6",
+     "date": "2026-12-14T13:47:09Z",
+     "downloadURL": "https://github.com/sqlpxc/airhand/releases/download/v0.4.6/Airhand_0.4.6_ios-unsigned.ipa",
+     "size": 7494084,
+     "localizedDescription": "Airhand 0.4.6（v0.4.6）",
+     "minOSVersion": "17.0"
+    },
+    {
      "version": "0.4.5",
      "date": "2026-12-13T16:38:09Z",
      "downloadURL": "https://github.com/sqlpxc/airhand/releases/download/v0.4.5/Airhand_0.4.5_ios-unsigned.ipa",
@@ -241,14 +249,6 @@
      "downloadURL": "https://github.com/sqlpxc/airhand/releases/download/v0.4.4/Airhand_0.4.4_ios-unsigned.ipa",
      "size": 7179652,
      "localizedDescription": "Airhand 0.4.4（v0.4.4）",
-     "minOSVersion": "17.0"
-    },
-    {
-     "version": "0.4.3",
-     "date": "2026-12-08T11:08:07Z",
-     "downloadURL": "https://github.com/sqlpxc/airhand/releases/download/v0.4.3/Airhand_0.4.3_ios-unsigned.ipa",
-     "size": 7140132,
-     "localizedDescription": "Airhand 0.4.3（v0.4.3）",
      "minOSVersion": "17.0"
     }
    ],
@@ -524,6 +524,14 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "1.9.2",
+     "date": "2026-12-14T14:57:32Z",
+     "downloadURL": "https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.9.2/ApexDrama-1.9.2_ios_unsigned.ipa",
+     "size": 20784224,
+     "localizedDescription": "Apexduanju 1.9.2（v1.9.2）",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "1.9.1",
      "date": "2026-12-10T09:11:58Z",
      "downloadURL": "https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.9.1/ApexDrama-1.9.1_ios_unsigned.ipa",
@@ -537,14 +545,6 @@
      "downloadURL": "https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.9.0/ApexDrama-1.9.0_ios_unsigned.ipa",
      "size": 20677046,
      "localizedDescription": "Apexduanju 1.9.0（v1.9.0）",
-     "minOSVersion": "15.0"
-    },
-    {
-     "version": "1.8.2",
-     "date": "2026-12-06T17:02:17Z",
-     "downloadURL": "https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.8.2/ApexDrama-1.8.2_ios_unsigned.ipa",
-     "size": 20733516,
-     "localizedDescription": "Apexduanju 1.8.2（v1.8.2）",
      "minOSVersion": "15.0"
     }
    ],
@@ -1280,6 +1280,14 @@
    "tintColor": "#8E8E93",
    "versions": [
     {
+     "version": "1.2.7",
+     "date": "2026-12-14T13:25:22Z",
+     "downloadURL": "https://github.com/AneryCoft/course_helper/releases/download/v1.2.7/CourseHelper_1.2.7_unsigned.ipa",
+     "size": 26684090,
+     "localizedDescription": "Course Helper 1.2.7（v1.2.7）",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "1.2.6",
      "date": "2026-12-06T02:29:51Z",
      "downloadURL": "https://github.com/AneryCoft/course_helper/releases/download/v1.2.6/CourseHelper_1.2.6_unsigned.ipa",
@@ -1294,14 +1302,6 @@
      "size": 26676141,
      "minOSVersion": "15.0",
      "localizedDescription": "Course Helper 1.2.5（v1.2.5）"
-    },
-    {
-     "version": "1.2.4",
-     "date": "2026-11-20T01:38:19Z",
-     "downloadURL": "https://github.com/AneryCoft/course_helper/releases/download/v1.2.4/CourseHelper_1.2.4_unsigned.ipa",
-     "size": 26675142,
-     "minOSVersion": "15.0",
-     "localizedDescription": "Course Helper 1.2.4（v1.2.4）"
     }
    ],
    "subtitle": "AneryCoft · 3 个版本",
@@ -1318,6 +1318,14 @@
    "tintColor": "#8E8E93",
    "versions": [
     {
+     "version": "1.7.11",
+     "date": "2026-12-14T20:35:54Z",
+     "downloadURL": "https://github.com/kunkundi/crossdesk/releases/download/v1.7.11-2-20261215/crossdesk-ios-arm64-unsigned-v1.7.11-2-20261215.ipa",
+     "size": 10541595,
+     "localizedDescription": "CrossDesk 1.7.11（v1.7.11-2-20261215）",
+     "minOSVersion": "16.0"
+    },
+    {
      "version": "1.7.10",
      "date": "2026-12-10T21:46:16Z",
      "downloadURL": "https://github.com/kunkundi/crossdesk/releases/download/latest/crossdesk-ios-arm64-unsigned-v1.7.10-20261211.ipa",
@@ -1326,7 +1334,7 @@
      "minOSVersion": "16.0"
     }
    ],
-   "subtitle": "kunkundi · 1 个版本",
+   "subtitle": "kunkundi · 2 个版本",
    "localizedDescription": "CrossDesk 是轻量级跨平台远程桌面软件，Windows、Linux、macOS 之间可互控，并支持用浏览器 Web 客户端直接接入被控设备。",
    "screenshots": []
   },
@@ -1492,27 +1500,27 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
-     "version": "2.3.0",
-     "date": "2026-12-10T19:23:09Z",
-     "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.3.0/DouDuo-2.3.0-unsigned.ipa",
-     "size": 22719774,
-     "localizedDescription": "DouDuo 2.3.0（v2.3.0）",
+     "version": "3.0.2",
+     "date": "2026-12-14T19:19:30Z",
+     "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.2/DouDuo-3.0.2-unsigned.ipa",
+     "size": 22953125,
+     "localizedDescription": "DouDuo 3.0.2（v3.0.2）",
      "minOSVersion": "26.0"
     },
     {
-     "version": "2.2.0",
-     "date": "2026-12-08T08:31:47Z",
-     "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.2.0/DouDuo-2.2.0-unsigned.ipa",
-     "size": 22620807,
-     "localizedDescription": "DouDuo 2.2.0（v2.2.0）",
+     "version": "3.0.1",
+     "date": "2026-12-14T17:52:30Z",
+     "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.1/DouDuo-3.0.1-unsigned.ipa",
+     "size": 22942203,
+     "localizedDescription": "DouDuo 3.0.1（v3.0.1）",
      "minOSVersion": "26.0"
     },
     {
-     "version": "2.1.1",
-     "date": "2026-12-06T18:53:40Z",
-     "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.1.1/DouDuo-2.1.1-unsigned.ipa",
-     "size": 22110375,
-     "localizedDescription": "DouDuo 2.1.1（v2.1.1）",
+     "version": "3.0.0",
+     "date": "2026-12-14T16:29:06Z",
+     "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.0/DouDuo-3.0.0-unsigned.ipa",
+     "size": 22947286,
+     "localizedDescription": "DouDuo 3.0.0（v3.0.0）",
      "minOSVersion": "26.0"
     }
    ],
@@ -1666,6 +1674,14 @@
    "tintColor": "#8E8E93",
    "versions": [
     {
+     "version": "2026.12.14",
+     "date": "2026-12-14T17:00:03Z",
+     "downloadURL": "https://github.com/POf-L/Fanqie-novel-Downloader/releases/download/unsigned-v2026.12.14-1626-r922/FanqieNovelDownloader-2026.12.14-1626-Fanqie.Novel.Downloader.ipa",
+     "size": 8627727,
+     "localizedDescription": "Fanqie Novel Downloader 2026.12.14（unsigned-v2026.12.14-1626-r922）",
+     "minOSVersion": "14.0"
+    },
+    {
      "version": "2026.12.13",
      "date": "2026-12-13T08:23:35Z",
      "downloadURL": "https://github.com/POf-L/Fanqie-novel-Downloader/releases/download/unsigned-v2026.12.13-807-r919/FanqieNovelDownloader-2026.12.13-807-Fanqie.Novel.Downloader.ipa",
@@ -1679,14 +1695,6 @@
      "downloadURL": "https://github.com/POf-L/Fanqie-novel-Downloader/releases/download/unsigned-v2026.12.12-1624-r916/FanqieNovelDownloader-2026.12.12-1624-Fanqie.Novel.Downloader.ipa",
      "size": 8600750,
      "localizedDescription": "Fanqie Novel Downloader 2026.12.12（unsigned-v2026.12.12-1624-r916）",
-     "minOSVersion": "14.0"
-    },
-    {
-     "version": "2026.12.9",
-     "date": "2026-12-09T08:33:59Z",
-     "downloadURL": "https://github.com/POf-L/Fanqie-novel-Downloader/releases/download/unsigned-v2026.12.9-809-r905/FanqieNovelDownloader-2026.12.9-809-Fanqie.Novel.Downloader.ipa",
-     "size": 8491916,
-     "localizedDescription": "Fanqie Novel Downloader 2026.12.9（unsigned-v2026.12.9-809-r905）",
      "minOSVersion": "14.0"
     }
    ],
@@ -1781,10 +1789,10 @@
    "versions": [
     {
      "version": "0.2.33",
-     "date": "2026-12-14T07:50:05Z",
-     "downloadURL": "https://github.com/Lingyan000/fluxdo/releases/download/v0.2.33-beta.5/fluxdo-unsigned.ipa",
-     "size": 52308675,
-     "localizedDescription": "FluxDO 0.2.33（v0.2.33-beta.5）",
+     "date": "2026-12-14T16:04:21Z",
+     "downloadURL": "https://github.com/Lingyan000/fluxdo/releases/download/v0.2.33/fluxdo-unsigned.ipa",
+     "size": 52373657,
+     "localizedDescription": "FluxDO 0.2.33（v0.2.33）",
      "minOSVersion": "15.0"
     },
     {
@@ -1894,6 +1902,14 @@
    "tintColor": "#8E8E93",
    "versions": [
     {
+     "version": "3.14.0",
+     "date": "2026-12-14T11:45:08Z",
+     "downloadURL": "https://github.com/opengeos/GeoLibre/releases/download/v3.14.0/GeoLibre_3.14.0_ios_app-store.ipa",
+     "size": 53523713,
+     "localizedDescription": "GeoLibre 3.14.0（v3.14.0）",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "3.13.0",
      "date": "2026-12-06T12:40:59Z",
      "downloadURL": "https://github.com/opengeos/GeoLibre/releases/download/v3.13.0/GeoLibre_3.13.0_ios_app-store.ipa",
@@ -1907,14 +1923,6 @@
      "downloadURL": "https://github.com/opengeos/GeoLibre/releases/download/v3.12.0/GeoLibre_3.12.0_ios_app-store.ipa",
      "size": 52390837,
      "localizedDescription": "GeoLibre 3.12.0（v3.12.0）",
-     "minOSVersion": "15.0"
-    },
-    {
-     "version": "3.11.0",
-     "date": "2026-11-28T05:56:01Z",
-     "downloadURL": "https://github.com/opengeos/GeoLibre/releases/download/v3.11.0/GeoLibre_3.11.0_ios_app-store.ipa",
-     "size": 51695178,
-     "localizedDescription": "GeoLibre 3.11.0（v3.11.0）",
      "minOSVersion": "15.0"
     }
    ],
@@ -2309,6 +2317,28 @@
    "screenshots": []
   },
   {
+   "bundleIdentifier": "com.dreamzl.imusic.ios",
+   "name": "iMusic",
+   "developerName": "DreamDZL",
+   "description": "iMusic 是一款 iOS 27+ 原生音乐客户端，采用 Apple Music 风格 SwiftUI 界面与 Liquid Glass 外观，支持 LX 音源播放、自托管 LX Sync 同步与歌单本地副本导入。",
+   "iconURL": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fin-face%2Fgithub_imgs%40main%2Favatars%2Favatar-63947428.webp&w=160&h=160&output=png&fit=cover",
+   "category": "Entertainment",
+   "tintColor": "#FF2D55",
+   "versions": [
+    {
+     "version": "2.2",
+     "date": "2026-12-14T15:18:55Z",
+     "downloadURL": "https://github.com/DreamDZL/iMusic/releases/download/v2.2/imusic_ios_2.2.ipa",
+     "size": 5916308,
+     "localizedDescription": "iMusic 2.2（v2.2）",
+     "minOSVersion": "27.0"
+    }
+   ],
+   "subtitle": "DreamDZL · 1 个版本",
+   "localizedDescription": "iMusic 是一款 iOS 27+ 原生音乐客户端，采用 Apple Music 风格 SwiftUI 界面与 Liquid Glass 外观，支持 LX 音源播放、自托管 LX Sync 同步与歌单本地副本导入。",
+   "screenshots": []
+  },
+  {
    "bundleIdentifier": "local.ipalab.app",
    "name": "IPA 解密",
    "developerName": "Re13orn",
@@ -2394,27 +2424,27 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "1.0.32",
+     "date": "2026-12-14T18:45:46Z",
+     "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.32-release/STV-1.0.32b33-unsigned.ipa",
+     "size": 62514322,
+     "localizedDescription": "i短剧 1.0.32（v1.0.32-release）",
+     "minOSVersion": "16.0"
+    },
+    {
+     "version": "1.0.31",
+     "date": "2026-12-14T14:34:02Z",
+     "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.31-release/STV-1.0.31b32-unsigned.ipa",
+     "size": 62518426,
+     "localizedDescription": "i短剧 1.0.31（v1.0.31-release）",
+     "minOSVersion": "16.0"
+    },
+    {
      "version": "1.0.30",
      "date": "2026-12-14T08:49:56Z",
      "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.30-release/STV-1.0.30b31-unsigned.ipa",
      "size": 61753884,
      "localizedDescription": "i短剧 1.0.30（v1.0.30-release）",
-     "minOSVersion": "16.0"
-    },
-    {
-     "version": "1.0.29",
-     "date": "2026-12-14T04:52:58Z",
-     "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.29-release/STV-1.0.29b30-unsigned.ipa",
-     "size": 61634994,
-     "localizedDescription": "i短剧 1.0.29（v1.0.29-release）",
-     "minOSVersion": "16.0"
-    },
-    {
-     "version": "1.0.28",
-     "date": "2026-12-13T15:56:56Z",
-     "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.28-release/STV-1.0.28b29-unsigned.ipa",
-     "size": 61604786,
-     "localizedDescription": "i短剧 1.0.28（v1.0.28-release）",
      "minOSVersion": "16.0"
     }
    ],
@@ -2636,6 +2666,14 @@
    "tintColor": "#8E8E93",
    "versions": [
     {
+     "version": "2.6.8",
+     "date": "2026-12-14T17:14:08Z",
+     "downloadURL": "https://github.com/Kototoro-app/Kototoro/releases/download/v2.6.8/Kototoro-2.6.8-ios-release-unsigned.ipa",
+     "size": 102439446,
+     "localizedDescription": "Kototoro 2.6.8（v2.6.8）",
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "2.6.7",
      "date": "2026-12-13T05:04:32Z",
      "downloadURL": "https://github.com/Kototoro-app/Kototoro/releases/download/v2.6.7/Kototoro-2.6.7-ios-release-unsigned.ipa",
@@ -2649,14 +2687,6 @@
      "downloadURL": "https://github.com/Kototoro-app/Kototoro/releases/download/v2.6.6/Kototoro-2.6.6-ios-release-unsigned.ipa",
      "size": 101842977,
      "localizedDescription": "Kototoro 2.6.6（v2.6.6）",
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "2.6.5",
-     "date": "2026-12-09T14:39:36Z",
-     "downloadURL": "https://github.com/Kototoro-app/Kototoro/releases/download/v2.6.5/Kototoro-2.6.5-ios-release-unsigned.ipa",
-     "size": 101681313,
-     "localizedDescription": "Kototoro 2.6.5（v2.6.5）",
      "minOSVersion": "26.0"
     }
    ],
@@ -2712,6 +2742,14 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "1.0.78",
+     "date": "2026-12-14T16:46:20Z",
+     "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.78/LiLite-1.0.78-unsigned.ipa",
+     "size": 39962599,
+     "localizedDescription": "LiLite 1.0.78（v1.0.78）",
+     "minOSVersion": "17.0"
+    },
+    {
      "version": "1.0.77",
      "date": "2026-12-14T04:53:17Z",
      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.77/LiLite-1.0.77-unsigned.ipa",
@@ -2725,14 +2763,6 @@
      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.76/LiLite-1.0.76-unsigned.ipa",
      "size": 39294017,
      "localizedDescription": "LiLite 1.0.76（v1.0.76）",
-     "minOSVersion": "17.0"
-    },
-    {
-     "version": "1.0.75",
-     "date": "2026-12-13T15:41:18Z",
-     "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.75/LiLite-1.0.75-unsigned.ipa",
-     "size": 39107232,
-     "localizedDescription": "LiLite 1.0.75（v1.0.75）",
      "minOSVersion": "17.0"
     }
    ],
@@ -2864,15 +2894,23 @@
    "tintColor": "#34C759",
    "versions": [
     {
-     "version": "0.3.0",
-     "date": "2026-12-13T19:51:11Z",
+     "version": "0.4.0",
+     "date": "2026-12-14T19:59:09Z",
      "downloadURL": "https://github.com/apache/maka/releases/download/nightly/Maka-nightly-ios-arm64.ipa",
-     "size": 30066363,
-     "localizedDescription": "Maka 0.3.0（nightly）",
+     "size": 30670037,
+     "localizedDescription": "Maka 0.4.0（nightly）",
+     "minOSVersion": "15.0"
+    },
+    {
+     "version": "0.3.0",
+     "date": "2026-12-14T19:58:40Z",
+     "downloadURL": "https://github.com/apache/maka/releases/download/nightly-previous/Maka-nightly-ios-arm64.ipa",
+     "size": 30581529,
+     "localizedDescription": "Maka 0.3.0（nightly-previous）",
      "minOSVersion": "15.0"
     }
    ],
-   "subtitle": "apache · 1 个版本",
+   "subtitle": "apache · 2 个版本",
    "localizedDescription": "一个Apache孵化器项目，提供本地优先的AI代理工作区，记录模型消息、工具调用和权限决策，支持桌面、终端和评估三种界面。",
    "screenshots": []
   },
@@ -3697,10 +3735,10 @@
    "versions": [
     {
      "version": "3.0.1",
-     "date": "2026-12-12T23:12:02Z",
-     "downloadURL": "https://github.com/ucxn/Bili.Libre.Speed/releases/download/3.0.1.12/PiliBro_ios_3.0.1%2B261213-043459.ipa",
-     "size": 29820950,
-     "localizedDescription": "PiliBro 3.0.1（3.0.1.12）",
+     "date": "2026-12-14T17:58:12Z",
+     "downloadURL": "https://github.com/ucxn/Bili.Libre.Speed/releases/download/3.0.1.17/PiliBro_ios_3.0.1%2B261215-013711.ipa",
+     "size": 29830027,
+     "localizedDescription": "PiliBro 3.0.1（3.0.1.17）",
      "minOSVersion": "15.0"
     },
     {
@@ -5264,27 +5302,27 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "3.3.4",
+     "date": "2026-12-14T19:24:30Z",
+     "downloadURL": "https://github.com/Tigerest/Tigerest-Theater/releases/download/v3.3.4/TigerestTheater-3.3.4-universal.ipa",
+     "size": 61740431,
+     "localizedDescription": "大河影院 3.3.4（v3.3.4）",
+     "minOSVersion": "26.0"
+    },
+    {
+     "version": "3.3.3",
+     "date": "2026-12-14T14:04:08Z",
+     "downloadURL": "https://github.com/Tigerest/Tigerest-Theater/releases/download/v3.3.3/TigerestTheater-3.3.3-universal.ipa",
+     "size": 61728417,
+     "localizedDescription": "大河影院 3.3.3（v3.3.3）",
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "3.3.2",
      "date": "2026-12-10T13:12:50Z",
      "downloadURL": "https://github.com/Tigerest/Tigerest-Theater/releases/download/v3.3.2/TigerestTheater-3.3.2-universal.ipa",
      "size": 61725962,
      "localizedDescription": "大河影院 3.3.2（v3.3.2）",
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "3.3.1",
-     "date": "2026-12-10T09:27:50Z",
-     "downloadURL": "https://github.com/Tigerest/Tigerest-Theater/releases/download/v3.3.1/TigerestTheater-3.3.1-universal.ipa",
-     "size": 61726086,
-     "localizedDescription": "大河影院 3.3.1（v3.3.1）",
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "3.3.0",
-     "date": "2026-12-10T01:32:37Z",
-     "downloadURL": "https://github.com/Tigerest/Tigerest-Theater/releases/download/v3.3.0/TigerestTheater-3.3.0-universal.ipa",
-     "size": 61722710,
-     "localizedDescription": "大河影院 3.3.0（v3.3.0）",
      "minOSVersion": "26.0"
     }
    ],
@@ -5302,6 +5340,14 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "3.3.4",
+     "date": "2026-12-14T19:24:30Z",
+     "downloadURL": "https://github.com/Tigerest/Tigerest-Theater/releases/download/v3.3.4/TigerestTheater-3.3.4-tvos.ipa",
+     "size": 42391461,
+     "localizedDescription": "大河影院 3.3.4（v3.3.4）",
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "3.3.2",
      "date": "2026-12-10T13:12:50Z",
      "downloadURL": "https://github.com/Tigerest/Tigerest-Theater/releases/download/v3.3.2/TigerestTheater-3.3.2-tvos.ipa",
@@ -5315,14 +5361,6 @@
      "downloadURL": "https://github.com/Tigerest/Tigerest-Theater/releases/download/v3.3.1/TigerestTheater-3.3.1-tvos.ipa",
      "size": 42382493,
      "localizedDescription": "大河影院 3.3.1（v3.3.1）",
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "3.3.0",
-     "date": "2026-12-10T01:32:37Z",
-     "downloadURL": "https://github.com/Tigerest/Tigerest-Theater/releases/download/v3.3.0/TigerestTheater-3.3.0-tvos.ipa",
-     "size": 42383178,
-     "localizedDescription": "大河影院 3.3.0（v3.3.0）",
      "minOSVersion": "26.0"
     }
    ],
@@ -5566,6 +5604,14 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "1.4.40",
+     "date": "2026-12-14T19:10:17Z",
+     "downloadURL": "https://github.com/DearLicy/Dramora/releases/download/v1.4.40/Dramora-1.4.40-unsigned.ipa",
+     "size": 11206171,
+     "localizedDescription": "果幕 1.4.40（v1.4.40）",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "1.4.39",
      "date": "2026-11-27T12:20:47Z",
      "downloadURL": "https://github.com/DearLicy/Dramora/releases/download/v1.4.39/Dramora-1.4.39-unsigned.ipa",
@@ -5579,14 +5625,6 @@
      "downloadURL": "https://github.com/DearLicy/Dramora/releases/download/v1.4.38/Dramora-1.4.38-unsigned.ipa",
      "size": 11179622,
      "localizedDescription": "果幕 1.4.38（v1.4.38）",
-     "minOSVersion": "15.0"
-    },
-    {
-     "version": "1.4.37",
-     "date": "2026-11-26T19:51:14Z",
-     "downloadURL": "https://github.com/DearLicy/Dramora/releases/download/v1.4.37/Guomu-1.4.37-unsigned.ipa",
-     "size": 11055476,
-     "localizedDescription": "果幕 1.4.37（v1.4.37）",
      "minOSVersion": "15.0"
     }
    ],
@@ -6102,6 +6140,14 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "1.38.24",
+     "date": "2026-12-14T18:24:47Z",
+     "downloadURL": "https://github.com/sunweike/VisionMPV/releases/download/v1.38.24/VisionMPV-tvOS-arm64-v1.38.24-b26-unsigned.ipa",
+     "size": 42318945,
+     "localizedDescription": "视界 MPV 1.38.24（v1.38.24）",
+     "minOSVersion": "17.0"
+    },
+    {
      "version": "1.38.23",
      "date": "2026-12-14T08:54:09Z",
      "downloadURL": "https://github.com/sunweike/VisionMPV/releases/download/v1.38.23/VisionMPV-iOS-arm64-v1.38.23-unsigned.ipa",
@@ -6115,14 +6161,6 @@
      "downloadURL": "https://github.com/sunweike/VisionMPV/releases/download/v1.38.22/VisionMPV-iOS-arm64-v1.38.22-unsigned.ipa",
      "size": 44089304,
      "localizedDescription": "视界 MPV 1.38.22（v1.38.22）",
-     "minOSVersion": "15.0"
-    },
-    {
-     "version": "1.38.21",
-     "date": "2026-12-11T11:57:53Z",
-     "downloadURL": "https://github.com/sunweike/VisionMPV/releases/download/v1.38.21/VisionMPV-iOS-arm64-v1.38.21-unsigned.ipa",
-     "size": 42778116,
-     "localizedDescription": "视界 MPV 1.38.21（v1.38.21）",
      "minOSVersion": "15.0"
     }
    ],
