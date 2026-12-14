@@ -55,9 +55,9 @@
    "versions": [
     {
      "version": "5.2.8",
-     "date": "2026-12-13T18:43:37Z",
+     "date": "2026-12-14T01:07:01Z",
      "downloadURL": "https://github.com/YDERO3452/iOS-ADb/releases/download/latest/AdbToolkit.ipa",
-     "size": 45047052,
+     "size": 45850997,
      "localizedDescription": "Adb Toolkit 5.2.8（latest）",
      "minOSVersion": "17.0"
     }
@@ -190,27 +190,27 @@
    "tintColor": "#8E8E93",
    "versions": [
     {
+     "version": "3.0.7",
+     "date": "2026-12-14T07:24:35Z",
+     "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.7/airbeep-v3.0.7-unsigned.ipa",
+     "size": 256987,
+     "localizedDescription": "AirBeep 3.0.7（v3.0.7）",
+     "minOSVersion": "26.0"
+    },
+    {
+     "version": "3.0.6",
+     "date": "2026-12-14T01:35:08Z",
+     "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.6/airbeep-v3.0.6-unsigned.ipa",
+     "size": 255855,
+     "localizedDescription": "AirBeep 3.0.6（v3.0.6）",
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "3.0.5",
      "date": "2026-12-12T16:11:47Z",
      "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.5/airbeep-v3.0.5-unsigned.ipa",
      "size": 260357,
      "localizedDescription": "AirBeep 3.0.5（v3.0.5）",
-     "minOSVersion": "18.1"
-    },
-    {
-     "version": "3.0.4",
-     "date": "2026-12-12T12:27:35Z",
-     "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.4/airbeep-v3.0.4-unsigned.ipa",
-     "size": 259932,
-     "localizedDescription": "AirBeep 3.0.4（v3.0.4）",
-     "minOSVersion": "18.1"
-    },
-    {
-     "version": "3.0.3",
-     "date": "2026-12-12T10:42:59Z",
-     "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.3/airbeep-v3.0.3-unsigned.ipa",
-     "size": 5274656,
-     "localizedDescription": "AirBeep 3.0.3（v3.0.3）",
      "minOSVersion": "18.1"
     }
    ],
@@ -992,6 +992,14 @@
    "tintColor": "#8E8E93",
    "versions": [
     {
+     "version": "3.1.4",
+     "date": "2026-12-14T03:13:46Z",
+     "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.4/Breeze-iOS-v3.1.4.ipa",
+     "size": 29177806,
+     "localizedDescription": "Breeze 3.1.4（v3.1.4）",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "3.1.3",
      "date": "2026-12-06T05:42:29Z",
      "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/Breeze-iOS-v3.1.3.ipa",
@@ -1005,14 +1013,6 @@
      "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.2/Breeze-iOS-v3.1.2.ipa",
      "size": 27840901,
      "localizedDescription": "Breeze 3.1.2（v3.1.2）",
-     "minOSVersion": "15.0"
-    },
-    {
-     "version": "3.1.1",
-     "date": "2026-11-30T09:52:33Z",
-     "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.1/Breeze-iOS-v3.1.1.ipa",
-     "size": 27816907,
-     "localizedDescription": "Breeze 3.1.1（v3.1.1）",
      "minOSVersion": "15.0"
     }
    ],
@@ -1530,28 +1530,28 @@
    "tintColor": "#34C759",
    "versions": [
     {
-     "version": "1.7.0",
-     "date": "2026-12-05T17:22:01Z",
-     "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.7.0/dsh-go-1.7.0-ios-unsigned.ipa",
-     "size": 137297465,
-     "minOSVersion": "15.0",
-     "localizedDescription": "DSH Go 1.7.0（v1.7.0）"
+     "version": "1.9.2",
+     "date": "2026-12-13T20:35:28Z",
+     "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.9.2/dsh-go-1.9.2-ios-unsigned.ipa",
+     "size": 159356049,
+     "localizedDescription": "DSH Go 1.9.2（v1.9.2）",
+     "minOSVersion": "15.0"
     },
     {
-     "version": "1.6.0",
-     "date": "2026-11-30T17:00:12Z",
-     "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.6.0/dsh-go-1.6.0-ios-unsigned.ipa",
-     "size": 136827035,
-     "minOSVersion": "15.0",
-     "localizedDescription": "DSH Go 1.6.0（v1.6.0）"
+     "version": "1.9.1",
+     "date": "2026-12-13T18:09:58Z",
+     "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.9.1/dsh-go-1.9.1-ios-unsigned.ipa",
+     "size": 163956642,
+     "localizedDescription": "DSH Go 1.9.1（v1.9.1）",
+     "minOSVersion": "15.0"
     },
     {
-     "version": "1.5.0",
-     "date": "2026-11-29T19:30:15Z",
-     "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.5.0/dsh-go-1.5.0-ios-unsigned.ipa",
-     "size": 134404222,
-     "minOSVersion": "15.0",
-     "localizedDescription": "DSH Go 1.5.0（v1.5.0）"
+     "version": "1.9.0",
+     "date": "2026-12-13T13:06:38Z",
+     "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.9.0/dsh-go-1.9.0-ios-unsigned.ipa",
+     "size": 163855681,
+     "localizedDescription": "DSH Go 1.9.0（v1.9.0）",
+     "minOSVersion": "15.0"
     }
    ],
    "subtitle": "ccch1mneyyy · 3 个版本",
@@ -1781,10 +1781,10 @@
    "versions": [
     {
      "version": "0.2.33",
-     "date": "2026-12-12T13:21:30Z",
-     "downloadURL": "https://github.com/Lingyan000/fluxdo/releases/download/v0.2.33-beta.4/fluxdo-unsigned.ipa",
-     "size": 52287813,
-     "localizedDescription": "FluxDO 0.2.33（v0.2.33-beta.4）",
+     "date": "2026-12-14T07:50:05Z",
+     "downloadURL": "https://github.com/Lingyan000/fluxdo/releases/download/v0.2.33-beta.5/fluxdo-unsigned.ipa",
+     "size": 52308675,
+     "localizedDescription": "FluxDO 0.2.33（v0.2.33-beta.5）",
      "minOSVersion": "15.0"
     },
     {
@@ -2394,27 +2394,27 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "1.0.30",
+     "date": "2026-12-14T08:49:56Z",
+     "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.30-release/STV-1.0.30b31-unsigned.ipa",
+     "size": 61753884,
+     "localizedDescription": "i短剧 1.0.30（v1.0.30-release）",
+     "minOSVersion": "16.0"
+    },
+    {
+     "version": "1.0.29",
+     "date": "2026-12-14T04:52:58Z",
+     "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.29-release/STV-1.0.29b30-unsigned.ipa",
+     "size": 61634994,
+     "localizedDescription": "i短剧 1.0.29（v1.0.29-release）",
+     "minOSVersion": "16.0"
+    },
+    {
      "version": "1.0.28",
      "date": "2026-12-13T15:56:56Z",
      "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.28-release/STV-1.0.28b29-unsigned.ipa",
      "size": 61604786,
      "localizedDescription": "i短剧 1.0.28（v1.0.28-release）",
-     "minOSVersion": "16.0"
-    },
-    {
-     "version": "1.0.27",
-     "date": "2026-12-13T05:18:51Z",
-     "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.27-release/STV-1.0.27b28-unsigned.ipa",
-     "size": 61597025,
-     "localizedDescription": "i短剧 1.0.27（v1.0.27-release）",
-     "minOSVersion": "16.0"
-    },
-    {
-     "version": "1.0.26",
-     "date": "2026-12-12T10:13:48Z",
-     "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.26-release/STV-1.0.26b27-unsigned.ipa",
-     "size": 61537895,
-     "localizedDescription": "i短剧 1.0.26（v1.0.26-release）",
      "minOSVersion": "16.0"
     }
    ],
@@ -2560,6 +2560,14 @@
    "tintColor": "#34C759",
    "versions": [
     {
+     "version": "1.3.10",
+     "date": "2026-12-14T04:09:26Z",
+     "downloadURL": "https://github.com/Chevey339/kelivo/releases/download/v1.3.10/Kelivo_ios_1.3.10%2B95.ipa",
+     "size": 55740946,
+     "localizedDescription": "Kelivo 1.3.10（v1.3.10）",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "1.3.9",
      "date": "2026-12-07T03:19:25Z",
      "downloadURL": "https://github.com/Chevey339/kelivo/releases/download/v1.3.9/Kelivo_ios_1.3.9%2B92.ipa",
@@ -2574,14 +2582,6 @@
      "size": 53738899,
      "localizedDescription": "Kelivo 1.3.8（v1.3.8）",
      "minOSVersion": "15.0"
-    },
-    {
-     "version": "1.3.7",
-     "date": "2026-11-22T15:14:51Z",
-     "downloadURL": "https://github.com/Chevey339/kelivo/releases/download/v1.3.7/Kelivo_ios_1.3.7%2B89.ipa",
-     "size": 49630149,
-     "minOSVersion": "15.0",
-     "localizedDescription": "Kelivo 1.3.7（v1.3.7）"
     }
    ],
    "subtitle": "Chevey339 · 3 个版本",
@@ -2712,27 +2712,27 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "1.0.77",
+     "date": "2026-12-14T04:53:17Z",
+     "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.77/LiLite-1.0.77-unsigned.ipa",
+     "size": 39887499,
+     "localizedDescription": "LiLite 1.0.77（v1.0.77）",
+     "minOSVersion": "17.0"
+    },
+    {
+     "version": "1.0.76",
+     "date": "2026-12-13T19:53:10Z",
+     "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.76/LiLite-1.0.76-unsigned.ipa",
+     "size": 39294017,
+     "localizedDescription": "LiLite 1.0.76（v1.0.76）",
+     "minOSVersion": "17.0"
+    },
+    {
      "version": "1.0.75",
      "date": "2026-12-13T15:41:18Z",
      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.75/LiLite-1.0.75-unsigned.ipa",
      "size": 39107232,
      "localizedDescription": "LiLite 1.0.75（v1.0.75）",
-     "minOSVersion": "17.0"
-    },
-    {
-     "version": "1.0.74",
-     "date": "2026-12-12T07:43:58Z",
-     "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.74/LiLite-1.0.74-unsigned.ipa",
-     "size": 38807774,
-     "localizedDescription": "LiLite 1.0.74（v1.0.74）",
-     "minOSVersion": "17.0"
-    },
-    {
-     "version": "1.0.73",
-     "date": "2026-12-11T23:51:31Z",
-     "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.73/LiLite-1.0.73-unsigned.ipa",
-     "size": 38424180,
-     "localizedDescription": "LiLite 1.0.73（v1.0.73）",
      "minOSVersion": "17.0"
     }
    ],
@@ -2751,9 +2751,9 @@
    "versions": [
     {
      "version": "3.8.15",
-     "date": "2026-12-05T05:58:10Z",
+     "date": "2026-12-14T02:54:47Z",
      "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
-     "size": 22028267,
+     "size": 22030240,
      "localizedDescription": "LiveContainer 3.8.15（nightly）",
      "minOSVersion": "15.0"
     },
@@ -2865,9 +2865,9 @@
    "versions": [
     {
      "version": "0.3.0",
-     "date": "2026-12-13T17:46:05Z",
+     "date": "2026-12-13T19:51:11Z",
      "downloadURL": "https://github.com/apache/maka/releases/download/nightly/Maka-nightly-ios-arm64.ipa",
-     "size": 30290876,
+     "size": 30066363,
      "localizedDescription": "Maka 0.3.0（nightly）",
      "minOSVersion": "15.0"
     }
@@ -3544,27 +3544,27 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "1.2.11",
+     "date": "2026-12-14T01:05:40Z",
+     "downloadURL": "https://github.com/7788dev/PandaTv/releases/download/v1.2.12/Panda-iOS-1.2.11-unsigned.ipa",
+     "size": 2693370,
+     "localizedDescription": "Panda 1.2.11（v1.2.12）",
+     "minOSVersion": "15.0"
+    },
+    {
+     "version": "1.2.10",
+     "date": "2026-12-13T23:56:04Z",
+     "downloadURL": "https://github.com/7788dev/PandaTv/releases/download/v1.2.11/Panda-iOS-1.2.10-unsigned.ipa",
+     "size": 2693321,
+     "localizedDescription": "Panda 1.2.10（v1.2.11）",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "1.2.9",
      "date": "2026-12-10T15:26:54Z",
      "downloadURL": "https://github.com/7788dev/PandaTv/releases/download/v1.2.10/Panda-iOS-1.2.9-unsigned.ipa",
      "size": 2633677,
      "localizedDescription": "Panda 1.2.9（v1.2.10）",
-     "minOSVersion": "15.0"
-    },
-    {
-     "version": "1.2.8",
-     "date": "2026-12-10T03:23:22Z",
-     "downloadURL": "https://github.com/7788dev/PandaTv/releases/download/v1.2.9/Panda-iOS-1.2.8-unsigned.ipa",
-     "size": 2539622,
-     "localizedDescription": "Panda 1.2.8（v1.2.9）",
-     "minOSVersion": "15.0"
-    },
-    {
-     "version": "1.2.7",
-     "date": "2026-12-09T20:51:48Z",
-     "downloadURL": "https://github.com/7788dev/PandaTv/releases/download/v1.2.8/Panda-iOS-1.2.7-unsigned.ipa",
-     "size": 2538843,
-     "localizedDescription": "Panda 1.2.7（v1.2.8）",
      "minOSVersion": "15.0"
     }
    ],
@@ -5226,6 +5226,14 @@
    "tintColor": "#34C759",
    "versions": [
     {
+     "version": "0.4.5.115",
+     "date": "2026-12-14T06:15:32Z",
+     "downloadURL": "https://github.com/bennytsai1234/Night-Reader/releases/download/v0.4.5-beta.115/night-reader-unsigned.ipa",
+     "size": 19978876,
+     "localizedDescription": "夜讀 0.4.5.115（v0.4.5-beta.115）",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "0.4.5.110",
      "date": "2026-12-13T07:57:34Z",
      "downloadURL": "https://github.com/bennytsai1234/Night-Reader/releases/download/v0.4.5-beta.110/night-reader-unsigned.ipa",
@@ -5239,14 +5247,6 @@
      "downloadURL": "https://github.com/bennytsai1234/Night-Reader/releases/download/v0.4.5-beta.109/night-reader-unsigned.ipa",
      "size": 19973069,
      "localizedDescription": "夜讀 0.4.5.109（v0.4.5-beta.109）",
-     "minOSVersion": "15.0"
-    },
-    {
-     "version": "0.4.5.87",
-     "date": "2026-12-12T01:48:58Z",
-     "downloadURL": "https://github.com/bennytsai1234/Night-Reader/releases/download/v0.4.5-beta.87/night-reader-unsigned.ipa",
-     "size": 19916135,
-     "localizedDescription": "夜讀 0.4.5.87（v0.4.5-beta.87）",
      "minOSVersion": "15.0"
     }
    ],
@@ -5831,9 +5831,9 @@
    "versions": [
     {
      "version": "1.0.0",
-     "date": "2026-12-13T13:35:05Z",
-     "downloadURL": "https://github.com/never88gone/THLRedGuo/releases/download/v1.0.0/THLRedLook-1.0.0%2B263472120-ios.ipa",
-     "size": 47960852,
+     "date": "2026-12-14T06:56:12Z",
+     "downloadURL": "https://github.com/never88gone/THLRedGuo/releases/download/v1.0.0/THLRedLook-1.0.0%2B263481442-ios.ipa",
+     "size": 47982995,
      "localizedDescription": "糖葫芦Haw 1.0.0（v1.0.0）",
      "minOSVersion": "15.1"
     }
@@ -6102,27 +6102,27 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "1.38.23",
+     "date": "2026-12-14T08:54:09Z",
+     "downloadURL": "https://github.com/sunweike/VisionMPV/releases/download/v1.38.23/VisionMPV-iOS-arm64-v1.38.23-unsigned.ipa",
+     "size": 44267824,
+     "localizedDescription": "视界 MPV 1.38.23（v1.38.23）",
+     "minOSVersion": "15.0"
+    },
+    {
+     "version": "1.38.22",
+     "date": "2026-12-13T12:17:15Z",
+     "downloadURL": "https://github.com/sunweike/VisionMPV/releases/download/v1.38.22/VisionMPV-iOS-arm64-v1.38.22-unsigned.ipa",
+     "size": 44089304,
+     "localizedDescription": "视界 MPV 1.38.22（v1.38.22）",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "1.38.21",
      "date": "2026-12-11T11:57:53Z",
      "downloadURL": "https://github.com/sunweike/VisionMPV/releases/download/v1.38.21/VisionMPV-iOS-arm64-v1.38.21-unsigned.ipa",
      "size": 42778116,
      "localizedDescription": "视界 MPV 1.38.21（v1.38.21）",
-     "minOSVersion": "15.0"
-    },
-    {
-     "version": "1.38.20",
-     "date": "2026-12-10T14:19:53Z",
-     "downloadURL": "https://github.com/sunweike/VisionMPV/releases/download/v1.38.20/VisionMPV-tvOS-arm64-v1.38.20-b22-unsigned.ipa",
-     "size": 39730820,
-     "localizedDescription": "视界 MPV 1.38.20（v1.38.20）",
-     "minOSVersion": "17.0"
-    },
-    {
-     "version": "1.38.18",
-     "date": "2026-12-08T15:54:18Z",
-     "downloadURL": "https://github.com/sunweike/VisionMPV/releases/download/v1.38.18/VisionMPV-iOS-arm64-v1.38.18-unsigned.ipa",
-     "size": 42887768,
-     "localizedDescription": "视界 MPV 1.38.18（v1.38.18）",
      "minOSVersion": "15.0"
     }
    ],
