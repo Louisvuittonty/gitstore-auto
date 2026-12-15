@@ -252,6 +252,18 @@
    ],
    "version": "3.0.2"
   },
+  "https://github.com/81199000/DouDuo/releases/download/v3.0.3/DouDuo-3.0.3-unsigned.ipa": {
+   "bundle": "me.rrmm.douduo",
+   "date": "2026-12-15T07:56:48Z",
+   "minOS": "26.0",
+   "name": "抖多",
+   "stamp": [
+    22953725,
+    "2026-12-15T07:51:54Z",
+    "2026-12-15T07:56:48Z"
+   ],
+   "version": "3.0.3"
+  },
   "https://github.com/AimesSoft/NipaPlay-Reload/releases/download/v1.11.12/NipaPlay-1.11.12-tvOS-arm64-sideload.ipa": {
    "bundle": "com.aimessoft.nipaplay.tvos",
    "date": "2026-11-20T13:13:02Z",
@@ -1776,6 +1788,18 @@
    ],
    "version": "0.2.33"
   },
+  "https://github.com/Lingyan000/fluxdo/releases/download/v0.2.34-beta.0/fluxdo-unsigned.ipa": {
+   "bundle": "com.github.lingyan000.fluxdo",
+   "date": "2026-12-15T11:09:49Z",
+   "minOS": "15.0",
+   "name": "FluxDO",
+   "stamp": [
+    52584500,
+    "2026-12-15T11:09:49Z",
+    "2026-12-15T11:09:45Z"
+   ],
+   "version": "0.2.34"
+  },
   "https://github.com/LinkPass888/AirBeep/releases/download/v2.4.1/airbeep-v2.4.1-unsigned.ipa": {
    "bundle": "com.linkpass888.airbeep",
    "date": "2026-10-16T16:45:23Z",
@@ -1907,6 +1931,18 @@
     "2026-12-14T07:24:34Z"
    ],
    "version": "3.0.7"
+  },
+  "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.8/airbeep-v3.0.8-unsigned.ipa": {
+   "bundle": "com.linkpass888.airbeep",
+   "date": "2026-12-15T01:38:34Z",
+   "minOS": "26.0",
+   "name": "AirBeep",
+   "stamp": [
+    255858,
+    "2026-12-15T01:37:36Z",
+    "2026-12-15T01:38:34Z"
+   ],
+   "version": "3.0.8"
   },
   "https://github.com/LiveContainer/LiveContainer/releases/download/3.7.2/LiveContainer%2BSideStore.ipa": {
    "bundle": "com.kdt.livecontainer",
@@ -2508,6 +2544,114 @@
    ],
    "version": "0.8.11"
   },
+  "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.12/MarcoMovie-0.8.12-ios-iphone-ipad-unsigned.ipa": {
+   "bundle": "com.pilipala.marcoMovie",
+   "date": "2026-12-14T08:33:33Z",
+   "minOS": "15.0",
+   "name": "Marco Movie",
+   "stamp": [
+    62500967,
+    "2026-12-14T08:33:33Z",
+    "2026-12-14T08:33:32Z"
+   ],
+   "version": "0.8.12"
+  },
+  "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.12/MarcoMovie-0.8.12-ios-unsigned.ipa": {
+   "bundle": "com.pilipala.marcoMovie",
+   "date": "2026-12-14T08:33:33Z",
+   "minOS": "15.0",
+   "name": "Marco Movie",
+   "stamp": [
+    62500967,
+    "2026-12-14T08:33:33Z",
+    "2026-12-14T08:33:31Z"
+   ],
+   "version": "0.8.12"
+  },
+  "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.12/MarcoMovie-0.8.12-ios14-unsigned.ipa": {
+   "bundle": "com.pilipala.marcoMovie",
+   "date": "2026-12-14T08:33:33Z",
+   "minOS": "14.0",
+   "name": "Marco Movie",
+   "stamp": [
+    65077475,
+    "2026-12-14T08:33:33Z",
+    "2026-12-14T08:33:31Z"
+   ],
+   "version": "0.8.12"
+  },
+  "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.13/MarcoMovie-0.8.13-ios-iphone-ipad-unsigned.ipa": {
+   "bundle": "com.pilipala.marcoMovie",
+   "date": "2026-12-14T18:46:14Z",
+   "minOS": "15.0",
+   "name": "Marco Movie",
+   "stamp": [
+    62665047,
+    "2026-12-14T18:46:14Z",
+    "2026-12-14T18:46:10Z"
+   ],
+   "version": "0.8.13"
+  },
+  "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.13/MarcoMovie-0.8.13-ios-unsigned.ipa": {
+   "bundle": "com.pilipala.marcoMovie",
+   "date": "2026-12-14T18:46:14Z",
+   "minOS": "15.0",
+   "name": "Marco Movie",
+   "stamp": [
+    62665047,
+    "2026-12-14T18:46:14Z",
+    "2026-12-14T18:46:12Z"
+   ],
+   "version": "0.8.13"
+  },
+  "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.13/MarcoMovie-0.8.13-ios14-unsigned.ipa": {
+   "bundle": "com.pilipala.marcoMovie",
+   "date": "2026-12-14T18:46:14Z",
+   "minOS": "14.0",
+   "name": "Marco Movie",
+   "stamp": [
+    65247655,
+    "2026-12-14T18:46:14Z",
+    "2026-12-14T18:46:10Z"
+   ],
+   "version": "0.8.13"
+  },
+  "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.14/MarcoMovie-0.8.14-ios-iphone-ipad-unsigned.ipa": {
+   "bundle": "com.pilipala.marcoMovie",
+   "date": "2026-12-15T03:32:01Z",
+   "minOS": "15.0",
+   "name": "Marco Movie",
+   "stamp": [
+    62732013,
+    "2026-12-15T03:32:01Z",
+    "2026-12-15T03:32:00Z"
+   ],
+   "version": "0.8.14"
+  },
+  "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.14/MarcoMovie-0.8.14-ios-unsigned.ipa": {
+   "bundle": "com.pilipala.marcoMovie",
+   "date": "2026-12-15T03:32:01Z",
+   "minOS": "15.0",
+   "name": "Marco Movie",
+   "stamp": [
+    62732013,
+    "2026-12-15T03:32:01Z",
+    "2026-12-15T03:32:00Z"
+   ],
+   "version": "0.8.14"
+  },
+  "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.14/MarcoMovie-0.8.14-ios14-unsigned.ipa": {
+   "bundle": "com.pilipala.marcoMovie",
+   "date": "2026-12-15T03:32:01Z",
+   "minOS": "14.0",
+   "name": "Marco Movie",
+   "stamp": [
+    65308266,
+    "2026-12-15T03:32:01Z",
+    "2026-12-15T03:32:00Z"
+   ],
+   "version": "0.8.14"
+  },
   "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.7/MarcoMovie-0.8.7-ios-iphone-ipad-unsigned.ipa": {
    "bundle": "com.pilipala.marcoMovie",
    "date": "2026-12-07T15:39:46Z",
@@ -2915,6 +3059,18 @@
     "2026-12-02T23:53:51Z"
    ],
    "version": "1.5.29"
+  },
+  "https://github.com/Sle2p/AniCh/releases/download/1.5.30/anich-ios-no_sign-1.5.30.ipa": {
+   "bundle": "app.anich",
+   "date": "2026-12-15T04:23:25Z",
+   "minOS": "15.0",
+   "name": "AniCh",
+   "stamp": [
+    25307024,
+    "2026-12-15T04:23:25Z",
+    "2026-12-15T04:06:20Z"
+   ],
+   "version": "1.5.30"
   },
   "https://github.com/Spyou/Zangetsu/releases/download/v2.3.6/Zangetsu-v2.3.6-ios.ipa": {
    "bundle": "com.spyou.zangetsu",
@@ -3806,13 +3962,13 @@
   },
   "https://github.com/YDERO3452/iOS-ADb/releases/download/latest/AdbToolkit.ipa": {
    "bundle": "com.ydero3452.adbtoolkit",
-   "date": "2026-12-14T20:53:30Z",
+   "date": "2026-12-15T09:40:40Z",
    "minOS": "17.0",
    "name": "Adb Toolkit",
    "stamp": [
-    46665280,
-    "2026-12-14T20:53:30Z",
-    "2026-12-14T20:53:29Z"
+    46638424,
+    "2026-12-15T09:40:40Z",
+    "2026-12-15T09:40:39Z"
    ],
    "version": "5.3.0"
   },
@@ -4008,6 +4164,30 @@
    ],
    "version": "1.3.73"
   },
+  "https://github.com/a54731037/HG-ios/releases/download/v1.3.74-108/Hongguo-1.3.74-108-unsigned.ipa": {
+   "bundle": "com.kapul.hongguo",
+   "date": "2026-12-15T06:55:23Z",
+   "minOS": "17.0",
+   "name": "红果果",
+   "stamp": [
+    10188622,
+    "2026-12-15T06:55:23Z",
+    "2026-12-15T06:55:22Z"
+   ],
+   "version": "1.3.74"
+  },
+  "https://github.com/a54731037/HG-ios/releases/download/v1.3.75-109/Hongguo-1.3.75-109-unsigned.ipa": {
+   "bundle": "com.kapul.hongguo",
+   "date": "2026-12-15T09:06:59Z",
+   "minOS": "17.0",
+   "name": "红果果",
+   "stamp": [
+    10187955,
+    "2026-12-15T09:06:59Z",
+    "2026-12-15T09:06:58Z"
+   ],
+   "version": "1.3.75"
+  },
   "https://github.com/a54731037/hongguo-ios-releases/releases/download/v1.3.59-93/Hongguo-1.3.59-93-unsigned.ipa": {
    "bundle": "com.kapul.hongguo",
    "date": "2026-12-04T05:27:03Z",
@@ -4166,25 +4346,25 @@
   },
   "https://github.com/apache/maka/releases/download/nightly-previous/Maka-nightly-ios-arm64.ipa": {
    "bundle": "org.apache.maka.ios",
-   "date": "2026-12-14T19:58:40Z",
-   "minOS": "15.0",
-   "name": "Maka",
-   "stamp": [
-    30581529,
-    "2026-12-14T19:58:40Z",
-    "2026-12-14T19:58:18Z"
-   ],
-   "version": "0.3.0"
-  },
-  "https://github.com/apache/maka/releases/download/nightly/Maka-nightly-ios-arm64.ipa": {
-   "bundle": "org.apache.maka.ios",
-   "date": "2026-12-14T19:59:09Z",
+   "date": "2026-12-15T12:06:21Z",
    "minOS": "15.0",
    "name": "Maka",
    "stamp": [
     30670037,
-    "2026-12-14T19:59:09Z",
-    "2026-12-14T19:58:48Z"
+    "2026-12-15T12:06:21Z",
+    "2026-12-15T12:06:06Z"
+   ],
+   "version": "0.4.0"
+  },
+  "https://github.com/apache/maka/releases/download/nightly/Maka-nightly-ios-arm64.ipa": {
+   "bundle": "org.apache.maka.ios",
+   "date": "2026-12-15T12:06:45Z",
+   "minOS": "15.0",
+   "name": "Maka",
+   "stamp": [
+    30832077,
+    "2026-12-15T12:06:45Z",
+    "2026-12-15T12:06:31Z"
    ],
    "version": "0.4.0"
   },
@@ -4308,6 +4488,18 @@
    ],
    "version": "1.3.13"
   },
+  "https://github.com/benson-singapore/cineo-flutter/releases/download/v1.3.14/Cineo-v1.3.14-ios-unsigned.ipa": {
+   "bundle": "com.benson.cineo.cineoFlutter",
+   "date": "2026-12-15T08:38:31Z",
+   "minOS": "15.0",
+   "name": "Cineo",
+   "stamp": [
+    9404157,
+    "2026-12-15T08:38:31Z",
+    "2026-12-15T08:38:30Z"
+   ],
+   "version": "1.3.14"
+  },
   "https://github.com/benson-singapore/cineo-flutter/releases/download/v1.3.8/Cineo-v1.3.8-ios-unsigned.ipa": {
    "bundle": "com.benson.cineo.cineoFlutter",
    "date": "2026-11-21T13:22:40Z",
@@ -4392,6 +4584,18 @@
    ],
    "version": "1.102"
   },
+  "https://github.com/brave/brave-browser/releases/download/v1.102.69/brave-core-ios-1.102.69.ipa": {
+   "bundle": "com.brave.ios.browser.beta",
+   "date": "2026-12-15T07:01:49Z",
+   "minOS": "18.0",
+   "name": "BraveBeta",
+   "stamp": [
+    303464205,
+    "2026-12-15T05:10:16Z",
+    "2026-12-15T07:01:49Z"
+   ],
+   "version": "1.102"
+  },
   "https://github.com/brave/brave-browser/releases/download/v1.103.10/brave-core-ios-1.103.10.ipa": {
    "bundle": "com.brave.ios.BrowserBeta",
    "date": "2026-12-05T01:21:25Z",
@@ -4473,6 +4677,30 @@
     304400396,
     "2026-12-11T20:24:02Z",
     "2026-12-11T20:25:01Z"
+   ],
+   "version": "1.103"
+  },
+  "https://github.com/brave/brave-browser/releases/download/v1.103.36/brave-core-ios-1.103.36.ipa": {
+   "bundle": "com.brave.ios.BrowserBeta",
+   "date": "2026-12-14T14:41:47Z",
+   "minOS": "18.0",
+   "name": "Brave Nightly",
+   "stamp": [
+    304569096,
+    "2026-12-14T13:16:28Z",
+    "2026-12-14T14:41:47Z"
+   ],
+   "version": "1.103"
+  },
+  "https://github.com/brave/brave-browser/releases/download/v1.103.41/brave-core-ios-1.103.41.ipa": {
+   "bundle": "com.brave.ios.BrowserBeta",
+   "date": "2026-12-15T14:43:21Z",
+   "minOS": "18.0",
+   "name": "Brave Nightly",
+   "stamp": [
+    304650496,
+    "2026-12-15T13:17:55Z",
+    "2026-12-15T14:43:21Z"
    ],
    "version": "1.103"
   },
@@ -5232,6 +5460,30 @@
    ],
    "version": "3.0.0"
   },
+  "https://github.com/edde746/plezy/releases/download/3.0.0-beta.9/plezy-ios.ipa": {
+   "bundle": "com.edde746.plezy",
+   "date": "2026-12-14T22:03:17Z",
+   "minOS": "17.0",
+   "name": "Plezy",
+   "stamp": [
+    71008741,
+    "2026-12-14T22:03:17Z",
+    "2026-12-14T22:02:36Z"
+   ],
+   "version": "3.0.0"
+  },
+  "https://github.com/edde746/plezy/releases/download/3.0.0-beta.9/plezy-tvos.ipa": {
+   "bundle": "com.edde746.plezy",
+   "date": "2026-12-14T22:03:17Z",
+   "minOS": "18.0",
+   "name": "Plezy",
+   "stamp": [
+    64543202,
+    "2026-12-14T22:03:17Z",
+    "2026-12-14T22:03:01Z"
+   ],
+   "version": "3.0.0"
+  },
   "https://github.com/eltavine/Zhihu-Hyperion/releases/download/nightly/zhihu-hyperion-ios-arm64-unsigned.ipa": {
    "bundle": "com.eltavine.zhihuhyperion",
    "date": "2026-11-16T12:54:17Z",
@@ -5328,6 +5580,42 @@
    ],
    "version": "3.2.1"
   },
+  "https://github.com/feyakit/HGuoX/releases/download/v3.2.2/HGuoX_3.2.2_ios.ipa": {
+   "bundle": "com.dusk.player",
+   "date": "2026-12-15T08:16:37Z",
+   "minOS": "15.0",
+   "name": "HGuoX",
+   "stamp": [
+    14195745,
+    "2026-12-15T08:16:37Z",
+    "2026-12-15T08:16:36Z"
+   ],
+   "version": "3.2.2"
+  },
+  "https://github.com/feyakit/HGuoX/releases/download/v3.2.3/HGuoX_3.2.3_ios.ipa": {
+   "bundle": "com.dusk.player",
+   "date": "2026-12-15T09:27:52Z",
+   "minOS": "15.0",
+   "name": "HGuoX",
+   "stamp": [
+    14197895,
+    "2026-12-15T09:27:52Z",
+    "2026-12-15T09:27:51Z"
+   ],
+   "version": "3.2.3"
+  },
+  "https://github.com/feyakit/HGuoX/releases/download/v3.2.4/HGuoX_3.2.4_ios.ipa": {
+   "bundle": "com.dusk.player",
+   "date": "2026-12-15T09:42:49Z",
+   "minOS": "15.0",
+   "name": "HGuoX",
+   "stamp": [
+    14197608,
+    "2026-12-15T09:42:49Z",
+    "2026-12-15T09:42:48Z"
+   ],
+   "version": "3.2.4"
+  },
   "https://github.com/feyakit/iDuanJu/releases/download/v1.0.12.0-android/iDuanJu-1.0.12.0-unsigned.ipa": {
    "bundle": "app.iduanju",
    "date": "2026-12-04T02:37:53Z",
@@ -5423,6 +5711,30 @@
     "2026-12-13T12:01:32Z"
    ],
    "version": "1.0.27.1"
+  },
+  "https://github.com/feyakit/iDuanJu/releases/download/v1.0.32.0-android/iDuanJu-1.0.32.0-unsigned.ipa": {
+   "bundle": "app.iduanju",
+   "date": "2026-12-15T08:50:21Z",
+   "minOS": "16.0",
+   "name": "i短剧",
+   "stamp": [
+    62505988,
+    "2026-12-15T08:22:33Z",
+    "2026-12-15T08:50:21Z"
+   ],
+   "version": "1.0.32.0"
+  },
+  "https://github.com/feyakit/iDuanJu/releases/download/v1.0.32.1-android/iDuanJu-1.0.32.1-unsigned.ipa": {
+   "bundle": "app.iduanju",
+   "date": "2026-12-15T09:08:10Z",
+   "minOS": "16.0",
+   "name": "i短剧",
+   "stamp": [
+    62505564,
+    "2026-12-15T08:38:36Z",
+    "2026-12-15T09:08:10Z"
+   ],
+   "version": "1.0.32.1"
   },
   "https://github.com/frs0n/placard/releases/download/v2.0.1/placard-v2.0.1-unsigned.ipa": {
    "bundle": "me.ssus.placard",
@@ -5784,6 +6096,18 @@
    ],
    "version": "0.10.1"
   },
+  "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.2/zhihu-minus-minus-v0.10.2-unsigned.ipa": {
+   "bundle": "com.huamurui.ZhihuMinusMinus",
+   "date": "2026-12-15T06:32:09Z",
+   "minOS": "16.4",
+   "name": "知乎--",
+   "stamp": [
+    14945592,
+    "2026-12-15T06:32:09Z",
+    "2026-12-15T06:19:16Z"
+   ],
+   "version": "0.10.2"
+  },
   "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.9.10/zhihu-minus-minus-v0.9.10-unsigned.ipa": {
    "bundle": "com.huamu013.ZhihuMinusMinus",
    "date": "2026-11-06T14:01:41Z",
@@ -5843,6 +6167,18 @@
     "2026-12-01T14:57:42Z"
    ],
    "version": "1.2"
+  },
+  "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.3/Andarium-1.3-20.ipa": {
+   "bundle": "com.imxieyi.andarium",
+   "date": "2026-12-15T00:13:32Z",
+   "minOS": "26.0",
+   "name": "Andarium",
+   "stamp": [
+    1274099672,
+    "2026-12-15T00:13:32Z",
+    "2026-12-15T00:10:01Z"
+   ],
+   "version": "1.3"
   },
   "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.4.13/TiebaPure-v1.4.13-unsigned.ipa": {
    "bundle": "dev.infinityf4p.tiebapure",
@@ -6012,6 +6348,18 @@
    ],
    "version": "1.7.11"
   },
+  "https://github.com/kunkundi/crossdesk/releases/download/v1.7.12-20261215/crossdesk-ios-arm64-unsigned-v1.7.12-20261215.ipa": {
+   "bundle": "com.chunkdash.crossdesk",
+   "date": "2026-12-15T11:00:19Z",
+   "minOS": "16.0",
+   "name": "CrossDesk",
+   "stamp": [
+    10563391,
+    "2026-12-15T11:00:19Z",
+    "2026-12-15T11:00:16Z"
+   ],
+   "version": "1.7.12"
+  },
   "https://github.com/kuscholar/iDeck/releases/download/v0.1.3-alpha.4/iDeck-0.1.3-alpha.4-build99.ipa": {
    "bundle": "com.kuschqin.madeira.steamui",
    "date": "2026-10-29T04:58:56Z",
@@ -6093,6 +6441,18 @@
     25109932,
     "2026-12-07T16:26:39Z",
     "2026-12-07T16:26:15Z"
+   ],
+   "version": "2.2.1"
+  },
+  "https://github.com/lemonteaau/PiliPlus/releases/download/v2.2.1-fork.5907/PiliPlus-custom-ios-unsigned.ipa": {
+   "bundle": "com.lemontea.piliplus",
+   "date": "2026-12-15T01:29:08Z",
+   "minOS": "15.0",
+   "name": "PiliPlus",
+   "stamp": [
+    25208327,
+    "2026-12-15T01:29:08Z",
+    "2026-12-15T01:29:06Z"
    ],
    "version": "2.2.1"
   },
@@ -6804,6 +7164,18 @@
    ],
    "version": "0.16.1"
   },
+  "https://github.com/moeru-ai/airi/releases/download/v0.16.2/AIRI-0.16.2_.40.-ios.ipa": {
+   "bundle": "ai.moeru.airi-pocket",
+   "date": "2026-12-15T09:36:49Z",
+   "minOS": "15.0",
+   "name": "AIRI",
+   "stamp": [
+    180299482,
+    "2026-12-15T09:17:56Z",
+    "2026-12-15T09:36:49Z"
+   ],
+   "version": "0.16.2"
+  },
   "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.13-release/STV-1.0.13b14-unsigned.ipa": {
    "bundle": "com.local.STV",
    "date": "2026-12-04T12:05:11Z",
@@ -7031,6 +7403,30 @@
     "2026-12-14T18:45:41Z"
    ],
    "version": "1.0.32"
+  },
+  "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.33-release/STV-1.0.33b34-unsigned.ipa": {
+   "bundle": "com.local.STV",
+   "date": "2026-12-15T10:24:05Z",
+   "minOS": "16.0",
+   "name": "i短剧",
+   "stamp": [
+    62567903,
+    "2026-12-15T10:24:05Z",
+    "2026-12-15T10:24:01Z"
+   ],
+   "version": "1.0.33"
+  },
+  "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.34-release/STV-1.0.34b35-unsigned.ipa": {
+   "bundle": "com.local.STV",
+   "date": "2026-12-15T12:42:01Z",
+   "minOS": "16.0",
+   "name": "i短剧",
+   "stamp": [
+    55438470,
+    "2026-12-15T12:42:01Z",
+    "2026-12-15T12:41:56Z"
+   ],
+   "version": "1.0.34"
   },
   "https://github.com/netdoc1978/JiangHaoHuai-TV/releases/download/v2.23.2/JiangHaoHuaiTV-iPad-unsigned.ipa": {
    "bundle": "cn.jianghaohuai.tv",
@@ -7824,6 +8220,18 @@
    ],
    "version": "0.4.6"
   },
+  "https://github.com/sqlpxc/airhand/releases/download/v0.4.7/Airhand_0.4.7_ios-unsigned.ipa": {
+   "bundle": "app.airhand.ios",
+   "date": "2026-12-15T11:35:52Z",
+   "minOS": "17.0",
+   "name": "Airhand",
+   "stamp": [
+    7621852,
+    "2026-12-15T11:35:52Z",
+    "2026-12-15T11:35:49Z"
+   ],
+   "version": "0.4.7"
+  },
   "https://github.com/sunweike/VisionMPV/releases/download/mobile-v1.38.13/VisionMPV-iOS-arm64-v1.38.13-unsigned.ipa": {
    "bundle": "com.visionmpv.visionMpvMobile",
    "date": "2026-12-04T20:07:01Z",
@@ -8063,6 +8471,30 @@
     "2026-12-14T18:24:47Z"
    ],
    "version": "1.38.24"
+  },
+  "https://github.com/sunweike/VisionMPV/releases/download/v1.38.25/VisionMPV-iOS-arm64-v1.38.25-unsigned.ipa": {
+   "bundle": "com.visionmpv.visionMpvMobile",
+   "date": "2026-12-15T14:48:20Z",
+   "minOS": "15.0",
+   "name": "视界 MPV",
+   "stamp": [
+    45090754,
+    "2026-12-15T14:48:20Z",
+    "2026-12-15T14:47:59Z"
+   ],
+   "version": "1.38.25"
+  },
+  "https://github.com/sunweike/VisionMPV/releases/download/v1.38.25/VisionMPV-tvOS-arm64-v1.38.25-b27-unsigned.ipa": {
+   "bundle": "com.visionmpv.visionMpvMobile",
+   "date": "2026-12-15T14:48:20Z",
+   "minOS": "17.0",
+   "name": "视界 MPV",
+   "stamp": [
+    42756315,
+    "2026-12-15T14:48:20Z",
+    "2026-12-15T14:47:59Z"
+   ],
+   "version": "1.38.25"
   },
   "https://github.com/swipt-automation/swipt/releases/download/nightly/Swipt.ipa": {
    "bundle": "io.nekohasekai.swipt",
@@ -8603,6 +9035,54 @@
     "2026-12-13T07:27:18Z"
    ],
    "version": "1.5.11"
+  },
+  "https://github.com/upchr/meow/releases/download/release-v1.5.12/Meow-unsigned.ipa": {
+   "bundle": "com.meow.player.ios",
+   "date": "2026-12-15T06:17:27Z",
+   "minOS": "15.0",
+   "name": "Meow",
+   "stamp": [
+    109575557,
+    "2026-12-15T06:17:27Z",
+    "2026-12-15T05:58:03Z"
+   ],
+   "version": "1.5.12"
+  },
+  "https://github.com/upchr/meow/releases/download/release-v1.5.12/MeowTV_03_ios_1.5.12.ipa": {
+   "bundle": "com.meow.player.ios",
+   "date": "2026-12-15T06:17:27Z",
+   "minOS": "15.0",
+   "name": "Meow",
+   "stamp": [
+    109575557,
+    "2026-12-15T06:17:27Z",
+    "2026-12-15T05:58:04Z"
+   ],
+   "version": "1.5.12"
+  },
+  "https://github.com/upchr/meow/releases/download/release-v1.5.13/Meow-unsigned.ipa": {
+   "bundle": "com.meow.player.ios",
+   "date": "2026-12-15T12:07:46Z",
+   "minOS": "15.0",
+   "name": "Meow",
+   "stamp": [
+    109599770,
+    "2026-12-15T12:07:46Z",
+    "2026-12-15T12:07:16Z"
+   ],
+   "version": "1.5.13"
+  },
+  "https://github.com/upchr/meow/releases/download/release-v1.5.13/MeowTV_03_ios_1.5.13.ipa": {
+   "bundle": "com.meow.player.ios",
+   "date": "2026-12-15T12:07:46Z",
+   "minOS": "15.0",
+   "name": "Meow",
+   "stamp": [
+    109599770,
+    "2026-12-15T12:07:46Z",
+    "2026-12-15T12:07:15Z"
+   ],
+   "version": "1.5.13"
   },
   "https://github.com/upchr/meow/releases/download/release-v1.5.2/Meow-unsigned.ipa": {
    "bundle": "com.meow.player.ios",
@@ -9938,25 +10418,25 @@
   },
   "https://github.com/zly2006/zhihu-plus-plus/releases/download/nightly/ZhihuPlusPlus-ios-full-arm64-unsigned.ipa": {
    "bundle": "com.github.zly2006.zhihu.ios",
-   "date": "2026-12-13T05:48:54Z",
+   "date": "2026-12-14T16:17:44Z",
    "minOS": "16.0",
    "name": "Zhihu++",
    "stamp": [
-    40920357,
-    "2026-12-13T05:48:51Z",
-    "2026-12-13T05:48:54Z"
+    40972228,
+    "2026-12-14T16:17:40Z",
+    "2026-12-14T16:17:44Z"
    ],
    "version": "0.32.1"
   },
   "https://github.com/zly2006/zhihu-plus-plus/releases/download/nightly/ZhihuPlusPlusLite-ios-lite-arm64-unsigned.ipa": {
    "bundle": "com.github.zly2006.zhihu.ios.lite",
-   "date": "2026-12-13T05:48:54Z",
+   "date": "2026-12-14T16:17:43Z",
    "minOS": "16.0",
    "name": "Zhihu++ Lite",
    "stamp": [
-    21667312,
-    "2026-12-13T05:48:51Z",
-    "2026-12-13T05:48:54Z"
+    21697288,
+    "2026-12-14T16:17:40Z",
+    "2026-12-14T16:17:43Z"
    ],
    "version": "0.32.1"
   },

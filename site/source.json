@@ -55,9 +55,9 @@
    "versions": [
     {
      "version": "5.3.0",
-     "date": "2026-12-14T20:53:30Z",
+     "date": "2026-12-15T09:40:40Z",
      "downloadURL": "https://github.com/YDERO3452/iOS-ADb/releases/download/latest/AdbToolkit.ipa",
-     "size": 46665280,
+     "size": 46638424,
      "localizedDescription": "Adb Toolkit 5.3.0（latest）",
      "minOSVersion": "17.0"
     }
@@ -190,6 +190,14 @@
    "tintColor": "#8E8E93",
    "versions": [
     {
+     "version": "3.0.8",
+     "date": "2026-12-15T01:38:34Z",
+     "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.8/airbeep-v3.0.8-unsigned.ipa",
+     "size": 255858,
+     "localizedDescription": "AirBeep 3.0.8（v3.0.8）",
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "3.0.7",
      "date": "2026-12-14T07:24:35Z",
      "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.7/airbeep-v3.0.7-unsigned.ipa",
@@ -204,14 +212,6 @@
      "size": 255855,
      "localizedDescription": "AirBeep 3.0.6（v3.0.6）",
      "minOSVersion": "26.0"
-    },
-    {
-     "version": "3.0.5",
-     "date": "2026-12-12T16:11:47Z",
-     "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.5/airbeep-v3.0.5-unsigned.ipa",
-     "size": 260357,
-     "localizedDescription": "AirBeep 3.0.5（v3.0.5）",
-     "minOSVersion": "18.1"
     }
    ],
    "subtitle": "LinkPass888 · 3 个版本",
@@ -228,6 +228,14 @@
    "tintColor": "#8E8E93",
    "versions": [
     {
+     "version": "0.4.7",
+     "date": "2026-12-15T11:35:52Z",
+     "downloadURL": "https://github.com/sqlpxc/airhand/releases/download/v0.4.7/Airhand_0.4.7_ios-unsigned.ipa",
+     "size": 7621852,
+     "localizedDescription": "Airhand 0.4.7（v0.4.7）",
+     "minOSVersion": "17.0"
+    },
+    {
      "version": "0.4.6",
      "date": "2026-12-14T13:47:09Z",
      "downloadURL": "https://github.com/sqlpxc/airhand/releases/download/v0.4.6/Airhand_0.4.6_ios-unsigned.ipa",
@@ -241,14 +249,6 @@
      "downloadURL": "https://github.com/sqlpxc/airhand/releases/download/v0.4.5/Airhand_0.4.5_ios-unsigned.ipa",
      "size": 7422992,
      "localizedDescription": "Airhand 0.4.5（v0.4.5）",
-     "minOSVersion": "17.0"
-    },
-    {
-     "version": "0.4.4",
-     "date": "2026-12-12T18:14:08Z",
-     "downloadURL": "https://github.com/sqlpxc/airhand/releases/download/v0.4.4/Airhand_0.4.4_ios-unsigned.ipa",
-     "size": 7179652,
-     "localizedDescription": "Airhand 0.4.4（v0.4.4）",
      "minOSVersion": "17.0"
     }
    ],
@@ -266,6 +266,14 @@
    "tintColor": "#34C759",
    "versions": [
     {
+     "version": "0.16.2",
+     "date": "2026-12-15T09:36:49Z",
+     "downloadURL": "https://github.com/moeru-ai/airi/releases/download/v0.16.2/AIRI-0.16.2_.40.-ios.ipa",
+     "size": 180299482,
+     "localizedDescription": "AIRI 0.16.2（v0.16.2）",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "0.16.1",
      "date": "2026-12-12T00:19:53Z",
      "downloadURL": "https://github.com/moeru-ai/airi/releases/download/v0.16.1/AIRI-0.16.1_.39.-ios.ipa",
@@ -280,14 +288,6 @@
      "size": 178292954,
      "localizedDescription": "AIRI 0.16.0（v0.16.0）",
      "minOSVersion": "15.0"
-    },
-    {
-     "version": "0.15.5",
-     "date": "2026-11-14T20:00:19Z",
-     "downloadURL": "https://github.com/moeru-ai/airi/releases/download/v0.15.5/AIRI-0.15.5_.37.-ios.ipa",
-     "size": 178697213,
-     "minOSVersion": "15.0",
-     "localizedDescription": "AIRI 0.15.5（v0.15.5）"
     }
    ],
    "subtitle": "moeru-ai · 3 个版本",
@@ -304,6 +304,14 @@
    "tintColor": "#FF9500",
    "versions": [
     {
+     "version": "1.3",
+     "date": "2026-12-15T00:13:32Z",
+     "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.3/Andarium-1.3-20.ipa",
+     "size": 1274099672,
+     "localizedDescription": "Andarium 1.3（andarium-1.3）",
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.2",
      "date": "2026-12-01T15:01:20Z",
      "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.2/Andarium-1.2-19.ipa",
@@ -318,14 +326,6 @@
      "size": 1248669708,
      "minOSVersion": "26.0",
      "localizedDescription": "Andarium 1.1（andarium-1.1）"
-    },
-    {
-     "version": "1.0",
-     "date": "2026-11-18T19:26:48Z",
-     "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/1.0b15-release/Andarium-1.0-15.ipa",
-     "size": 1061900449,
-     "minOSVersion": "27.0",
-     "localizedDescription": "Andarium 1.0（1.0b15-release）"
     }
    ],
    "subtitle": "imxieyi · 3 个版本",
@@ -342,6 +342,14 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "1.5.30",
+     "date": "2026-12-15T04:23:25Z",
+     "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.30/anich-ios-no_sign-1.5.30.ipa",
+     "size": 25307024,
+     "localizedDescription": "AniCh 1.5.30（1.5.30）",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "1.5.29",
      "date": "2026-12-03T00:07:41Z",
      "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.29/anich-ios-no_sign-1.5.29.ipa",
@@ -356,14 +364,6 @@
      "size": 41232889,
      "minOSVersion": "12.0",
      "localizedDescription": "AniCh 1.5.28（1.5.28）"
-    },
-    {
-     "version": "1.5.27",
-     "date": "2026-10-05T03:15:29Z",
-     "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.27/anich-ios-no_sign-1.5.27.ipa",
-     "size": 41226765,
-     "minOSVersion": "12.0",
-     "localizedDescription": "AniCh 1.5.27（1.5.27）"
     }
    ],
    "subtitle": "Sle2p · 3 个版本",
@@ -949,10 +949,10 @@
    "versions": [
     {
      "version": "1.103",
-     "date": "2026-12-11T20:25:01Z",
-     "downloadURL": "https://github.com/brave/brave-browser/releases/download/v1.103.34/brave-core-ios-1.103.34.ipa",
-     "size": 304400396,
-     "localizedDescription": "Brave Nightly 1.103（v1.103.34）",
+     "date": "2026-12-15T14:43:21Z",
+     "downloadURL": "https://github.com/brave/brave-browser/releases/download/v1.103.41/brave-core-ios-1.103.41.ipa",
+     "size": 304650496,
+     "localizedDescription": "Brave Nightly 1.103（v1.103.41）",
      "minOSVersion": "18.0"
     }
    ],
@@ -971,10 +971,10 @@
    "versions": [
     {
      "version": "1.102",
-     "date": "2026-12-10T07:00:01Z",
-     "downloadURL": "https://github.com/brave/brave-browser/releases/download/v1.102.66/brave-core-ios-1.102.66.ipa",
-     "size": 303443909,
-     "localizedDescription": "BraveBeta 1.102（v1.102.66）",
+     "date": "2026-12-15T07:01:49Z",
+     "downloadURL": "https://github.com/brave/brave-browser/releases/download/v1.102.69/brave-core-ios-1.102.69.ipa",
+     "size": 303464205,
+     "localizedDescription": "BraveBeta 1.102（v1.102.69）",
      "minOSVersion": "18.0"
     }
    ],
@@ -1106,6 +1106,14 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "1.3.14",
+     "date": "2026-12-15T08:38:31Z",
+     "downloadURL": "https://github.com/benson-singapore/cineo-flutter/releases/download/v1.3.14/Cineo-v1.3.14-ios-unsigned.ipa",
+     "size": 9404157,
+     "localizedDescription": "Cineo 1.3.14（v1.3.14）",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "1.3.13",
      "date": "2026-12-13T11:14:13Z",
      "downloadURL": "https://github.com/benson-singapore/cineo-flutter/releases/download/v1.3.13/Cineo-v1.3.13-ios-unsigned.ipa",
@@ -1119,14 +1127,6 @@
      "downloadURL": "https://github.com/benson-singapore/cineo-flutter/releases/download/v1.3.11/Cineo-v1.3.11-ios-unsigned.ipa",
      "size": 9380477,
      "localizedDescription": "Cineo 1.3.11（v1.3.11）",
-     "minOSVersion": "15.0"
-    },
-    {
-     "version": "1.3.10",
-     "date": "2026-12-05T13:37:34Z",
-     "downloadURL": "https://github.com/benson-singapore/cineo-flutter/releases/download/v1.3.10/Cineo-v1.3.10-ios-unsigned.ipa",
-     "size": 9333265,
-     "localizedDescription": "Cineo 1.3.10（v1.3.10）",
      "minOSVersion": "15.0"
     }
    ],
@@ -1318,6 +1318,14 @@
    "tintColor": "#8E8E93",
    "versions": [
     {
+     "version": "1.7.12",
+     "date": "2026-12-15T11:00:19Z",
+     "downloadURL": "https://github.com/kunkundi/crossdesk/releases/download/v1.7.12-20261215/crossdesk-ios-arm64-unsigned-v1.7.12-20261215.ipa",
+     "size": 10563391,
+     "localizedDescription": "CrossDesk 1.7.12（v1.7.12-20261215）",
+     "minOSVersion": "16.0"
+    },
+    {
      "version": "1.7.11",
      "date": "2026-12-14T20:35:54Z",
      "downloadURL": "https://github.com/kunkundi/crossdesk/releases/download/v1.7.11-2-20261215/crossdesk-ios-arm64-unsigned-v1.7.11-2-20261215.ipa",
@@ -1334,7 +1342,7 @@
      "minOSVersion": "16.0"
     }
    ],
-   "subtitle": "kunkundi · 2 个版本",
+   "subtitle": "kunkundi · 3 个版本",
    "localizedDescription": "CrossDesk 是轻量级跨平台远程桌面软件，Windows、Linux、macOS 之间可互控，并支持用浏览器 Web 客户端直接接入被控设备。",
    "screenshots": []
   },
@@ -1500,6 +1508,14 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "3.0.3",
+     "date": "2026-12-15T07:56:48Z",
+     "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.3/DouDuo-3.0.3-unsigned.ipa",
+     "size": 22953725,
+     "localizedDescription": "DouDuo 3.0.3（v3.0.3）",
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "3.0.2",
      "date": "2026-12-14T19:19:30Z",
      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.2/DouDuo-3.0.2-unsigned.ipa",
@@ -1513,14 +1529,6 @@
      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.1/DouDuo-3.0.1-unsigned.ipa",
      "size": 22942203,
      "localizedDescription": "DouDuo 3.0.1（v3.0.1）",
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "3.0.0",
-     "date": "2026-12-14T16:29:06Z",
-     "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.0/DouDuo-3.0.0-unsigned.ipa",
-     "size": 22947286,
-     "localizedDescription": "DouDuo 3.0.0（v3.0.0）",
      "minOSVersion": "26.0"
     }
    ],
@@ -1788,6 +1796,14 @@
    "tintColor": "#8E8E93",
    "versions": [
     {
+     "version": "0.2.34",
+     "date": "2026-12-15T11:09:49Z",
+     "downloadURL": "https://github.com/Lingyan000/fluxdo/releases/download/v0.2.34-beta.0/fluxdo-unsigned.ipa",
+     "size": 52584500,
+     "localizedDescription": "FluxDO 0.2.34（v0.2.34-beta.0）",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "0.2.33",
      "date": "2026-12-14T16:04:21Z",
      "downloadURL": "https://github.com/Lingyan000/fluxdo/releases/download/v0.2.33/fluxdo-unsigned.ipa",
@@ -1802,14 +1818,6 @@
      "size": 48777090,
      "minOSVersion": "15.0",
      "localizedDescription": "FluxDO 0.2.32（v0.2.32）"
-    },
-    {
-     "version": "0.2.31",
-     "date": "2026-11-20T05:13:46Z",
-     "downloadURL": "https://github.com/Lingyan000/fluxdo/releases/download/v0.2.31/fluxdo-unsigned.ipa",
-     "size": 42460860,
-     "minOSVersion": "15.0",
-     "localizedDescription": "FluxDO 0.2.31（v0.2.31）"
     }
    ],
    "subtitle": "Lingyan000 · 3 个版本",
@@ -2114,28 +2122,28 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
-     "version": "3.2.1",
-     "date": "2026-12-13T12:56:35Z",
-     "downloadURL": "https://github.com/feyakit/HGuoX/releases/download/v3.2.1/HGuoX_3.2.1_ios.ipa",
-     "size": 14194809,
-     "localizedDescription": "HGuoX 3.2.1（v3.2.1）",
+     "version": "3.2.4",
+     "date": "2026-12-15T09:42:49Z",
+     "downloadURL": "https://github.com/feyakit/HGuoX/releases/download/v3.2.4/HGuoX_3.2.4_ios.ipa",
+     "size": 14197608,
+     "localizedDescription": "HGuoX 3.2.4（v3.2.4）",
      "minOSVersion": "15.0"
     },
     {
-     "version": "3.1.4",
-     "date": "2026-12-07T04:45:05Z",
-     "downloadURL": "https://github.com/feyakit/HGuoX/releases/download/v3.1.4/HGuoX_3.1.4_ios.ipa",
-     "size": 14184200,
-     "localizedDescription": "HGuoX 3.1.4（v3.1.4）",
+     "version": "3.2.3",
+     "date": "2026-12-15T09:27:52Z",
+     "downloadURL": "https://github.com/feyakit/HGuoX/releases/download/v3.2.3/HGuoX_3.2.3_ios.ipa",
+     "size": 14197895,
+     "localizedDescription": "HGuoX 3.2.3（v3.2.3）",
      "minOSVersion": "15.0"
     },
     {
-     "version": "3.1.3",
-     "date": "2026-12-06T02:39:13Z",
-     "downloadURL": "https://github.com/feyakit/HGuoX/releases/download/v3.1.3/HGuoX_3.1.3_ios.ipa",
-     "size": 14173978,
-     "minOSVersion": "15.0",
-     "localizedDescription": "HGuoX 3.1.3（v3.1.3）"
+     "version": "3.2.2",
+     "date": "2026-12-15T08:16:37Z",
+     "downloadURL": "https://github.com/feyakit/HGuoX/releases/download/v3.2.2/HGuoX_3.2.2_ios.ipa",
+     "size": 14195745,
+     "localizedDescription": "HGuoX 3.2.2（v3.2.2）",
+     "minOSVersion": "15.0"
     }
    ],
    "subtitle": "feyakit · 3 个版本",
@@ -2424,27 +2432,27 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "1.0.34",
+     "date": "2026-12-15T12:42:01Z",
+     "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.34-release/STV-1.0.34b35-unsigned.ipa",
+     "size": 55438470,
+     "localizedDescription": "i短剧 1.0.34（v1.0.34-release）",
+     "minOSVersion": "16.0"
+    },
+    {
+     "version": "1.0.33",
+     "date": "2026-12-15T10:24:05Z",
+     "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.33-release/STV-1.0.33b34-unsigned.ipa",
+     "size": 62567903,
+     "localizedDescription": "i短剧 1.0.33（v1.0.33-release）",
+     "minOSVersion": "16.0"
+    },
+    {
      "version": "1.0.32",
      "date": "2026-12-14T18:45:46Z",
      "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.32-release/STV-1.0.32b33-unsigned.ipa",
      "size": 62514322,
      "localizedDescription": "i短剧 1.0.32（v1.0.32-release）",
-     "minOSVersion": "16.0"
-    },
-    {
-     "version": "1.0.31",
-     "date": "2026-12-14T14:34:02Z",
-     "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.31-release/STV-1.0.31b32-unsigned.ipa",
-     "size": 62518426,
-     "localizedDescription": "i短剧 1.0.31（v1.0.31-release）",
-     "minOSVersion": "16.0"
-    },
-    {
-     "version": "1.0.30",
-     "date": "2026-12-14T08:49:56Z",
-     "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.30-release/STV-1.0.30b31-unsigned.ipa",
-     "size": 61753884,
-     "localizedDescription": "i短剧 1.0.30（v1.0.30-release）",
      "minOSVersion": "16.0"
     }
    ],
@@ -2462,27 +2470,27 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "1.0.32.1",
+     "date": "2026-12-15T09:08:10Z",
+     "downloadURL": "https://github.com/feyakit/iDuanJu/releases/download/v1.0.32.1-android/iDuanJu-1.0.32.1-unsigned.ipa",
+     "size": 62505564,
+     "localizedDescription": "i短剧 1.0.32.1（v1.0.32.1-android）",
+     "minOSVersion": "16.0"
+    },
+    {
+     "version": "1.0.32.0",
+     "date": "2026-12-15T08:50:21Z",
+     "downloadURL": "https://github.com/feyakit/iDuanJu/releases/download/v1.0.32.0-android/iDuanJu-1.0.32.0-unsigned.ipa",
+     "size": 62505988,
+     "localizedDescription": "i短剧 1.0.32.0（v1.0.32.0-android）",
+     "minOSVersion": "16.0"
+    },
+    {
      "version": "1.0.27.1",
      "date": "2026-12-13T12:01:32Z",
      "downloadURL": "https://github.com/feyakit/iDuanJu/releases/download/v1.0.27.1-android/iDuanJu-1.0.27.1-unsigned.ipa",
      "size": 61603107,
      "localizedDescription": "i短剧 1.0.27.1（v1.0.27.1-android）",
-     "minOSVersion": "16.0"
-    },
-    {
-     "version": "1.0.27.0",
-     "date": "2026-12-13T08:37:20Z",
-     "downloadURL": "https://github.com/feyakit/iDuanJu/releases/download/v1.0.27.0-android/iDuanJu-1.0.27.0-unsigned.ipa",
-     "size": 61603366,
-     "localizedDescription": "i短剧 1.0.27.0（v1.0.27.0-android）",
-     "minOSVersion": "16.0"
-    },
-    {
-     "version": "1.0.21.0",
-     "date": "2026-12-10T16:05:13Z",
-     "downloadURL": "https://github.com/feyakit/iDuanJu/releases/download/v1.0.21.0-android/iDuanJu-1.0.21.0-unsigned.ipa",
-     "size": 60815166,
-     "localizedDescription": "i短剧 1.0.21.0（v1.0.21.0-android）",
      "minOSVersion": "16.0"
     }
    ],
@@ -2895,22 +2903,14 @@
    "versions": [
     {
      "version": "0.4.0",
-     "date": "2026-12-14T19:59:09Z",
+     "date": "2026-12-15T12:06:45Z",
      "downloadURL": "https://github.com/apache/maka/releases/download/nightly/Maka-nightly-ios-arm64.ipa",
-     "size": 30670037,
+     "size": 30832077,
      "localizedDescription": "Maka 0.4.0（nightly）",
-     "minOSVersion": "15.0"
-    },
-    {
-     "version": "0.3.0",
-     "date": "2026-12-14T19:58:40Z",
-     "downloadURL": "https://github.com/apache/maka/releases/download/nightly-previous/Maka-nightly-ios-arm64.ipa",
-     "size": 30581529,
-     "localizedDescription": "Maka 0.3.0（nightly-previous）",
      "minOSVersion": "15.0"
     }
    ],
-   "subtitle": "apache · 2 个版本",
+   "subtitle": "apache · 1 个版本",
    "localizedDescription": "一个Apache孵化器项目，提供本地优先的AI代理工作区，记录模型消息、工具调用和权限决策，支持桌面、终端和评估三种界面。",
    "screenshots": []
   },
@@ -2924,27 +2924,27 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
-     "version": "0.8.11",
-     "date": "2026-12-10T01:24:30Z",
-     "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.11/MarcoMovie-0.8.11-ios-iphone-ipad-unsigned.ipa",
-     "size": 62473227,
-     "localizedDescription": "Marco Movie 0.8.11（ios-v0.8.11）",
+     "version": "0.8.14",
+     "date": "2026-12-15T03:32:01Z",
+     "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.14/MarcoMovie-0.8.14-ios-iphone-ipad-unsigned.ipa",
+     "size": 62732013,
+     "localizedDescription": "Marco Movie 0.8.14（ios-v0.8.14）",
      "minOSVersion": "15.0"
     },
     {
-     "version": "0.8.10",
-     "date": "2026-12-08T12:20:29Z",
-     "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.10/MarcoMovie-0.8.10-ios-iphone-ipad-unsigned.ipa",
-     "size": 62622650,
-     "localizedDescription": "Marco Movie 0.8.10（ios-v0.8.10）",
+     "version": "0.8.13",
+     "date": "2026-12-14T18:46:14Z",
+     "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.13/MarcoMovie-0.8.13-ios-iphone-ipad-unsigned.ipa",
+     "size": 62665047,
+     "localizedDescription": "Marco Movie 0.8.13（ios-v0.8.13）",
      "minOSVersion": "15.0"
     },
     {
-     "version": "0.8.9",
-     "date": "2026-12-08T08:04:39Z",
-     "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.9/MarcoMovie-0.8.9-ios-iphone-ipad-unsigned.ipa",
-     "size": 62565560,
-     "localizedDescription": "Marco Movie 0.8.9（ios-v0.8.9）",
+     "version": "0.8.12",
+     "date": "2026-12-14T08:33:33Z",
+     "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.12/MarcoMovie-0.8.12-ios-iphone-ipad-unsigned.ipa",
+     "size": 62500967,
+     "localizedDescription": "Marco Movie 0.8.12（ios-v0.8.12）",
      "minOSVersion": "15.0"
     }
    ],
@@ -3841,10 +3841,10 @@
    "versions": [
     {
      "version": "2.2.1",
-     "date": "2026-12-07T16:26:39Z",
-     "downloadURL": "https://github.com/lemonteaau/PiliPlus/releases/download/v2.2.1-fork.5875/PiliPlus-custom-ios-unsigned.ipa",
-     "size": 25109932,
-     "localizedDescription": "PiliPlus 2.2.1（v2.2.1-fork.5875）",
+     "date": "2026-12-15T01:29:08Z",
+     "downloadURL": "https://github.com/lemonteaau/PiliPlus/releases/download/v2.2.1-fork.5907/PiliPlus-custom-ios-unsigned.ipa",
+     "size": 25208327,
+     "localizedDescription": "PiliPlus 2.2.1（v2.2.1-fork.5907）",
      "minOSVersion": "15.0"
     }
    ],
@@ -3939,10 +3939,10 @@
    "versions": [
     {
      "version": "3.0.0",
-     "date": "2026-12-12T11:41:11Z",
-     "downloadURL": "https://github.com/edde746/plezy/releases/download/3.0.0-beta.8/plezy-ios.ipa",
-     "size": 71004582,
-     "localizedDescription": "Plezy 3.0.0（3.0.0-beta.8）",
+     "date": "2026-12-14T22:03:17Z",
+     "downloadURL": "https://github.com/edde746/plezy/releases/download/3.0.0-beta.9/plezy-ios.ipa",
+     "size": 71008741,
+     "localizedDescription": "Plezy 3.0.0（3.0.0-beta.9）",
      "minOSVersion": "17.0"
     },
     {
@@ -5095,9 +5095,9 @@
    "versions": [
     {
      "version": "0.32.1",
-     "date": "2026-12-13T05:48:54Z",
+     "date": "2026-12-14T16:17:44Z",
      "downloadURL": "https://github.com/zly2006/zhihu-plus-plus/releases/download/nightly/ZhihuPlusPlus-ios-full-arm64-unsigned.ipa",
-     "size": 40920357,
+     "size": 40972228,
      "localizedDescription": "Zhihu++ 0.32.1（nightly）",
      "minOSVersion": "16.0"
     }
@@ -5117,9 +5117,9 @@
    "versions": [
     {
      "version": "0.32.1",
-     "date": "2026-12-13T05:48:54Z",
+     "date": "2026-12-14T16:17:43Z",
      "downloadURL": "https://github.com/zly2006/zhihu-plus-plus/releases/download/nightly/ZhihuPlusPlusLite-ios-lite-arm64-unsigned.ipa",
-     "size": 21667312,
+     "size": 21697288,
      "localizedDescription": "Zhihu++ Lite 0.32.1（nightly）",
      "minOSVersion": "16.0"
     }
@@ -5778,27 +5778,27 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "1.5.13",
+     "date": "2026-12-15T12:07:46Z",
+     "downloadURL": "https://github.com/upchr/meow/releases/download/release-v1.5.13/Meow-unsigned.ipa",
+     "size": 109599770,
+     "localizedDescription": "猫窝 1.5.13（release-v1.5.13）",
+     "minOSVersion": "15.0"
+    },
+    {
+     "version": "1.5.12",
+     "date": "2026-12-15T06:17:27Z",
+     "downloadURL": "https://github.com/upchr/meow/releases/download/release-v1.5.12/Meow-unsigned.ipa",
+     "size": 109575557,
+     "localizedDescription": "猫窝 1.5.12（release-v1.5.12）",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "1.5.11",
      "date": "2026-12-13T07:30:55Z",
      "downloadURL": "https://github.com/upchr/meow/releases/download/release-v1.5.11/Meow-unsigned.ipa",
      "size": 108679379,
      "localizedDescription": "猫窝 1.5.11（release-v1.5.11）",
-     "minOSVersion": "15.0"
-    },
-    {
-     "version": "1.5.9",
-     "date": "2026-12-12T07:09:08Z",
-     "downloadURL": "https://github.com/upchr/meow/releases/download/release-v1.5.9/Meow-unsigned.ipa",
-     "size": 108664060,
-     "localizedDescription": "猫窝 1.5.9（release-v1.5.9）",
-     "minOSVersion": "15.0"
-    },
-    {
-     "version": "1.5.8",
-     "date": "2026-12-11T02:17:54Z",
-     "downloadURL": "https://github.com/upchr/meow/releases/download/release-v1.5.8/Meow-unsigned.ipa",
-     "size": 108619834,
-     "localizedDescription": "猫窝 1.5.8（release-v1.5.8）",
      "minOSVersion": "15.0"
     }
    ],
@@ -5816,6 +5816,14 @@
    "tintColor": "#8E8E93",
    "versions": [
     {
+     "version": "0.10.2",
+     "date": "2026-12-15T06:32:09Z",
+     "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.2/zhihu-minus-minus-v0.10.2-unsigned.ipa",
+     "size": 14945592,
+     "localizedDescription": "知乎-- 0.10.2（v0.10.2）",
+     "minOSVersion": "16.4"
+    },
+    {
      "version": "0.10.1",
      "date": "2026-11-25T07:00:41Z",
      "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.1/zhihu-minus-minus-v0.10.1-unsigned.ipa",
@@ -5832,7 +5840,7 @@
      "localizedDescription": "知乎-- 0.10.0（v0.10.0）"
     }
    ],
-   "subtitle": "huamurui · 2 个版本",
+   "subtitle": "huamurui · 3 个版本",
    "localizedDescription": "知乎--（减减）是浏览器扩展，把知乎网页版的广告、推荐、登录墙、图片水印、外链跳转、反爬限制全拆掉。",
    "screenshots": []
   },
@@ -6140,6 +6148,14 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "1.38.25",
+     "date": "2026-12-15T14:48:20Z",
+     "downloadURL": "https://github.com/sunweike/VisionMPV/releases/download/v1.38.25/VisionMPV-iOS-arm64-v1.38.25-unsigned.ipa",
+     "size": 45090754,
+     "localizedDescription": "视界 MPV 1.38.25（v1.38.25）",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "1.38.24",
      "date": "2026-12-14T18:24:47Z",
      "downloadURL": "https://github.com/sunweike/VisionMPV/releases/download/v1.38.24/VisionMPV-tvOS-arm64-v1.38.24-b26-unsigned.ipa",
@@ -6153,14 +6169,6 @@
      "downloadURL": "https://github.com/sunweike/VisionMPV/releases/download/v1.38.23/VisionMPV-iOS-arm64-v1.38.23-unsigned.ipa",
      "size": 44267824,
      "localizedDescription": "视界 MPV 1.38.23（v1.38.23）",
-     "minOSVersion": "15.0"
-    },
-    {
-     "version": "1.38.22",
-     "date": "2026-12-13T12:17:15Z",
-     "downloadURL": "https://github.com/sunweike/VisionMPV/releases/download/v1.38.22/VisionMPV-iOS-arm64-v1.38.22-unsigned.ipa",
-     "size": 44089304,
-     "localizedDescription": "视界 MPV 1.38.22（v1.38.22）",
      "minOSVersion": "15.0"
     }
    ],
