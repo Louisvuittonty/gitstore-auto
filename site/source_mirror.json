@@ -1546,6 +1546,14 @@
    "tintColor": "#34C759",
    "versions": [
     {
+     "version": "2.0.0",
+     "date": "2026-12-15T20:36:54Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.0.0/dsh-go-2.0.0-ios-unsigned.ipa",
+     "size": 166595323,
+     "localizedDescription": "DSH Go 2.0.0（v2.0.0）",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "1.9.2",
      "date": "2026-12-13T20:35:28Z",
      "downloadURL": "https://gh-proxy.com/https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.9.2/dsh-go-1.9.2-ios-unsigned.ipa",
@@ -1559,14 +1567,6 @@
      "downloadURL": "https://gh-proxy.com/https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.9.1/dsh-go-1.9.1-ios-unsigned.ipa",
      "size": 163956642,
      "localizedDescription": "DSH Go 1.9.1（v1.9.1）",
-     "minOSVersion": "15.0"
-    },
-    {
-     "version": "1.9.0",
-     "date": "2026-12-13T13:06:38Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.9.0/dsh-go-1.9.0-ios-unsigned.ipa",
-     "size": 163855681,
-     "localizedDescription": "DSH Go 1.9.0（v1.9.0）",
      "minOSVersion": "15.0"
     }
    ],
@@ -1682,6 +1682,14 @@
    "tintColor": "#8E8E93",
    "versions": [
     {
+     "version": "2026.12.15",
+     "date": "2026-12-15T17:11:30Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/POf-L/Fanqie-novel-Downloader/releases/download/unsigned-v2026.12.15-1624-r924/FanqieNovelDownloader-2026.12.15-1624-Fanqie.Novel.Downloader.ipa",
+     "size": 8631735,
+     "localizedDescription": "Fanqie Novel Downloader 2026.12.15（unsigned-v2026.12.15-1624-r924）",
+     "minOSVersion": "14.0"
+    },
+    {
      "version": "2026.12.14",
      "date": "2026-12-14T17:00:03Z",
      "downloadURL": "https://gh-proxy.com/https://github.com/POf-L/Fanqie-novel-Downloader/releases/download/unsigned-v2026.12.14-1626-r922/FanqieNovelDownloader-2026.12.14-1626-Fanqie.Novel.Downloader.ipa",
@@ -1695,14 +1703,6 @@
      "downloadURL": "https://gh-proxy.com/https://github.com/POf-L/Fanqie-novel-Downloader/releases/download/unsigned-v2026.12.13-807-r919/FanqieNovelDownloader-2026.12.13-807-Fanqie.Novel.Downloader.ipa",
      "size": 8605154,
      "localizedDescription": "Fanqie Novel Downloader 2026.12.13（unsigned-v2026.12.13-807-r919）",
-     "minOSVersion": "14.0"
-    },
-    {
-     "version": "2026.12.12",
-     "date": "2026-12-12T17:13:02Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/POf-L/Fanqie-novel-Downloader/releases/download/unsigned-v2026.12.12-1624-r916/FanqieNovelDownloader-2026.12.12-1624-Fanqie.Novel.Downloader.ipa",
-     "size": 8600750,
-     "localizedDescription": "Fanqie Novel Downloader 2026.12.12（unsigned-v2026.12.12-1624-r916）",
      "minOSVersion": "14.0"
     }
    ],
@@ -2122,6 +2122,14 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "3.2.5",
+     "date": "2026-12-15T23:43:23Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/feyakit/HGuoX/releases/download/v3.2.5/HGuoX_3.2.5_ios.ipa",
+     "size": 14199876,
+     "localizedDescription": "HGuoX 3.2.5（v3.2.5）",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "3.2.4",
      "date": "2026-12-15T09:42:49Z",
      "downloadURL": "https://gh-proxy.com/https://github.com/feyakit/HGuoX/releases/download/v3.2.4/HGuoX_3.2.4_ios.ipa",
@@ -2135,14 +2143,6 @@
      "downloadURL": "https://gh-proxy.com/https://github.com/feyakit/HGuoX/releases/download/v3.2.3/HGuoX_3.2.3_ios.ipa",
      "size": 14197895,
      "localizedDescription": "HGuoX 3.2.3（v3.2.3）",
-     "minOSVersion": "15.0"
-    },
-    {
-     "version": "3.2.2",
-     "date": "2026-12-15T08:16:37Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/feyakit/HGuoX/releases/download/v3.2.2/HGuoX_3.2.2_ios.ipa",
-     "size": 14195745,
-     "localizedDescription": "HGuoX 3.2.2（v3.2.2）",
      "minOSVersion": "15.0"
     }
    ],
@@ -2161,9 +2161,9 @@
    "versions": [
     {
      "version": "6.0.0",
-     "date": "2026-12-06T10:18:45Z",
+     "date": "2026-12-15T17:14:36Z",
      "downloadURL": "https://gh-proxy.com/https://github.com/hiddify/hiddify-app/releases/download/draft/Hiddify-iOS.ipa",
-     "size": 122888006,
+     "size": 134855930,
      "localizedDescription": "Hiddify 6.0.0（draft）",
      "minOSVersion": "15.5"
     },
@@ -2674,6 +2674,14 @@
    "tintColor": "#8E8E93",
    "versions": [
     {
+     "version": "2.6.9",
+     "date": "2026-12-16T00:39:18Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/Kototoro-app/Kototoro/releases/download/v2.6.9/Kototoro-2.6.9-ios-release-unsigned.ipa",
+     "size": 102612957,
+     "localizedDescription": "Kototoro 2.6.9（v2.6.9）",
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "2.6.8",
      "date": "2026-12-14T17:14:08Z",
      "downloadURL": "https://gh-proxy.com/https://github.com/Kototoro-app/Kototoro/releases/download/v2.6.8/Kototoro-2.6.8-ios-release-unsigned.ipa",
@@ -2687,14 +2695,6 @@
      "downloadURL": "https://gh-proxy.com/https://github.com/Kototoro-app/Kototoro/releases/download/v2.6.7/Kototoro-2.6.7-ios-release-unsigned.ipa",
      "size": 102005081,
      "localizedDescription": "Kototoro 2.6.7（v2.6.7）",
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "2.6.6",
-     "date": "2026-12-12T02:34:33Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/Kototoro-app/Kototoro/releases/download/v2.6.6/Kototoro-2.6.6-ios-release-unsigned.ipa",
-     "size": 101842977,
-     "localizedDescription": "Kototoro 2.6.6（v2.6.6）",
      "minOSVersion": "26.0"
     }
    ],
@@ -2750,6 +2750,14 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "1.0.79",
+     "date": "2026-12-15T19:03:14Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.79/LiLite-1.0.79-unsigned.ipa",
+     "size": 40071096,
+     "localizedDescription": "LiLite 1.0.79（v1.0.79）",
+     "minOSVersion": "17.0"
+    },
+    {
      "version": "1.0.78",
      "date": "2026-12-14T16:46:20Z",
      "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.78/LiLite-1.0.78-unsigned.ipa",
@@ -2763,14 +2771,6 @@
      "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.77/LiLite-1.0.77-unsigned.ipa",
      "size": 39887499,
      "localizedDescription": "LiLite 1.0.77（v1.0.77）",
-     "minOSVersion": "17.0"
-    },
-    {
-     "version": "1.0.76",
-     "date": "2026-12-13T19:53:10Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.76/LiLite-1.0.76-unsigned.ipa",
-     "size": 39294017,
-     "localizedDescription": "LiLite 1.0.76（v1.0.76）",
      "minOSVersion": "17.0"
     }
    ],
@@ -2924,6 +2924,14 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "0.8.15",
+     "date": "2026-12-15T17:33:32Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.15/MarcoMovie-0.8.15-ios-iphone-ipad-unsigned.ipa",
+     "size": 62845182,
+     "localizedDescription": "Marco Movie 0.8.15（ios-v0.8.15）",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "0.8.14",
      "date": "2026-12-15T03:32:01Z",
      "downloadURL": "https://gh-proxy.com/https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.14/MarcoMovie-0.8.14-ios-iphone-ipad-unsigned.ipa",
@@ -2937,14 +2945,6 @@
      "downloadURL": "https://gh-proxy.com/https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.13/MarcoMovie-0.8.13-ios-iphone-ipad-unsigned.ipa",
      "size": 62665047,
      "localizedDescription": "Marco Movie 0.8.13（ios-v0.8.13）",
-     "minOSVersion": "15.0"
-    },
-    {
-     "version": "0.8.12",
-     "date": "2026-12-14T08:33:33Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.12/MarcoMovie-0.8.12-ios-iphone-ipad-unsigned.ipa",
-     "size": 62500967,
-     "localizedDescription": "Marco Movie 0.8.12（ios-v0.8.12）",
      "minOSVersion": "15.0"
     }
    ],
@@ -3242,6 +3242,14 @@
    "tintColor": "#8E8E93",
    "versions": [
     {
+     "version": "0.2.6",
+     "date": "2026-12-15T18:47:44Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/XiaoMengXinX/MyGoolApk/releases/download/v0.2.6/mygoolapk-0.2.6-ios.ipa",
+     "size": 13294612,
+     "localizedDescription": "MyGoolApk 0.2.6（v0.2.6）",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "0.2.5",
      "date": "2026-12-11T08:46:30Z",
      "downloadURL": "https://gh-proxy.com/https://github.com/XiaoMengXinX/MyGoolApk/releases/download/v0.2.5/mygoolapk-0.2.5-ios.ipa",
@@ -3255,14 +3263,6 @@
      "downloadURL": "https://gh-proxy.com/https://github.com/XiaoMengXinX/MyGoolApk/releases/download/v0.2.4/mygoolapk-0.2.4-ios.ipa",
      "size": 12932332,
      "localizedDescription": "MyGoolApk 0.2.4（v0.2.4）",
-     "minOSVersion": "15.0"
-    },
-    {
-     "version": "0.2.3",
-     "date": "2026-12-08T20:10:13Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/XiaoMengXinX/MyGoolApk/releases/download/v0.2.3/mygoolapk-0.2.3-ios.ipa",
-     "size": 12674945,
-     "localizedDescription": "MyGoolApk 0.2.3（v0.2.3）",
      "minOSVersion": "15.0"
     }
    ],
@@ -3582,6 +3582,14 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "1.2.12",
+     "date": "2026-12-15T23:57:47Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/7788dev/PandaTv/releases/download/v1.2.13/Panda-iOS-1.2.12-unsigned.ipa",
+     "size": 3654064,
+     "localizedDescription": "Panda 1.2.12（v1.2.13）",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "1.2.11",
      "date": "2026-12-14T01:05:40Z",
      "downloadURL": "https://gh-proxy.com/https://github.com/7788dev/PandaTv/releases/download/v1.2.12/Panda-iOS-1.2.11-unsigned.ipa",
@@ -3595,14 +3603,6 @@
      "downloadURL": "https://gh-proxy.com/https://github.com/7788dev/PandaTv/releases/download/v1.2.11/Panda-iOS-1.2.10-unsigned.ipa",
      "size": 2693321,
      "localizedDescription": "Panda 1.2.10（v1.2.11）",
-     "minOSVersion": "15.0"
-    },
-    {
-     "version": "1.2.9",
-     "date": "2026-12-10T15:26:54Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/7788dev/PandaTv/releases/download/v1.2.10/Panda-iOS-1.2.9-unsigned.ipa",
-     "size": 2633677,
-     "localizedDescription": "Panda 1.2.9（v1.2.10）",
      "minOSVersion": "15.0"
     }
    ],
@@ -3735,10 +3735,10 @@
    "versions": [
     {
      "version": "3.0.1",
-     "date": "2026-12-14T17:58:12Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/ucxn/Bili.Libre.Speed/releases/download/3.0.1.17/PiliBro_ios_3.0.1%2B261215-013711.ipa",
-     "size": 29830027,
-     "localizedDescription": "PiliBro 3.0.1（3.0.1.17）",
+     "date": "2026-12-15T19:45:42Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/ucxn/Bili.Libre.Speed/releases/download/3.0.1.18/PiliBro_ios_3.0.1%2B261216-033419.ipa",
+     "size": 30164864,
+     "localizedDescription": "PiliBro 3.0.1（3.0.1.18）",
      "minOSVersion": "15.0"
     },
     {
@@ -3862,6 +3862,14 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "0.4.1",
+     "date": "2026-12-15T15:08:17Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/BPTPW/PiliPod/releases/download/0.4.1/PiliPod.0.4.1%2B470.ipa",
+     "size": 8930181,
+     "localizedDescription": "PiliPod 0.4.1（0.4.1）",
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "0.4.0",
      "date": "2026-11-04T10:35:30Z",
      "downloadURL": "https://gh-proxy.com/https://github.com/BPTPW/PiliPod/releases/download/0.4.0/PiliPod.0.4.0%2B441.ipa",
@@ -3876,14 +3884,6 @@
      "size": 20304724,
      "minOSVersion": "26.0",
      "localizedDescription": "PiliPod 0.3.7（0.3.7）"
-    },
-    {
-     "version": "0.3.6",
-     "date": "2026-08-26T16:55:04Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/BPTPW/PiliPod/releases/download/0.3.6/PiliPod.0.3.6%2B403.ipa",
-     "size": 19998342,
-     "minOSVersion": "26.0",
-     "localizedDescription": "PiliPod 0.3.6（0.3.6）"
     }
    ],
    "subtitle": "BPTPW · 3 个版本",
@@ -3939,10 +3939,10 @@
    "versions": [
     {
      "version": "3.0.0",
-     "date": "2026-12-14T22:03:17Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/edde746/plezy/releases/download/3.0.0-beta.9/plezy-ios.ipa",
-     "size": 71008741,
-     "localizedDescription": "Plezy 3.0.0（3.0.0-beta.9）",
+     "date": "2026-12-15T20:40:33Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/edde746/plezy/releases/download/3.0.0-beta.10/plezy-ios.ipa",
+     "size": 71037447,
+     "localizedDescription": "Plezy 3.0.0（3.0.0-beta.10）",
      "minOSVersion": "17.0"
     },
     {
@@ -5264,6 +5264,14 @@
    "tintColor": "#34C759",
    "versions": [
     {
+     "version": "0.4.5.159",
+     "date": "2026-12-15T16:59:11Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/bennytsai1234/Night-Reader/releases/download/v0.4.5-beta.159/night-reader-unsigned.ipa",
+     "size": 20021250,
+     "localizedDescription": "夜讀 0.4.5.159（v0.4.5-beta.159）",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "0.4.5.115",
      "date": "2026-12-14T06:15:32Z",
      "downloadURL": "https://gh-proxy.com/https://github.com/bennytsai1234/Night-Reader/releases/download/v0.4.5-beta.115/night-reader-unsigned.ipa",
@@ -5277,14 +5285,6 @@
      "downloadURL": "https://gh-proxy.com/https://github.com/bennytsai1234/Night-Reader/releases/download/v0.4.5-beta.110/night-reader-unsigned.ipa",
      "size": 19972254,
      "localizedDescription": "夜讀 0.4.5.110（v0.4.5-beta.110）",
-     "minOSVersion": "15.0"
-    },
-    {
-     "version": "0.4.5.109",
-     "date": "2026-12-13T07:11:12Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/bennytsai1234/Night-Reader/releases/download/v0.4.5-beta.109/night-reader-unsigned.ipa",
-     "size": 19973069,
-     "localizedDescription": "夜讀 0.4.5.109（v0.4.5-beta.109）",
      "minOSVersion": "15.0"
     }
    ],
@@ -5302,6 +5302,14 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "3.3.5",
+     "date": "2026-12-15T22:53:26Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/Tigerest/Tigerest-Theater/releases/download/v3.3.5/TigerestTheater-3.3.5-universal.ipa",
+     "size": 61741599,
+     "localizedDescription": "大河影院 3.3.5（v3.3.5）",
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "3.3.4",
      "date": "2026-12-14T19:24:30Z",
      "downloadURL": "https://gh-proxy.com/https://github.com/Tigerest/Tigerest-Theater/releases/download/v3.3.4/TigerestTheater-3.3.4-universal.ipa",
@@ -5315,14 +5323,6 @@
      "downloadURL": "https://gh-proxy.com/https://github.com/Tigerest/Tigerest-Theater/releases/download/v3.3.3/TigerestTheater-3.3.3-universal.ipa",
      "size": 61728417,
      "localizedDescription": "大河影院 3.3.3（v3.3.3）",
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "3.3.2",
-     "date": "2026-12-10T13:12:50Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/Tigerest/Tigerest-Theater/releases/download/v3.3.2/TigerestTheater-3.3.2-universal.ipa",
-     "size": 61725962,
-     "localizedDescription": "大河影院 3.3.2（v3.3.2）",
      "minOSVersion": "26.0"
     }
    ],
@@ -5340,6 +5340,14 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "3.3.5",
+     "date": "2026-12-15T22:53:26Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/Tigerest/Tigerest-Theater/releases/download/v3.3.5/TigerestTheater-3.3.5-tvos.ipa",
+     "size": 42392771,
+     "localizedDescription": "大河影院 3.3.5（v3.3.5）",
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "3.3.4",
      "date": "2026-12-14T19:24:30Z",
      "downloadURL": "https://gh-proxy.com/https://github.com/Tigerest/Tigerest-Theater/releases/download/v3.3.4/TigerestTheater-3.3.4-tvos.ipa",
@@ -5353,14 +5361,6 @@
      "downloadURL": "https://gh-proxy.com/https://github.com/Tigerest/Tigerest-Theater/releases/download/v3.3.2/TigerestTheater-3.3.2-tvos.ipa",
      "size": 42382541,
      "localizedDescription": "大河影院 3.3.2（v3.3.2）",
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "3.3.1",
-     "date": "2026-12-10T09:27:50Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/Tigerest/Tigerest-Theater/releases/download/v3.3.1/TigerestTheater-3.3.1-tvos.ipa",
-     "size": 42382493,
-     "localizedDescription": "大河影院 3.3.1（v3.3.1）",
      "minOSVersion": "26.0"
     }
    ],
@@ -5400,6 +5400,14 @@
    "tintColor": "#34C759",
    "versions": [
     {
+     "version": "0.1.25",
+     "date": "2026-12-15T16:46:16Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/Aminark/legado-ios/releases/download/v0.1.25/legado-ios-v0.1.25-build40-unsigned.ipa",
+     "size": 32118834,
+     "localizedDescription": "小浣熊阅读 0.1.25（v0.1.25）",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "0.1.24",
      "date": "2026-12-12T20:45:44Z",
      "downloadURL": "https://gh-proxy.com/https://github.com/Aminark/legado-ios/releases/download/v0.1.24/legado-ios-v0.1.24-build39-unsigned.ipa",
@@ -5413,14 +5421,6 @@
      "downloadURL": "https://gh-proxy.com/https://github.com/Aminark/legado-ios/releases/download/v0.1.23/legado-ios-v0.1.23-build38-unsigned.ipa",
      "size": 30903779,
      "localizedDescription": "小浣熊阅读 0.1.23（v0.1.23）",
-     "minOSVersion": "15.0"
-    },
-    {
-     "version": "0.1.22",
-     "date": "2026-12-11T15:40:34Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/Aminark/legado-ios/releases/download/v0.1.22/legado-ios-v0.1.22-build37-unsigned.ipa",
-     "size": 30550874,
-     "localizedDescription": "小浣熊阅读 0.1.22（v0.1.22）",
      "minOSVersion": "15.0"
     }
    ],
