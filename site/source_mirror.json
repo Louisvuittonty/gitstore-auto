@@ -342,6 +342,14 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "1.5.31",
+     "date": "2026-12-16T05:56:05Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/Sle2p/AniCh/releases/download/1.5.31/anich-ios-no_sign-1.5.31.ipa",
+     "size": 41666992,
+     "localizedDescription": "AniCh 1.5.31（1.5.31）",
+     "minOSVersion": "12.0"
+    },
+    {
      "version": "1.5.30",
      "date": "2026-12-15T04:23:25Z",
      "downloadURL": "https://gh-proxy.com/https://github.com/Sle2p/AniCh/releases/download/1.5.30/anich-ios-no_sign-1.5.30.ipa",
@@ -356,14 +364,6 @@
      "size": 41583725,
      "minOSVersion": "12.0",
      "localizedDescription": "AniCh 1.5.29（1.5.29）"
-    },
-    {
-     "version": "1.5.28",
-     "date": "2026-11-27T01:01:29Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/Sle2p/AniCh/releases/download/1.5.28/anich-ios-no_sign-1.5.28.ipa",
-     "size": 41232889,
-     "minOSVersion": "12.0",
-     "localizedDescription": "AniCh 1.5.28（1.5.28）"
     }
    ],
    "subtitle": "Sle2p · 3 个版本",
@@ -897,10 +897,10 @@
    "versions": [
     {
      "version": "1.3.3",
-     "date": "2026-12-13T17:02:43Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/CKopoer/BiliSail/releases/download/v1.3.3%2B3/BiliSail-1.3.3%2B3-ios-arm64-unsigned.ipa",
-     "size": 48758536,
-     "localizedDescription": "BiliSail 1.3.3（v1.3.3+3）",
+     "date": "2026-12-16T05:04:39Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/CKopoer/BiliSail/releases/download/v1.3.3%2B4/BiliSail-1.3.3%2B4-ios-arm64-unsigned.ipa",
+     "size": 48832211,
+     "localizedDescription": "BiliSail 1.3.3（v1.3.3+4）",
      "minOSVersion": "15.0"
     },
     {
@@ -1068,6 +1068,14 @@
    "tintColor": "#8E8E93",
    "versions": [
     {
+     "version": "6.7.0",
+     "date": "2026-12-16T04:19:26Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/cake-tech/cake_wallet/releases/download/v6.7.0/Cake_Wallet_v6.7.0.ipa",
+     "size": 182961643,
+     "localizedDescription": "Cake Wallet 6.7.0（v6.7.0）",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "6.6.1",
      "date": "2026-12-11T02:04:49Z",
      "downloadURL": "https://gh-proxy.com/https://github.com/cake-tech/cake_wallet/releases/download/v6.6.1/Cake_Wallet_v6.6.1.ipa",
@@ -1082,14 +1090,6 @@
      "size": 182922141,
      "localizedDescription": "Cake Wallet 6.6.0（v6.6.0）",
      "minOSVersion": "15.0"
-    },
-    {
-     "version": "6.5.4",
-     "date": "2026-11-15T19:18:34Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/cake-tech/cake_wallet/releases/download/v6.5.4/Cake_Wallet_v6.5.4.ipa",
-     "size": 182294191,
-     "minOSVersion": "15.0",
-     "localizedDescription": "Cake Wallet 6.5.4（v6.5.4）"
     }
    ],
    "subtitle": "cake-tech · 3 个版本",
@@ -1508,6 +1508,14 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "3.0.4",
+     "date": "2026-12-16T05:03:41Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v3.0.4/DouDuo-3.0.4-unsigned.ipa",
+     "size": 22993980,
+     "localizedDescription": "DouDuo 3.0.4（v3.0.4）",
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "3.0.3",
      "date": "2026-12-15T07:56:48Z",
      "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v3.0.3/DouDuo-3.0.3-unsigned.ipa",
@@ -1521,14 +1529,6 @@
      "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v3.0.2/DouDuo-3.0.2-unsigned.ipa",
      "size": 22953125,
      "localizedDescription": "DouDuo 3.0.2（v3.0.2）",
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "3.0.1",
-     "date": "2026-12-14T17:52:30Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v3.0.1/DouDuo-3.0.1-unsigned.ipa",
-     "size": 22942203,
-     "localizedDescription": "DouDuo 3.0.1（v3.0.1）",
      "minOSVersion": "26.0"
     }
    ],
@@ -1682,6 +1682,14 @@
    "tintColor": "#8E8E93",
    "versions": [
     {
+     "version": "2026.12.16",
+     "date": "2026-12-16T04:49:51Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/POf-L/Fanqie-novel-Downloader/releases/download/unsigned-v2026.12.16-427-r926/FanqieNovelDownloader-2026.12.16-427-Fanqie.Novel.Downloader.ipa",
+     "size": 8678077,
+     "localizedDescription": "Fanqie Novel Downloader 2026.12.16（unsigned-v2026.12.16-427-r926）",
+     "minOSVersion": "14.0"
+    },
+    {
      "version": "2026.12.15",
      "date": "2026-12-15T17:11:30Z",
      "downloadURL": "https://gh-proxy.com/https://github.com/POf-L/Fanqie-novel-Downloader/releases/download/unsigned-v2026.12.15-1624-r924/FanqieNovelDownloader-2026.12.15-1624-Fanqie.Novel.Downloader.ipa",
@@ -1695,14 +1703,6 @@
      "downloadURL": "https://gh-proxy.com/https://github.com/POf-L/Fanqie-novel-Downloader/releases/download/unsigned-v2026.12.14-1626-r922/FanqieNovelDownloader-2026.12.14-1626-Fanqie.Novel.Downloader.ipa",
      "size": 8627727,
      "localizedDescription": "Fanqie Novel Downloader 2026.12.14（unsigned-v2026.12.14-1626-r922）",
-     "minOSVersion": "14.0"
-    },
-    {
-     "version": "2026.12.13",
-     "date": "2026-12-13T08:23:35Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/POf-L/Fanqie-novel-Downloader/releases/download/unsigned-v2026.12.13-807-r919/FanqieNovelDownloader-2026.12.13-807-Fanqie.Novel.Downloader.ipa",
-     "size": 8605154,
-     "localizedDescription": "Fanqie Novel Downloader 2026.12.13（unsigned-v2026.12.13-807-r919）",
      "minOSVersion": "14.0"
     }
    ],
@@ -2903,9 +2903,9 @@
    "versions": [
     {
      "version": "0.4.0",
-     "date": "2026-12-15T12:06:45Z",
+     "date": "2026-12-16T03:26:58Z",
      "downloadURL": "https://gh-proxy.com/https://github.com/apache/maka/releases/download/nightly/Maka-nightly-ios-arm64.ipa",
-     "size": 30832077,
+     "size": 31096752,
      "localizedDescription": "Maka 0.4.0（nightly）",
      "minOSVersion": "15.0"
     }
@@ -3052,6 +3052,14 @@
    "tintColor": "#8E8E93",
    "versions": [
     {
+     "version": "1.3.16",
+     "date": "2026-12-16T04:47:23Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/sobranie2406/modureader/releases/download/v1.3.16/Modu-1.3.16-ios-arm64.ipa",
+     "size": 59168659,
+     "localizedDescription": "Modu 1.3.16（v1.3.16）",
+     "minOSVersion": "16.0"
+    },
+    {
      "version": "1.3.15",
      "date": "2026-12-12T06:23:33Z",
      "downloadURL": "https://gh-proxy.com/https://github.com/sobranie2406/modureader/releases/download/v1.3.15/Modu-1.3.15-ios-arm64.ipa",
@@ -3066,14 +3074,6 @@
      "size": 54448665,
      "localizedDescription": "Modu 1.3.14（v1.3.14）",
      "minOSVersion": "16.0"
-    },
-    {
-     "version": "1.3.13",
-     "date": "2026-12-01T07:36:34Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/sobranie2406/modureader/releases/download/v1.3.13/Modu-1.3.13-ios-arm64.ipa",
-     "size": 52537520,
-     "minOSVersion": "16.0",
-     "localizedDescription": "Modu 1.3.13（v1.3.13）"
     }
    ],
    "subtitle": "sobranie2406 · 3 个版本",
@@ -3841,10 +3841,10 @@
    "versions": [
     {
      "version": "2.2.1",
-     "date": "2026-12-15T01:29:08Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/lemonteaau/PiliPlus/releases/download/v2.2.1-fork.5907/PiliPlus-custom-ios-unsigned.ipa",
-     "size": 25208327,
-     "localizedDescription": "PiliPlus 2.2.1（v2.2.1-fork.5907）",
+     "date": "2026-12-16T06:04:48Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/lemonteaau/PiliPlus/releases/download/v2.2.1-fork.5923/PiliPlus-custom-ios-unsigned.ipa",
+     "size": 25168151,
+     "localizedDescription": "PiliPlus 2.2.1（v2.2.1-fork.5923）",
      "minOSVersion": "15.0"
     }
    ],
@@ -4920,6 +4920,14 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "3.2.4",
+     "date": "2026-12-16T05:56:50Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/Venera-Works/Venera-Plus/releases/download/v3.2.4/VeneraPlus-ios-3.2.4%2B44.ipa",
+     "size": 30062587,
+     "localizedDescription": "VeneraPlus 3.2.4（v3.2.4）",
+     "minOSVersion": "14.0"
+    },
+    {
      "version": "3.2.3",
      "date": "2026-12-01T08:41:04Z",
      "downloadURL": "https://gh-proxy.com/https://github.com/Venera-Works/Venera-Plus/releases/download/v3.2.3/VeneraPlus-ios-3.2.3%2B43.ipa",
@@ -4936,8 +4944,46 @@
      "localizedDescription": "VeneraPlus 3.2.2（v3.2.2）"
     }
    ],
-   "subtitle": "Venera-Works · 2 个版本",
+   "subtitle": "Venera-Works · 3 个版本",
    "localizedDescription": "Venera-Plus 是基于 Venera 的跨平台漫画阅读器，本地文件、六大网盘与漫画源扩展三路阅读，支持 Bangumi 同步与数据备份迁移。",
+   "screenshots": []
+  },
+  {
+   "bundleIdentifier": "com.veyra.gybeyond.ios",
+   "name": "Veyra",
+   "developerName": "gybeyond1",
+   "description": "Veyra 是一个短剧聚合播放器，由 Android 客户端与可自建的 Node 后端组成，支持红果、黄果短剧在线播放、私密模式鉴权与手机、NAS 双端下载合并。",
+   "iconURL": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fin-face%2Fgithub_imgs%40main%2Favatars%2Favatar-86888868.webp&w=160&h=160&output=png&fit=cover",
+   "category": "Entertainment",
+   "tintColor": "#FF2D55",
+   "versions": [
+    {
+     "version": "0.31.240",
+     "date": "2026-12-16T06:41:03Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/gybeyond1/Veyra/releases/download/v0.31.240/Veyra-iOS-0.31.240.ipa",
+     "size": 2270866,
+     "localizedDescription": "Veyra 0.31.240（v0.31.240）",
+     "minOSVersion": "15.0"
+    },
+    {
+     "version": "0.31.239",
+     "date": "2026-12-16T05:42:35Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/gybeyond1/Veyra/releases/download/v0.31.239/Veyra-iOS-0.31.239.ipa",
+     "size": 2272253,
+     "localizedDescription": "Veyra 0.31.239（v0.31.239）",
+     "minOSVersion": "15.0"
+    },
+    {
+     "version": "0.31.238",
+     "date": "2026-12-16T05:34:25Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/gybeyond1/Veyra/releases/download/v0.31.238/Veyra-iOS-0.31.238.ipa",
+     "size": 2252668,
+     "localizedDescription": "Veyra 0.31.238（v0.31.238）",
+     "minOSVersion": "15.0"
+    }
+   ],
+   "subtitle": "gybeyond1 · 3 个版本",
+   "localizedDescription": "Veyra 是一个短剧聚合播放器，由 Android 客户端与可自建的 Node 后端组成，支持红果、黄果短剧在线播放、私密模式鉴权与手机、NAS 双端下载合并。",
    "screenshots": []
   },
   {
@@ -5264,6 +5310,14 @@
    "tintColor": "#34C759",
    "versions": [
     {
+     "version": "0.4.5.160",
+     "date": "2026-12-16T07:43:52Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/bennytsai1234/Night-Reader/releases/download/v0.4.5-beta.160/night-reader-unsigned.ipa",
+     "size": 20021921,
+     "localizedDescription": "夜讀 0.4.5.160（v0.4.5-beta.160）",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "0.4.5.159",
      "date": "2026-12-15T16:59:11Z",
      "downloadURL": "https://gh-proxy.com/https://github.com/bennytsai1234/Night-Reader/releases/download/v0.4.5-beta.159/night-reader-unsigned.ipa",
@@ -5277,14 +5331,6 @@
      "downloadURL": "https://gh-proxy.com/https://github.com/bennytsai1234/Night-Reader/releases/download/v0.4.5-beta.115/night-reader-unsigned.ipa",
      "size": 19978876,
      "localizedDescription": "夜讀 0.4.5.115（v0.4.5-beta.115）",
-     "minOSVersion": "15.0"
-    },
-    {
-     "version": "0.4.5.110",
-     "date": "2026-12-13T07:57:34Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/bennytsai1234/Night-Reader/releases/download/v0.4.5-beta.110/night-reader-unsigned.ipa",
-     "size": 19972254,
-     "localizedDescription": "夜讀 0.4.5.110（v0.4.5-beta.110）",
      "minOSVersion": "15.0"
     }
    ],
@@ -5642,27 +5688,27 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
-     "version": "1.2.3",
-     "date": "2026-12-11T13:58:10Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.3/WoTV-iOS-universal-1.2.3.ipa",
-     "size": 33045235,
-     "localizedDescription": "沃TV 1.2.3（v1.2.3）",
+     "version": "1.2.9",
+     "date": "2026-12-16T08:56:21Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.9/WoTV-iOS-universal-1.2.9.ipa",
+     "size": 33522127,
+     "localizedDescription": "沃TV 1.2.9（v1.2.9）",
      "minOSVersion": "15.0"
     },
     {
-     "version": "1.2.2",
-     "date": "2026-12-11T13:24:05Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.2/WoTV-iOS-universal-1.2.2.ipa",
-     "size": 33044034,
-     "localizedDescription": "沃TV 1.2.2（v1.2.2）",
+     "version": "1.2.6",
+     "date": "2026-12-16T08:03:17Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.6/WoTV-iOS-universal-1.2.6.ipa",
+     "size": 34121395,
+     "localizedDescription": "沃TV 1.2.6（v1.2.6）",
      "minOSVersion": "15.0"
     },
     {
-     "version": "1.2.1",
-     "date": "2026-12-10T11:49:00Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.1/WoTV-iOS-universal-1.2.1.ipa",
-     "size": 33043070,
-     "localizedDescription": "沃TV 1.2.1（v1.2.1）",
+     "version": "1.2.5",
+     "date": "2026-12-16T07:35:31Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.5/WoTV-iOS-universal-1.2.5.ipa",
+     "size": 34121297,
+     "localizedDescription": "沃TV 1.2.5（v1.2.5）",
      "minOSVersion": "15.0"
     }
    ],
@@ -6148,6 +6194,14 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "1.38.26",
+     "date": "2026-12-16T08:08:05Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/sunweike/VisionMPV/releases/download/v1.38.26/VisionMPV-iOS-arm64-v1.38.26-unsigned.ipa",
+     "size": 45134705,
+     "localizedDescription": "视界 MPV 1.38.26（v1.38.26）",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "1.38.25",
      "date": "2026-12-15T14:48:20Z",
      "downloadURL": "https://gh-proxy.com/https://github.com/sunweike/VisionMPV/releases/download/v1.38.25/VisionMPV-iOS-arm64-v1.38.25-unsigned.ipa",
@@ -6162,14 +6216,6 @@
      "size": 42318945,
      "localizedDescription": "视界 MPV 1.38.24（v1.38.24）",
      "minOSVersion": "17.0"
-    },
-    {
-     "version": "1.38.23",
-     "date": "2026-12-14T08:54:09Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/sunweike/VisionMPV/releases/download/v1.38.23/VisionMPV-iOS-arm64-v1.38.23-unsigned.ipa",
-     "size": 44267824,
-     "localizedDescription": "视界 MPV 1.38.23（v1.38.23）",
-     "minOSVersion": "15.0"
     }
    ],
    "subtitle": "sunweike · 3 个版本",

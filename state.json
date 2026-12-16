@@ -276,6 +276,18 @@
    ],
    "version": "3.0.3"
   },
+  "https://github.com/81199000/DouDuo/releases/download/v3.0.4/DouDuo-3.0.4-unsigned.ipa": {
+   "bundle": "me.rrmm.douduo",
+   "date": "2026-12-16T05:03:41Z",
+   "minOS": "26.0",
+   "name": "抖多",
+   "stamp": [
+    22993980,
+    "2026-12-16T05:03:28Z",
+    "2026-12-16T05:03:41Z"
+   ],
+   "version": "3.0.4"
+  },
   "https://github.com/AimesSoft/NipaPlay-Reload/releases/download/v1.11.12/NipaPlay-1.11.12-tvOS-arm64-sideload.ipa": {
    "bundle": "com.aimessoft.nipaplay.tvos",
    "date": "2026-11-20T13:13:02Z",
@@ -957,6 +969,18 @@
     48758536,
     "2026-12-13T17:02:43Z",
     "2026-12-13T16:57:13Z"
+   ],
+   "version": "1.3.3"
+  },
+  "https://github.com/CKopoer/BiliSail/releases/download/v1.3.3%2B4/BiliSail-1.3.3%2B4-ios-arm64-unsigned.ipa": {
+   "bundle": "dev.bilisail.bilisail",
+   "date": "2026-12-16T05:04:39Z",
+   "minOS": "15.0",
+   "name": "BiliSail",
+   "stamp": [
+    48832211,
+    "2026-12-16T05:04:39Z",
+    "2026-12-16T04:56:15Z"
    ],
    "version": "1.3.3"
   },
@@ -2448,6 +2472,30 @@
    ],
    "version": "2026.12.15"
   },
+  "https://github.com/POf-L/Fanqie-novel-Downloader/releases/download/unsigned-v2026.12.16-217-r925/FanqieNovelDownloader-2026.12.16-217-Fanqie.Novel.Downloader.ipa": {
+   "bundle": "com.pofl.fanqienoveldownloader",
+   "date": "2026-12-16T02:37:36Z",
+   "minOS": "14.0",
+   "name": "Fanqie Novel Downloader",
+   "stamp": [
+    8672944,
+    "2026-12-16T02:37:36Z",
+    "2026-12-16T02:23:20Z"
+   ],
+   "version": "2026.12.16"
+  },
+  "https://github.com/POf-L/Fanqie-novel-Downloader/releases/download/unsigned-v2026.12.16-427-r926/FanqieNovelDownloader-2026.12.16-427-Fanqie.Novel.Downloader.ipa": {
+   "bundle": "com.pofl.fanqienoveldownloader",
+   "date": "2026-12-16T04:49:51Z",
+   "minOS": "14.0",
+   "name": "Fanqie Novel Downloader",
+   "stamp": [
+    8678077,
+    "2026-12-16T04:49:51Z",
+    "2026-12-16T04:37:03Z"
+   ],
+   "version": "2026.12.16"
+  },
   "https://github.com/POf-L/Fanqie-novel-Downloader/releases/download/unsigned-v2026.12.8-841-r904/FanqieNovelDownloader-2026.12.8-841-Fanqie.Novel.Downloader.ipa": {
    "bundle": "com.pofl.fanqienoveldownloader",
    "date": "2026-12-08T09:01:37Z",
@@ -3167,6 +3215,18 @@
     "2026-12-15T04:06:20Z"
    ],
    "version": "1.5.30"
+  },
+  "https://github.com/Sle2p/AniCh/releases/download/1.5.31/anich-ios-no_sign-1.5.31.ipa": {
+   "bundle": "app.anich",
+   "date": "2026-12-16T05:56:05Z",
+   "minOS": "12.0",
+   "name": "AniCh",
+   "stamp": [
+    41666992,
+    "2026-12-16T05:56:05Z",
+    "2026-12-16T05:51:29Z"
+   ],
+   "version": "1.5.31"
   },
   "https://github.com/Spyou/Zangetsu/releases/download/v2.3.6/Zangetsu-v2.3.6-ios.ipa": {
    "bundle": "com.spyou.zangetsu",
@@ -3948,6 +4008,18 @@
    ],
    "version": "3.2.3"
   },
+  "https://github.com/Venera-Works/Venera-Plus/releases/download/v3.2.4/VeneraPlus-ios-3.2.4%2B44.ipa": {
+   "bundle": "com.github.veneraworks.veneraplus",
+   "date": "2026-12-16T05:56:50Z",
+   "minOS": "14.0",
+   "name": "VeneraPlus",
+   "stamp": [
+    30062587,
+    "2026-12-16T05:48:42Z",
+    "2026-12-16T05:56:50Z"
+   ],
+   "version": "3.2.4"
+  },
   "https://github.com/Xanerix/guoapp/releases/download/app-pre-release/guoapp-2.0.7%2B119-pre.20261206.b83ecd4-ios-unsigned.ipa": {
    "bundle": "com.yingshib.xg",
    "date": "2026-12-02T17:48:08Z",
@@ -4478,25 +4550,25 @@
   },
   "https://github.com/apache/maka/releases/download/nightly-previous/Maka-nightly-ios-arm64.ipa": {
    "bundle": "org.apache.maka.ios",
-   "date": "2026-12-15T12:06:21Z",
+   "date": "2026-12-16T03:26:36Z",
    "minOS": "15.0",
    "name": "Maka",
    "stamp": [
-    30670037,
-    "2026-12-15T12:06:21Z",
-    "2026-12-15T12:06:06Z"
+    30832077,
+    "2026-12-16T03:26:36Z",
+    "2026-12-16T03:26:24Z"
    ],
    "version": "0.4.0"
   },
   "https://github.com/apache/maka/releases/download/nightly/Maka-nightly-ios-arm64.ipa": {
    "bundle": "org.apache.maka.ios",
-   "date": "2026-12-15T12:06:45Z",
+   "date": "2026-12-16T03:26:58Z",
    "minOS": "15.0",
    "name": "Maka",
    "stamp": [
-    30832077,
-    "2026-12-15T12:06:45Z",
-    "2026-12-15T12:06:31Z"
+    31096752,
+    "2026-12-16T03:26:58Z",
+    "2026-12-16T03:26:45Z"
    ],
    "version": "0.4.0"
   },
@@ -4583,6 +4655,18 @@
     "2026-12-15T16:59:11Z"
    ],
    "version": "0.4.5.159"
+  },
+  "https://github.com/bennytsai1234/Night-Reader/releases/download/v0.4.5-beta.160/night-reader-unsigned.ipa": {
+   "bundle": "com.inkpage.reader",
+   "date": "2026-12-16T07:43:52Z",
+   "minOS": "15.0",
+   "name": "夜讀",
+   "stamp": [
+    20021921,
+    "2026-12-16T07:37:03Z",
+    "2026-12-16T07:43:52Z"
+   ],
+   "version": "0.4.5.160"
   },
   "https://github.com/bennytsai1234/Night-Reader/releases/download/v0.4.5-beta.87/night-reader-unsigned.ipa": {
    "bundle": "com.inkpage.reader",
@@ -5039,6 +5123,18 @@
     "2026-12-11T02:03:31Z"
    ],
    "version": "6.6.1"
+  },
+  "https://github.com/cake-tech/cake_wallet/releases/download/v6.7.0/Cake_Wallet_v6.7.0.ipa": {
+   "bundle": "com.fotolockr.cakewallet",
+   "date": "2026-12-16T04:19:26Z",
+   "minOS": "15.0",
+   "name": "Cake Wallet",
+   "stamp": [
+    182961643,
+    "2026-12-16T04:19:26Z",
+    "2026-12-16T04:15:30Z"
+   ],
+   "version": "6.7.0"
   },
   "https://github.com/caochuankuan/PineVault/releases/download/v1.0.9/Songxia-iOS-v1.0.9.ipa": {
    "bundle": "app.pinevault.client",
@@ -6072,6 +6168,42 @@
    ],
    "version": "0.8.6"
   },
+  "https://github.com/gybeyond1/Veyra/releases/download/v0.31.238/Veyra-iOS-0.31.238.ipa": {
+   "bundle": "com.veyra.gybeyond.ios",
+   "date": "2026-12-16T05:34:25Z",
+   "minOS": "15.0",
+   "name": "Veyra",
+   "stamp": [
+    2252668,
+    "2026-12-16T05:29:37Z",
+    "2026-12-16T05:34:25Z"
+   ],
+   "version": "0.31.238"
+  },
+  "https://github.com/gybeyond1/Veyra/releases/download/v0.31.239/Veyra-iOS-0.31.239.ipa": {
+   "bundle": "com.veyra.gybeyond.ios",
+   "date": "2026-12-16T05:42:35Z",
+   "minOS": "15.0",
+   "name": "Veyra",
+   "stamp": [
+    2272253,
+    "2026-12-16T05:42:35Z",
+    "2026-12-16T05:42:23Z"
+   ],
+   "version": "0.31.239"
+  },
+  "https://github.com/gybeyond1/Veyra/releases/download/v0.31.240/Veyra-iOS-0.31.240.ipa": {
+   "bundle": "com.veyra.gybeyond.ios",
+   "date": "2026-12-16T06:41:03Z",
+   "minOS": "15.0",
+   "name": "Veyra",
+   "stamp": [
+    2270866,
+    "2026-12-16T06:41:03Z",
+    "2026-12-16T06:40:52Z"
+   ],
+   "version": "0.31.240"
+  },
   "https://github.com/haikiseven/SwiftPili/releases/download/nightly-develop/SwiftPili-nightly-develop.ipa": {
    "bundle": "com.swiftpili.app",
    "date": "2026-12-11T07:34:27Z",
@@ -6645,6 +6777,18 @@
     25208327,
     "2026-12-15T01:29:08Z",
     "2026-12-15T01:29:06Z"
+   ],
+   "version": "2.2.1"
+  },
+  "https://github.com/lemonteaau/PiliPlus/releases/download/v2.2.1-fork.5923/PiliPlus-custom-ios-unsigned.ipa": {
+   "bundle": "com.lemontea.piliplus",
+   "date": "2026-12-16T06:04:48Z",
+   "minOS": "15.0",
+   "name": "PiliPlus",
+   "stamp": [
+    25168151,
+    "2026-12-16T06:04:48Z",
+    "2026-12-16T06:04:26Z"
    ],
    "version": "2.2.1"
   },
@@ -8304,6 +8448,18 @@
    ],
    "version": "1.3.15"
   },
+  "https://github.com/sobranie2406/modureader/releases/download/v1.3.16/Modu-1.3.16-ios-arm64.ipa": {
+   "bundle": "com.modu.reader",
+   "date": "2026-12-16T04:47:23Z",
+   "minOS": "16.0",
+   "name": "Modu",
+   "stamp": [
+    59168659,
+    "2026-12-16T04:47:23Z",
+    "2026-12-16T04:47:19Z"
+   ],
+   "version": "1.3.16"
+  },
   "https://github.com/sqlpxc/airhand/releases/download/v0.4.2-rc.5/Airhand_0.4.2-rc.5_ios-unsigned.ipa": {
    "bundle": "app.airhand.ios",
    "date": "2026-12-03T11:34:18Z",
@@ -8699,6 +8855,30 @@
     "2026-12-15T14:47:59Z"
    ],
    "version": "1.38.25"
+  },
+  "https://github.com/sunweike/VisionMPV/releases/download/v1.38.26/VisionMPV-iOS-arm64-v1.38.26-unsigned.ipa": {
+   "bundle": "com.visionmpv.visionMpvMobile",
+   "date": "2026-12-16T08:08:05Z",
+   "minOS": "15.0",
+   "name": "视界 MPV",
+   "stamp": [
+    45134705,
+    "2026-12-16T08:08:05Z",
+    "2026-12-16T08:07:39Z"
+   ],
+   "version": "1.38.26"
+  },
+  "https://github.com/sunweike/VisionMPV/releases/download/v1.38.26/VisionMPV-tvOS-arm64-v1.38.26-b28-unsigned.ipa": {
+   "bundle": "com.visionmpv.visionMpvMobile",
+   "date": "2026-12-16T08:08:05Z",
+   "minOS": "17.0",
+   "name": "视界 MPV",
+   "stamp": [
+    46551037,
+    "2026-12-16T08:08:05Z",
+    "2026-12-16T08:07:46Z"
+   ],
+   "version": "1.38.26"
   },
   "https://github.com/swipt-automation/swipt/releases/download/nightly/Swipt.ipa": {
    "bundle": "io.nekohasekai.swipt",
@@ -10115,6 +10295,42 @@
     "2026-12-11T13:57:51Z"
    ],
    "version": "1.2.3"
+  },
+  "https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.5/WoTV-iOS-universal-1.2.5.ipa": {
+   "bundle": "com.example.tvboxFlutter",
+   "date": "2026-12-16T07:35:31Z",
+   "minOS": "15.0",
+   "name": "沃TV",
+   "stamp": [
+    34121297,
+    "2026-12-16T07:35:31Z",
+    "2026-12-16T07:33:46Z"
+   ],
+   "version": "1.2.5"
+  },
+  "https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.6/WoTV-iOS-universal-1.2.6.ipa": {
+   "bundle": "com.example.tvboxFlutter",
+   "date": "2026-12-16T08:03:17Z",
+   "minOS": "15.0",
+   "name": "沃TV",
+   "stamp": [
+    34121395,
+    "2026-12-16T08:03:17Z",
+    "2026-12-16T08:02:34Z"
+   ],
+   "version": "1.2.6"
+  },
+  "https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.9/WoTV-iOS-universal-1.2.9.ipa": {
+   "bundle": "com.example.tvboxFlutter",
+   "date": "2026-12-16T08:56:21Z",
+   "minOS": "15.0",
+   "name": "沃TV",
+   "stamp": [
+    33522127,
+    "2026-12-16T08:56:21Z",
+    "2026-12-16T08:55:32Z"
+   ],
+   "version": "1.2.9"
   },
   "https://github.com/ww085213/Mineradio-LX-Music/releases/download/v1.6.1/Mineradio-1.6.1-integrated-fix-unsigned.ipa": {
    "bundle": "com.ww085213.mineradio.mobile",
