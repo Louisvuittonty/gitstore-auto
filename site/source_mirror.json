@@ -563,10 +563,10 @@
    "versions": [
     {
      "version": "4.4.3",
-     "date": "2026-12-12T15:42:57Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/lovegaoshi/azusa-player-mobile/releases/download/master-build-2026-12-12/APM.ipa",
-     "size": 38962657,
-     "localizedDescription": "APM 4.4.3（master-build-2026-12-12）",
+     "date": "2026-12-16T07:17:18Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/lovegaoshi/azusa-player-mobile/releases/download/master-build-2026-12-16/APM.ipa",
+     "size": 39018004,
+     "localizedDescription": "APM 4.4.3（master-build-2026-12-16）",
      "minOSVersion": "16.6"
     },
     {
@@ -1182,6 +1182,14 @@
    "tintColor": "#34C759",
    "versions": [
     {
+     "version": "2.2.4",
+     "date": "2026-12-17T00:30:17Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/try2love/codex-mobile-bridge/releases/download/v2.2.4-preview.1/Codex-Mobile-Bridge-2.2.4-preview.1-iOS-unsigned.ipa",
+     "size": 16097224,
+     "localizedDescription": "Codex Bridge 2.2.4（v2.2.4-preview.1）",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "2.2.3",
      "date": "2026-12-10T21:39:50Z",
      "downloadURL": "https://gh-proxy.com/https://github.com/try2love/codex-mobile-bridge/releases/download/v2.2.3/Codex-Mobile-Bridge-2.2.3-iOS-unsigned.ipa",
@@ -1198,7 +1206,7 @@
      "minOSVersion": "15.0"
     }
    ],
-   "subtitle": "try2love · 2 个版本",
+   "subtitle": "try2love · 3 个版本",
    "localizedDescription": "codex-mobile-bridge 是 Python 本地代理，从手机/平板/电脑浏览器继续 Codex/Claude/Zcode CLI 会话，兼容官方登录和自建服务器。",
    "screenshots": []
   },
@@ -1382,6 +1390,44 @@
    ],
    "subtitle": "hanerx · 3 个版本",
    "localizedDescription": "DComicReborn 是基于 Flutter 的第三方多源漫画阅读应用，支持 Android、iOS 与 Windows，可浏览拷贝、热辣、再漫画等来源并跨源绑定收藏，配套自托管 Go 同步服务器实现多设备接力。",
+   "screenshots": []
+  },
+  {
+   "bundleIdentifier": "com.ybblab.ddremote.controller",
+   "name": "DD-Remote",
+   "developerName": "ybblab",
+   "description": "DD远程让你在电脑、平板或另一部手机上使用 Android 手机里的应用：应用跑在独立虚拟屏幕，实体屏不亮不外放，免 Root、不占 VPN、零服务器，内置 Tailscale 组网，Apache-2.0 开源。",
+   "iconURL": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fin-face%2Fgithub_imgs%40main%2Favatars%2Favatar-178346659.webp&w=160&h=160&output=png&fit=cover",
+   "category": "Utilities",
+   "tintColor": "#8E8E93",
+   "versions": [
+    {
+     "version": "0.3.1",
+     "date": "2026-12-13T07:16:57Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/ybblab/DD-Remote/releases/download/v0.3.1/DD-Remote-Controller-0.3.1-ios.ipa",
+     "size": 10783808,
+     "localizedDescription": "DD-Remote 0.3.1（v0.3.1）",
+     "minOSVersion": "16.0"
+    },
+    {
+     "version": "0.3.0",
+     "date": "2026-12-12T12:43:49Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/ybblab/DD-Remote/releases/download/v0.3.0/DD-Remote-Controller-0.3.0-ios.ipa",
+     "size": 10777830,
+     "localizedDescription": "DD-Remote 0.3.0（v0.3.0）",
+     "minOSVersion": "16.0"
+    },
+    {
+     "version": "0.2.2",
+     "date": "2026-12-09T04:51:27Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/ybblab/DD-Remote/releases/download/v0.2.2/DD-Remote-Controller-0.2.2-ios.ipa",
+     "size": 10758109,
+     "localizedDescription": "DD-Remote 0.2.2（v0.2.2）",
+     "minOSVersion": "16.0"
+    }
+   ],
+   "subtitle": "ybblab · 3 个版本",
+   "localizedDescription": "DD远程让你在电脑、平板或另一部手机上使用 Android 手机里的应用：应用跑在独立虚拟屏幕，实体屏不亮不外放，免 Root、不占 VPN、零服务器，内置 Tailscale 组网，Apache-2.0 开源。",
    "screenshots": []
   },
   {
@@ -1683,10 +1729,10 @@
    "versions": [
     {
      "version": "2026.12.16",
-     "date": "2026-12-16T04:49:51Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/POf-L/Fanqie-novel-Downloader/releases/download/unsigned-v2026.12.16-427-r926/FanqieNovelDownloader-2026.12.16-427-Fanqie.Novel.Downloader.ipa",
-     "size": 8678077,
-     "localizedDescription": "Fanqie Novel Downloader 2026.12.16（unsigned-v2026.12.16-427-r926）",
+     "date": "2026-12-16T15:54:02Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/POf-L/Fanqie-novel-Downloader/releases/download/unsigned-v2026.12.16-1517-r928/FanqieNovelDownloader-2026.12.16-1517-Fanqie.Novel.Downloader.ipa",
+     "size": 8741586,
+     "localizedDescription": "Fanqie Novel Downloader 2026.12.16（unsigned-v2026.12.16-1517-r928）",
      "minOSVersion": "14.0"
     },
     {
@@ -2161,9 +2207,9 @@
    "versions": [
     {
      "version": "6.0.0",
-     "date": "2026-12-15T17:14:36Z",
+     "date": "2026-12-16T22:39:44Z",
      "downloadURL": "https://gh-proxy.com/https://github.com/hiddify/hiddify-app/releases/download/draft/Hiddify-iOS.ipa",
-     "size": 134855930,
+     "size": 135844351,
      "localizedDescription": "Hiddify 6.0.0（draft）",
      "minOSVersion": "15.5"
     },
@@ -2432,27 +2478,27 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "1.0.36",
+     "date": "2026-12-16T11:47:10Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.36-release/STV-1.0.36b37-unsigned.ipa",
+     "size": 55789135,
+     "localizedDescription": "i短剧 1.0.36（v1.0.36-release）",
+     "minOSVersion": "16.0"
+    },
+    {
+     "version": "1.0.35",
+     "date": "2026-12-16T09:15:43Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.35-release/STV-1.0.35b36-unsigned.ipa",
+     "size": 55745077,
+     "localizedDescription": "i短剧 1.0.35（v1.0.35-release）",
+     "minOSVersion": "16.0"
+    },
+    {
      "version": "1.0.34",
      "date": "2026-12-15T12:42:01Z",
      "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.34-release/STV-1.0.34b35-unsigned.ipa",
      "size": 55438470,
      "localizedDescription": "i短剧 1.0.34（v1.0.34-release）",
-     "minOSVersion": "16.0"
-    },
-    {
-     "version": "1.0.33",
-     "date": "2026-12-15T10:24:05Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.33-release/STV-1.0.33b34-unsigned.ipa",
-     "size": 62567903,
-     "localizedDescription": "i短剧 1.0.33（v1.0.33-release）",
-     "minOSVersion": "16.0"
-    },
-    {
-     "version": "1.0.32",
-     "date": "2026-12-14T18:45:46Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.32-release/STV-1.0.32b33-unsigned.ipa",
-     "size": 62514322,
-     "localizedDescription": "i短剧 1.0.32（v1.0.32-release）",
      "minOSVersion": "16.0"
     }
    ],
@@ -2674,6 +2720,14 @@
    "tintColor": "#8E8E93",
    "versions": [
     {
+     "version": "2.6.11",
+     "date": "2026-12-16T13:32:03Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/Kototoro-app/Kototoro/releases/download/v2.6.11/Kototoro-2.6.11-ios-release-unsigned.ipa",
+     "size": 104677522,
+     "localizedDescription": "Kototoro 2.6.11（v2.6.11）",
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "2.6.9",
      "date": "2026-12-16T00:39:18Z",
      "downloadURL": "https://gh-proxy.com/https://github.com/Kototoro-app/Kototoro/releases/download/v2.6.9/Kototoro-2.6.9-ios-release-unsigned.ipa",
@@ -2687,14 +2741,6 @@
      "downloadURL": "https://gh-proxy.com/https://github.com/Kototoro-app/Kototoro/releases/download/v2.6.8/Kototoro-2.6.8-ios-release-unsigned.ipa",
      "size": 102439446,
      "localizedDescription": "Kototoro 2.6.8（v2.6.8）",
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "2.6.7",
-     "date": "2026-12-13T05:04:32Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/Kototoro-app/Kototoro/releases/download/v2.6.7/Kototoro-2.6.7-ios-release-unsigned.ipa",
-     "size": 102005081,
-     "localizedDescription": "Kototoro 2.6.7（v2.6.7）",
      "minOSVersion": "26.0"
     }
    ],
@@ -2750,6 +2796,14 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "1.0.80",
+     "date": "2026-12-16T09:35:29Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.80/LiLite-1.0.80-unsigned.ipa",
+     "size": 40195621,
+     "localizedDescription": "LiLite 1.0.80（v1.0.80）",
+     "minOSVersion": "17.0"
+    },
+    {
      "version": "1.0.79",
      "date": "2026-12-15T19:03:14Z",
      "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.79/LiLite-1.0.79-unsigned.ipa",
@@ -2763,14 +2817,6 @@
      "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.78/LiLite-1.0.78-unsigned.ipa",
      "size": 39962599,
      "localizedDescription": "LiLite 1.0.78（v1.0.78）",
-     "minOSVersion": "17.0"
-    },
-    {
-     "version": "1.0.77",
-     "date": "2026-12-14T04:53:17Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.77/LiLite-1.0.77-unsigned.ipa",
-     "size": 39887499,
-     "localizedDescription": "LiLite 1.0.77（v1.0.77）",
      "minOSVersion": "17.0"
     }
    ],
@@ -2903,9 +2949,9 @@
    "versions": [
     {
      "version": "0.4.0",
-     "date": "2026-12-16T03:26:58Z",
+     "date": "2026-12-16T15:14:21Z",
      "downloadURL": "https://gh-proxy.com/https://github.com/apache/maka/releases/download/nightly/Maka-nightly-ios-arm64.ipa",
-     "size": 31096752,
+     "size": 31203103,
      "localizedDescription": "Maka 0.4.0（nightly）",
      "minOSVersion": "15.0"
     }
@@ -3128,6 +3174,14 @@
    "tintColor": "#8E8E93",
    "versions": [
     {
+     "version": "4.9.0",
+     "date": "2026-12-16T23:28:40Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/coflyn/Mori/releases/download/v4.9.0/Mori-v4.9.0-iOS-Unsigned.ipa",
+     "size": 2293453,
+     "localizedDescription": "Mori 4.9.0（v4.9.0）",
+     "minOSVersion": "14.0"
+    },
+    {
      "version": "4.8.0",
      "date": "2026-12-04T23:24:59Z",
      "downloadURL": "https://gh-proxy.com/https://github.com/coflyn/Mori/releases/download/v4.8.0/Mori-v4.8.0-iOS-Unsigned.ipa",
@@ -3141,14 +3195,6 @@
      "downloadURL": "https://gh-proxy.com/https://github.com/coflyn/Mori/releases/download/v4.7.0/Mori-v4.7.0-iOS-Unsigned.ipa",
      "size": 2257092,
      "localizedDescription": "Mori 4.7.0（v4.7.0）",
-     "minOSVersion": "14.0"
-    },
-    {
-     "version": "4.6.1",
-     "date": "2026-11-20T23:44:31Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/coflyn/Mori/releases/download/v4.6.1/Mori-v4.6.1-iOS-Unsigned.ipa",
-     "size": 2214932,
-     "localizedDescription": "Mori 4.6.1（v4.6.1）",
      "minOSVersion": "14.0"
     }
    ],
@@ -3233,6 +3279,28 @@
    "screenshots": []
   },
   {
+   "bundleIdentifier": "dev.margbug.mydouyin.ios",
+   "name": "MyDouyin",
+   "developerName": "margbug01",
+   "description": "MyDouyin 是 Go 写的原生桌面客户端，在 macOS 与 Windows 上把抖音、红果短剧与 TikTok 放进同一窗口，不用模拟器。",
+   "iconURL": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fin-face%2Fgithub_imgs%40main%2Favatars%2Favatar-130819525.webp&w=160&h=160&output=png&fit=cover",
+   "category": "Entertainment",
+   "tintColor": "#FF2D55",
+   "versions": [
+    {
+     "version": "0.4.0",
+     "date": "2026-12-16T15:08:39Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/margbug01/MyDouyin/releases/download/mobile-latest/mydouyin-ios-0.4.0-unsigned.ipa",
+     "size": 19012694,
+     "localizedDescription": "MyDouyin 0.4.0（mobile-latest）",
+     "minOSVersion": "17.0"
+    }
+   ],
+   "subtitle": "margbug01 · 1 个版本",
+   "localizedDescription": "MyDouyin 是 Go 写的原生桌面客户端，在 macOS 与 Windows 上把抖音、红果短剧与 TikTok 放进同一窗口，不用模拟器。",
+   "screenshots": []
+  },
+  {
    "bundleIdentifier": "com.lemonfish.mycoolapkgo",
    "name": "MyGoolApk",
    "developerName": "XiaoMengXinX",
@@ -3306,6 +3374,44 @@
    ],
    "subtitle": "nexhub-app · 3 个版本",
    "localizedDescription": "一个基于Flutter构建的跨平台媒体聚合客户端，将动漫、漫画、小说、影视四类内容统一到一个应用中浏览、搜索、阅读与观看。",
+   "screenshots": []
+  },
+  {
+   "bundleIdentifier": "com.zyfzsi.ninebotdash",
+   "name": "NinebotDash",
+   "developerName": "zyfzsi",
+   "description": "NinebotDash 是九号 / 极核全彩 TFT 仪表的开源投屏工具（iOS / Android / macOS）：自研 FluxCluster 座舱引擎零 WebView 双端直绘，31 套主题热加载、高德骑行导航全主题插拔、GPS+IMU 免蓝牙测速或离线蓝牙实车遥测，GPL-3.0。",
+   "iconURL": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fin-face%2Fgithub_imgs%40main%2Favatars%2Favatar-20983595.webp&w=160&h=160&output=png&fit=cover",
+   "category": "Utilities",
+   "tintColor": "#8E8E93",
+   "versions": [
+    {
+     "version": "1.7.1",
+     "date": "2026-12-11T11:30:06Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/zyfzsi/NinebotDash/releases/download/v1.7.1/NinebotDash-1.7.1-build34-unsigned.ipa",
+     "size": 18297289,
+     "localizedDescription": "NinebotDash 1.7.1（v1.7.1）",
+     "minOSVersion": "16.0"
+    },
+    {
+     "version": "1.7.0",
+     "date": "2026-12-09T15:21:04Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/zyfzsi/NinebotDash/releases/download/v1.7.0/NinebotDash-1.7.0-build33-unsigned.ipa",
+     "size": 18253239,
+     "localizedDescription": "NinebotDash 1.7.0（v1.7.0）",
+     "minOSVersion": "16.0"
+    },
+    {
+     "version": "1.6.8",
+     "date": "2026-12-08T11:34:27Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/zyfzsi/NinebotDash/releases/download/v1.6.8/NinebotDash-1.6.8-build32-unsigned.ipa",
+     "size": 14451173,
+     "localizedDescription": "NinebotDash 1.6.8（v1.6.8）",
+     "minOSVersion": "16.0"
+    }
+   ],
+   "subtitle": "zyfzsi · 3 个版本",
+   "localizedDescription": "NinebotDash 是九号 / 极核全彩 TFT 仪表的开源投屏工具（iOS / Android / macOS）：自研 FluxCluster 座舱引擎零 WebView 双端直绘，31 套主题热加载、高德骑行导航全主题插拔、GPS+IMU 免蓝牙测速或离线蓝牙实车遥测，GPL-3.0。",
    "screenshots": []
   },
   {
@@ -3480,6 +3586,44 @@
    ],
    "subtitle": "whiteguo233 · 2 个版本",
    "localizedDescription": "OpenBiliClaw-mobile 是 OpenBiliClaw 的 Flutter 客户端，连接本地后端提供推荐、AI 对话与画像，内置 B 站播放器与 Tailscale。",
+   "screenshots": []
+  },
+  {
+   "bundleIdentifier": "ren.onekb.openuu",
+   "name": "OpenUU",
+   "developerName": "onekb",
+   "description": "OpenUU 是 macOS 上把单个远程桌面应用窗口拖到本机桌面的工具：Rust + FFI 监听 CGWindow 变化，自动跟踪窗口标题与 App 名称生成动态窗口映射，一条命令启动映射后的本地窗口，MIT 开源。",
+   "iconURL": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fin-face%2Fgithub_imgs%40main%2Favatars%2Favatar-16450084.webp&w=160&h=160&output=png&fit=cover",
+   "category": "Utilities",
+   "tintColor": "#8E8E93",
+   "versions": [
+    {
+     "version": "0.12.3",
+     "date": "2026-12-16T10:44:20Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/onekb/OpenUU/releases/download/v0.12.3/OpenUU-v0.12.3-iOS-unsigned.ipa",
+     "size": 13090463,
+     "localizedDescription": "OpenUU 0.12.3（v0.12.3）",
+     "minOSVersion": "17.0"
+    },
+    {
+     "version": "0.12.1",
+     "date": "2026-12-15T11:26:54Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/onekb/OpenUU/releases/download/v0.12.1/OpenUU-v0.12.1-iOS-unsigned.ipa",
+     "size": 13063296,
+     "localizedDescription": "OpenUU 0.12.1（v0.12.1）",
+     "minOSVersion": "17.0"
+    },
+    {
+     "version": "0.12.0",
+     "date": "2026-12-15T08:27:28Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/onekb/OpenUU/releases/download/v0.12.0/OpenUU-v0.12.0-iOS-unsigned.ipa",
+     "size": 12987472,
+     "localizedDescription": "OpenUU 0.12.0（v0.12.0）",
+     "minOSVersion": "17.0"
+    }
+   ],
+   "subtitle": "onekb · 3 个版本",
+   "localizedDescription": "OpenUU 是 macOS 上把单个远程桌面应用窗口拖到本机桌面的工具：Rust + FFI 监听 CGWindow 变化，自动跟踪窗口标题与 App 名称生成动态窗口映射，一条命令启动映射后的本地窗口，MIT 开源。",
    "screenshots": []
   },
   {
@@ -4176,6 +4320,36 @@
    ],
    "subtitle": "xiaosu19 · 2 个版本",
    "localizedDescription": "QQ-Zone-Restore-Archive 是 Rust 跨平台工具，从仍可访问的端点归档老 QQ 空间动态、相册、留言板。",
+   "screenshots": []
+  },
+  {
+   "bundleIdentifier": "com.rc.ios",
+   "name": "Remote Control",
+   "developerName": "Peteroooooooo",
+   "description": "RemoteControl 是 Windows 局域网一键远程协助工具：无需安装、双击即连（一键 exe 自解压绿色版），扫码 / IP / 主机名 / 记录四种方式连接，带文件传输、剪贴板、消息与开机自启服务，代码基于 gh_8120 修改，内附 36 页技术对比文档。",
+   "iconURL": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fin-face%2Fgithub_imgs%40main%2Favatars%2Favatar-74704006.webp&w=160&h=160&output=png&fit=cover",
+   "category": "Utilities",
+   "tintColor": "#8E8E93",
+   "versions": [
+    {
+     "version": "1.3.5",
+     "date": "2026-12-16T18:52:04Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/Peteroooooooo/remote-control/releases/download/v1.3.5/remote-control-ios-unsigned.ipa",
+     "size": 5475316,
+     "localizedDescription": "Remote Control 1.3.5（v1.3.5）",
+     "minOSVersion": "16.0"
+    },
+    {
+     "version": "1.3.4",
+     "date": "2026-12-16T13:06:02Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/Peteroooooooo/remote-control/releases/download/v1.3.4/remote-control-ios-unsigned.ipa",
+     "size": 5473633,
+     "localizedDescription": "Remote Control 1.3.4（v1.3.4）",
+     "minOSVersion": "16.0"
+    }
+   ],
+   "subtitle": "Peteroooooooo · 2 个版本",
+   "localizedDescription": "RemoteControl 是 Windows 局域网一键远程协助工具：无需安装、双击即连（一键 exe 自解压绿色版），扫码 / IP / 主机名 / 记录四种方式连接，带文件传输、剪贴板、消息与开机自启服务，代码基于 gh_8120 修改，内附 36 页技术对比文档。",
    "screenshots": []
   },
   {
@@ -4958,32 +5132,70 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
-     "version": "0.31.240",
-     "date": "2026-12-16T06:41:03Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/gybeyond1/Veyra/releases/download/v0.31.240/Veyra-iOS-0.31.240.ipa",
-     "size": 2270866,
-     "localizedDescription": "Veyra 0.31.240（v0.31.240）",
+     "version": "0.31.247",
+     "date": "2026-12-16T20:47:59Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/gybeyond1/Veyra/releases/download/v0.31.247/Veyra-iOS-0.31.247.ipa",
+     "size": 2447416,
+     "localizedDescription": "Veyra 0.31.247（v0.31.247）",
      "minOSVersion": "15.0"
     },
     {
-     "version": "0.31.239",
-     "date": "2026-12-16T05:42:35Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/gybeyond1/Veyra/releases/download/v0.31.239/Veyra-iOS-0.31.239.ipa",
-     "size": 2272253,
-     "localizedDescription": "Veyra 0.31.239（v0.31.239）",
+     "version": "0.31.246",
+     "date": "2026-12-16T20:28:50Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/gybeyond1/Veyra/releases/download/v0.31.246/Veyra-iOS-0.31.246.ipa",
+     "size": 2447416,
+     "localizedDescription": "Veyra 0.31.246（v0.31.246）",
      "minOSVersion": "15.0"
     },
     {
-     "version": "0.31.238",
-     "date": "2026-12-16T05:34:25Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/gybeyond1/Veyra/releases/download/v0.31.238/Veyra-iOS-0.31.238.ipa",
-     "size": 2252668,
-     "localizedDescription": "Veyra 0.31.238（v0.31.238）",
+     "version": "0.31.245",
+     "date": "2026-12-16T19:51:44Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/gybeyond1/Veyra/releases/download/v0.31.245/Veyra-iOS-0.31.245.ipa",
+     "size": 2445038,
+     "localizedDescription": "Veyra 0.31.245（v0.31.245）",
      "minOSVersion": "15.0"
     }
    ],
    "subtitle": "gybeyond1 · 3 个版本",
    "localizedDescription": "Veyra 是一个短剧聚合播放器，由 Android 客户端与可自建的 Node 后端组成，支持红果、黄果短剧在线播放、私密模式鉴权与手机、NAS 双端下载合并。",
+   "screenshots": []
+  },
+  {
+   "bundleIdentifier": "ai.vibex.mobile",
+   "name": "Vibex",
+   "developerName": "vibex-ai",
+   "description": "Vibex 是基于 Agent Client Protocol 的本地优先 AI 编码工作台（Rust + GPUI）：Claude Code、Codex、OpenCode 与任意 ACP Agent 同窗协作，Agent 子团队委派、并行 worktree、手机同会话、协议互译的本地 Gateway，AGPL-3.0，五端覆盖桌面与移动。",
+   "iconURL": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fin-face%2Fgithub_imgs%40main%2Favatars%2Favatar-310531303.webp&w=160&h=160&output=png&fit=cover",
+   "category": "Productivity",
+   "tintColor": "#34C759",
+   "versions": [
+    {
+     "version": "0.1.15",
+     "date": "2026-12-13T17:31:49Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/vibex-ai/vibex/releases/download/v0.1.15/vibex-0.1.15-ios-unsigned.ipa",
+     "size": 25098494,
+     "localizedDescription": "Vibex 0.1.15（v0.1.15）",
+     "minOSVersion": "17.0"
+    },
+    {
+     "version": "0.1.14",
+     "date": "2026-12-05T19:11:59Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/vibex-ai/vibex/releases/download/v0.1.14/vibex-0.1.14-ios-unsigned.ipa",
+     "size": 22114092,
+     "localizedDescription": "Vibex 0.1.14（v0.1.14）",
+     "minOSVersion": "17.0"
+    },
+    {
+     "version": "0.1.13",
+     "date": "2026-12-03T02:01:26Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/vibex-ai/vibex/releases/download/v0.1.13/vibex-0.1.13-ios-unsigned.ipa",
+     "size": 21925688,
+     "localizedDescription": "Vibex 0.1.13（v0.1.13）",
+     "minOSVersion": "17.0"
+    }
+   ],
+   "subtitle": "vibex-ai · 3 个版本",
+   "localizedDescription": "Vibex 是基于 Agent Client Protocol 的本地优先 AI 编码工作台（Rust + GPUI）：Claude Code、Codex、OpenCode 与任意 ACP Agent 同窗协作，Agent 子团队委派、并行 worktree、手机同会话、协议互译的本地 Gateway，AGPL-3.0，五端覆盖桌面与移动。",
    "screenshots": []
   },
   {
@@ -5514,6 +5726,14 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "0.21.68",
+     "date": "2026-12-16T14:01:50Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/yc2334756386-tech/DouGlass/releases/download/v0.21.68/DouGlass-0.21.68-unsigned.ipa",
+     "size": 2096665,
+     "localizedDescription": "抖音极简版 0.21.68（v0.21.68）",
+     "minOSVersion": "18.0"
+    },
+    {
      "version": "0.21.42",
      "date": "2026-12-10T15:46:00Z",
      "downloadURL": "https://gh-proxy.com/https://github.com/yc2334756386-tech/DouGlass/releases/download/v0.21.42/DouGlass-0.21.42-unsigned.ipa",
@@ -5528,14 +5748,6 @@
      "size": 2005527,
      "minOSVersion": "18.0",
      "localizedDescription": "抖音极简版 0.21.31（v0.21.31）"
-    },
-    {
-     "version": "0.21.24",
-     "date": "2026-12-01T10:48:36Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/yc2334756386-tech/DouGlass/releases/download/v0.21.24/DouGlass-0.21.24-unsigned.ipa",
-     "size": 1960924,
-     "minOSVersion": "18.0",
-     "localizedDescription": "抖音极简版 0.21.24（v0.21.24）"
     }
    ],
    "subtitle": "yc2334756386-tech · 3 个版本",
@@ -5862,6 +6074,14 @@
    "tintColor": "#8E8E93",
    "versions": [
     {
+     "version": "0.10.3",
+     "date": "2026-12-16T15:01:43Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.3/zhihu-minus-minus-v0.10.3-unsigned.ipa",
+     "size": 15361147,
+     "localizedDescription": "知乎-- 0.10.3（v0.10.3）",
+     "minOSVersion": "16.4"
+    },
+    {
      "version": "0.10.2",
      "date": "2026-12-15T06:32:09Z",
      "downloadURL": "https://gh-proxy.com/https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.2/zhihu-minus-minus-v0.10.2-unsigned.ipa",
@@ -5876,14 +6096,6 @@
      "size": 14916202,
      "minOSVersion": "16.4",
      "localizedDescription": "知乎-- 0.10.1（v0.10.1）"
-    },
-    {
-     "version": "0.10.0",
-     "date": "2026-11-21T03:09:18Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.0/zhihu-minus-minus-v0.10.0-unsigned.ipa",
-     "size": 14901422,
-     "minOSVersion": "16.4",
-     "localizedDescription": "知乎-- 0.10.0（v0.10.0）"
     }
    ],
    "subtitle": "huamurui · 3 个版本",
@@ -6220,6 +6432,44 @@
    ],
    "subtitle": "sunweike · 3 个版本",
    "localizedDescription": "视界 MPV 是面向电视与家庭影院的播放器，覆盖 Windows、macOS、Linux 与 Android，主打杜比视界与蓝光原盘。",
+   "screenshots": []
+  },
+  {
+   "bundleIdentifier": "app.yuyue.Yuyue",
+   "name": "语阅",
+   "developerName": "inokoru",
+   "description": "语阅 Yuyue 是无账号本地阅读器，覆盖 Mac / Windows / Android / iPhone / iPad：EPUB / PDF / TXT / MOBI 等 格式阅读，逐句朗读高亮、双语对照、笔记导出与 iCloud / WebDAV / S3 自有网盘同步，Rust 共用核心 + 各端原生界面，GPL-3.0。",
+   "iconURL": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fin-face%2Fgithub_imgs%40main%2Favatars%2Favatar-346220784.webp&w=160&h=160&output=png&fit=cover",
+   "category": "Utilities",
+   "tintColor": "#8E8E93",
+   "versions": [
+    {
+     "version": "0.3.0",
+     "date": "2026-12-14T01:34:27Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/inokoru/yuyue/releases/download/v0.3.0/Yuyue-ios-unsigned.ipa",
+     "size": 78989659,
+     "localizedDescription": "语阅 0.3.0（v0.3.0）",
+     "minOSVersion": "17.0"
+    },
+    {
+     "version": "0.2.5",
+     "date": "2026-12-08T08:00:16Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/inokoru/yuyue/releases/download/v0.2.5/Yuyue-ios-unsigned.ipa",
+     "size": 73330799,
+     "localizedDescription": "语阅 0.2.5（v0.2.5）",
+     "minOSVersion": "17.0"
+    },
+    {
+     "version": "0.2.4",
+     "date": "2026-12-07T14:21:27Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/inokoru/yuyue/releases/download/v0.2.4/Yuyue-ios-unsigned.ipa",
+     "size": 73054062,
+     "localizedDescription": "语阅 0.2.4（v0.2.4）",
+     "minOSVersion": "17.0"
+    }
+   ],
+   "subtitle": "inokoru · 3 个版本",
+   "localizedDescription": "语阅 Yuyue 是无账号本地阅读器，覆盖 Mac / Windows / Android / iPhone / iPad：EPUB / PDF / TXT / MOBI 等 格式阅读，逐句朗读高亮、双语对照、笔记导出与 iCloud / WebDAV / S3 自有网盘同步，Rust 共用核心 + 各端原生界面，GPL-3.0。",
    "screenshots": []
   },
   {
