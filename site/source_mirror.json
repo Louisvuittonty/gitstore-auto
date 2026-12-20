@@ -486,6 +486,14 @@
    "tintColor": "#8E8E93",
    "versions": [
     {
+     "version": "3.2.3",
+     "date": "2026-12-20T18:53:33Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/RyanYuuki/AnymeX/releases/download/v3.2.3/AnymeX-iOS-v3.2.3.ipa",
+     "size": 91007343,
+     "localizedDescription": "AnymeX 3.2.3（v3.2.3）",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "3.2.2",
      "date": "2026-11-30T20:04:01Z",
      "downloadURL": "https://gh-proxy.com/https://github.com/RyanYuuki/AnymeX/releases/download/v3.2.2/AnymeX-iOS-v3.2.2.ipa",
@@ -500,14 +508,6 @@
      "size": 84925840,
      "localizedDescription": "AnymeX 3.2.1（v3.2.1）",
      "minOSVersion": "15.0"
-    },
-    {
-     "version": "3.2.0",
-     "date": "2026-10-27T18:49:08Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/RyanYuuki/AnymeX/releases/download/v3.2.0/AnymeX-iOS-v3.2.0.ipa",
-     "size": 80589346,
-     "minOSVersion": "13.0",
-     "localizedDescription": "AnymeX 3.2.0（v3.2.0）"
     }
    ],
    "subtitle": "RyanYuuki · 3 个版本",
@@ -563,10 +563,10 @@
    "versions": [
     {
      "version": "4.4.3",
-     "date": "2026-12-17T20:03:42Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/lovegaoshi/azusa-player-mobile/releases/download/master-build-2026-12-17/APM.ipa",
-     "size": 39027641,
-     "localizedDescription": "APM 4.4.3（master-build-2026-12-17）",
+     "date": "2026-12-19T16:47:01Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/lovegaoshi/azusa-player-mobile/releases/download/master-build-2026-12-19/APM.ipa",
+     "size": 39029942,
+     "localizedDescription": "APM 4.4.3（master-build-2026-12-19）",
      "minOSVersion": "16.6"
     },
     {
@@ -820,6 +820,14 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "1.16.0",
+     "date": "2026-12-20T13:00:23Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/AprDeci/bili-music/releases/download/v1.16.0/bili-music-v1.16.0.ipa",
+     "size": 19429283,
+     "localizedDescription": "Bilimusic 1.16.0（v1.16.0）",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "1.15.0",
      "date": "2026-12-18T15:33:36Z",
      "downloadURL": "https://gh-proxy.com/https://github.com/AprDeci/bili-music/releases/download/v1.15.0/bili-music-v1.15.0.ipa",
@@ -833,14 +841,6 @@
      "downloadURL": "https://gh-proxy.com/https://github.com/AprDeci/bili-music/releases/download/v1.14.3/bili-music-v1.14.3.ipa",
      "size": 17405335,
      "localizedDescription": "Bilimusic 1.14.3（v1.14.3）",
-     "minOSVersion": "15.0"
-    },
-    {
-     "version": "1.14.2",
-     "date": "2026-12-10T02:39:01Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/AprDeci/bili-music/releases/download/v1.14.2/bili-music-v1.14.2.ipa",
-     "size": 17405095,
-     "localizedDescription": "Bilimusic 1.14.2（v1.14.2）",
      "minOSVersion": "15.0"
     }
    ],
@@ -896,6 +896,14 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "1.3.4",
+     "date": "2026-12-20T03:23:21Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/CKopoer/BiliSail/releases/download/v1.3.4%2B0/BiliSail-1.3.4%2B0-ios-arm64-unsigned.ipa",
+     "size": 49005560,
+     "localizedDescription": "BiliSail 1.3.4（v1.3.4+0）",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "1.3.3",
      "date": "2026-12-18T17:49:28Z",
      "downloadURL": "https://gh-proxy.com/https://github.com/CKopoer/BiliSail/releases/download/v1.3.3%2B9/BiliSail-1.3.3%2B9-ios-arm64-unsigned.ipa",
@@ -912,7 +920,7 @@
      "minOSVersion": "15.0"
     }
    ],
-   "subtitle": "CKopoer · 2 个版本",
+   "subtitle": "CKopoer · 3 个版本",
    "localizedDescription": "BiliSail（哔帆）是一款基于 Flutter 的跨平台哔哩哔哩第三方客户端，覆盖 Windows、Android、macOS、iOS 与 Linux，用于浏览视频影视与直播、管理弹幕和离线下载。",
    "screenshots": []
   },
@@ -1161,10 +1169,10 @@
    "versions": [
     {
      "version": "0.9.0",
-     "date": "2026-12-19T13:59:03Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/gstory0404/Cinetry/releases/download/0.9.0.3/Cinetry_0.9.0.3%2B52_ios.ipa",
-     "size": 32640368,
-     "localizedDescription": "Cinetry 0.9.0（0.9.0.3）",
+     "date": "2026-12-20T06:47:09Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/gstory0404/Cinetry/releases/download/0.9.0.4/Cinetry_0.9.0.4%2B53_ios.ipa",
+     "size": 32639879,
+     "localizedDescription": "Cinetry 0.9.0（0.9.0.4）",
      "minOSVersion": "15.0"
     },
     {
@@ -1343,10 +1351,10 @@
    "versions": [
     {
      "version": "1.7.13",
-     "date": "2026-12-18T22:07:12Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/kunkundi/crossdesk/releases/download/v1.7.13-2-20261219/crossdesk-ios-arm64-unsigned-v1.7.13-2-20261219.ipa",
-     "size": 10701326,
-     "localizedDescription": "CrossDesk 1.7.13（v1.7.13-2-20261219）",
+     "date": "2026-12-20T21:41:59Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/kunkundi/crossdesk/releases/download/v1.7.13-4-20261221/crossdesk-ios-arm64-unsigned-v1.7.13-4-20261221.ipa",
+     "size": 10695916,
+     "localizedDescription": "CrossDesk 1.7.13（v1.7.13-4-20261221）",
      "minOSVersion": "16.0"
     },
     {
@@ -1570,6 +1578,14 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "3.1.0",
+     "date": "2026-12-20T07:32:37Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v3.1.0/DouDuo-3.1.0-unsigned.ipa",
+     "size": 24535315,
+     "localizedDescription": "DouDuo 3.1.0（v3.1.0）",
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "3.0.6",
      "date": "2026-12-19T04:23:30Z",
      "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v3.0.6/DouDuo-3.0.6-unsigned.ipa",
@@ -1583,14 +1599,6 @@
      "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v3.0.5/DouDuo-3.0.5-unsigned.ipa",
      "size": 22991448,
      "localizedDescription": "DouDuo 3.0.5（v3.0.5）",
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "3.0.4",
-     "date": "2026-12-16T05:03:41Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v3.0.4/DouDuo-3.0.4-unsigned.ipa",
-     "size": 22993980,
-     "localizedDescription": "DouDuo 3.0.4（v3.0.4）",
      "minOSVersion": "26.0"
     }
    ],
@@ -1744,6 +1752,14 @@
    "tintColor": "#8E8E93",
    "versions": [
     {
+     "version": "2026.12.20",
+     "date": "2026-12-20T09:28:51Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/POf-L/Fanqie-novel-Downloader/releases/download/unsigned-v2026.12.20-907-r944/FanqieNovelDownloader-2026.12.20-907-Fanqie.Novel.Downloader.ipa",
+     "size": 8941094,
+     "localizedDescription": "Fanqie Novel Downloader 2026.12.20（unsigned-v2026.12.20-907-r944）",
+     "minOSVersion": "14.0"
+    },
+    {
      "version": "2026.12.19",
      "date": "2026-12-19T13:00:08Z",
      "downloadURL": "https://gh-proxy.com/https://github.com/POf-L/Fanqie-novel-Downloader/releases/download/unsigned-v2026.12.19-1241-r941/FanqieNovelDownloader-2026.12.19-1241-Fanqie.Novel.Downloader.ipa",
@@ -1757,14 +1773,6 @@
      "downloadURL": "https://gh-proxy.com/https://github.com/POf-L/Fanqie-novel-Downloader/releases/download/unsigned-v2026.12.18-1444-r932/FanqieNovelDownloader-2026.12.18-1444-Fanqie.Novel.Downloader.ipa",
      "size": 8928908,
      "localizedDescription": "Fanqie Novel Downloader 2026.12.18（unsigned-v2026.12.18-1444-r932）",
-     "minOSVersion": "14.0"
-    },
-    {
-     "version": "2026.12.17",
-     "date": "2026-12-17T10:39:05Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/POf-L/Fanqie-novel-Downloader/releases/download/unsigned-v2026.12.17-1020-r930/FanqieNovelDownloader-2026.12.17-1020-Fanqie.Novel.Downloader.ipa",
-     "size": 8918956,
-     "localizedDescription": "Fanqie Novel Downloader 2026.12.17（unsigned-v2026.12.17-1020-r930）",
      "minOSVersion": "14.0"
     }
    ],
@@ -2125,10 +2133,10 @@
    "versions": [
     {
      "version": "2.0",
-     "date": "2026-12-18T08:44:51Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/Null9797/halo-tv/releases/download/v5.0-halo/HaloTV-Mobile-Assistant-iOS-2.0-unsigned.ipa",
+     "date": "2026-12-20T07:28:39Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/Null9797/halo-tv/releases/download/v5.2-halo/HaloTV-Mobile-Assistant-iOS-2.0-unsigned.ipa",
      "size": 1279352,
-     "localizedDescription": "HaloTV 手机助手 2.0（v5.0-halo）",
+     "localizedDescription": "HaloTV 手机助手 2.0（v5.2-halo）",
      "minOSVersion": "16.0"
     },
     {
@@ -2252,11 +2260,19 @@
    "tintColor": "#8E8E93",
    "versions": [
     {
-     "version": "6.1.0",
-     "date": "2026-12-19T12:53:30Z",
+     "version": "6.1.1",
+     "date": "2026-12-20T22:17:53Z",
      "downloadURL": "https://gh-proxy.com/https://github.com/hiddify/hiddify-app/releases/download/draft/Hiddify-iOS.ipa",
+     "size": 136150389,
+     "localizedDescription": "Hiddify 6.1.1（draft）",
+     "minOSVersion": "15.5"
+    },
+    {
+     "version": "6.1.0",
+     "date": "2026-12-19T12:52:32Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/hiddify/hiddify-app/releases/download/v6.1.0/Hiddify-iOS.ipa",
      "size": 135643699,
-     "localizedDescription": "Hiddify 6.1.0（draft）",
+     "localizedDescription": "Hiddify 6.1.0（v6.1.0）",
      "minOSVersion": "15.5"
     },
     {
@@ -2265,14 +2281,6 @@
      "downloadURL": "https://gh-proxy.com/https://github.com/hiddify/hiddify-app/releases/download/v6.0.0/Hiddify-iOS.ipa",
      "size": 122888006,
      "localizedDescription": "Hiddify 6.0.0（v6.0.0）",
-     "minOSVersion": "15.5"
-    },
-    {
-     "version": "5.9.15",
-     "date": "2026-11-19T07:45:08Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-iOS.ipa",
-     "size": 117699653,
-     "localizedDescription": "Hiddify 5.9.15（v5.9.15）",
      "minOSVersion": "15.5"
     }
    ],
@@ -2524,6 +2532,14 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "1.0.37",
+     "date": "2026-12-20T19:11:12Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.37-release/STV-1.0.37b38-unsigned.ipa",
+     "size": 55802529,
+     "localizedDescription": "i短剧 1.0.37（v1.0.37-release）",
+     "minOSVersion": "16.0"
+    },
+    {
      "version": "1.0.36",
      "date": "2026-12-16T11:47:10Z",
      "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.36-release/STV-1.0.36b37-unsigned.ipa",
@@ -2537,14 +2553,6 @@
      "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.35-release/STV-1.0.35b36-unsigned.ipa",
      "size": 55745077,
      "localizedDescription": "i短剧 1.0.35（v1.0.35-release）",
-     "minOSVersion": "16.0"
-    },
-    {
-     "version": "1.0.34",
-     "date": "2026-12-15T12:42:01Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.34-release/STV-1.0.34b35-unsigned.ipa",
-     "size": 55438470,
-     "localizedDescription": "i短剧 1.0.34（v1.0.34-release）",
      "minOSVersion": "16.0"
     }
    ],
@@ -2774,6 +2782,14 @@
    "tintColor": "#8E8E93",
    "versions": [
     {
+     "version": "2.7.4",
+     "date": "2026-12-20T06:03:46Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/Kototoro-app/Kototoro/releases/download/v2.7.4/Kototoro-2.7.4-ios-release-unsigned.ipa",
+     "size": 105839890,
+     "localizedDescription": "Kototoro 2.7.4（v2.7.4）",
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "2.7.3",
      "date": "2026-12-19T17:20:56Z",
      "downloadURL": "https://gh-proxy.com/https://github.com/Kototoro-app/Kototoro/releases/download/v2.7.3/Kototoro-2.7.3-ios-release-unsigned.ipa",
@@ -2787,14 +2803,6 @@
      "downloadURL": "https://gh-proxy.com/https://github.com/Kototoro-app/Kototoro/releases/download/v2.7.2/Kototoro-2.7.2-ios-release-unsigned.ipa",
      "size": 105804083,
      "localizedDescription": "Kototoro 2.7.2（v2.7.2）",
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "2.7.1",
-     "date": "2026-12-19T06:53:59Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/Kototoro-app/Kototoro/releases/download/v2.7.1/Kototoro-2.7.1-ios-release-unsigned.ipa",
-     "size": 105805393,
-     "localizedDescription": "Kototoro 2.7.1（v2.7.1）",
      "minOSVersion": "26.0"
     }
    ],
@@ -2812,6 +2820,14 @@
    "tintColor": "#8E8E93",
    "versions": [
     {
+     "version": "3.26.12210450",
+     "date": "2026-12-20T21:46:39Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/huajideshutiao/legado/releases/download/multiplatform-test/legado-3.26.12210450-ios-unsigned.ipa",
+     "size": 32570499,
+     "localizedDescription": "Legado 3.26.12210450（multiplatform-test）",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "3.26.12182004",
      "date": "2026-12-18T13:20:48Z",
      "downloadURL": "https://gh-proxy.com/https://github.com/huajideshutiao/legado/releases/download/multiplatform-test/legado-3.26.12182004-ios-unsigned.ipa",
@@ -2826,14 +2842,6 @@
      "size": 33167278,
      "localizedDescription": "Legado 3.26.12111544（multiplatform-test）",
      "minOSVersion": "14.0"
-    },
-    {
-     "version": "3.26.12051615",
-     "date": "2026-12-05T08:33:44Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/huajideshutiao/legado/releases/download/multiplatform-test/legado-3.26.12051615-ios-unsigned.ipa",
-     "size": 37772902,
-     "minOSVersion": "14.0",
-     "localizedDescription": "Legado 3.26.12051615（multiplatform-test）"
     }
    ],
    "subtitle": "huajideshutiao · 3 个版本",
@@ -3003,9 +3011,9 @@
    "versions": [
     {
      "version": "0.4.0",
-     "date": "2026-12-19T15:33:44Z",
+     "date": "2026-12-20T18:29:31Z",
      "downloadURL": "https://gh-proxy.com/https://github.com/apache/maka/releases/download/nightly/Maka-nightly-ios-arm64.ipa",
-     "size": 31482139,
+     "size": 31989161,
      "localizedDescription": "Maka 0.4.0（nightly）",
      "minOSVersion": "15.0"
     }
@@ -3418,6 +3426,14 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "4.0.0.9",
+     "date": "2026-12-20T03:05:12Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.9/NexHub-ios.ipa",
+     "size": 44354938,
+     "localizedDescription": "NexHub 4.0.0.9（v4.0.0-beta.9）",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "4.0.0.8",
      "date": "2026-12-13T08:35:14Z",
      "downloadURL": "https://gh-proxy.com/https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.8/NexHub-ios.ipa",
@@ -3431,14 +3447,6 @@
      "downloadURL": "https://gh-proxy.com/https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.7/NexHub-ios.ipa",
      "size": 44216113,
      "localizedDescription": "NexHub 4.0.0.7（v4.0.0-beta.7）",
-     "minOSVersion": "15.0"
-    },
-    {
-     "version": "4.0.0.6",
-     "date": "2026-12-06T01:49:08Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.6/NexHub-ios.ipa",
-     "size": 44119107,
-     "localizedDescription": "NexHub 4.0.0.6（v4.0.0-beta.6）",
      "minOSVersion": "15.0"
     }
    ],
@@ -3706,6 +3714,14 @@
    "tintColor": "#8E8E93",
    "versions": [
     {
+     "version": "3.3.4",
+     "date": "2026-12-20T15:51:24Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/miloquinn/origo-x/releases/download/v3.3.4%2B261224099/OrigoX-iOS-unsigned-3.3.4.ipa",
+     "size": 53348908,
+     "localizedDescription": "Origo X 3.3.4（v3.3.4+261224099）",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "3.3.3",
      "date": "2026-12-17T12:04:42Z",
      "downloadURL": "https://gh-proxy.com/https://github.com/miloquinn/origo-x/releases/download/v3.3.3%2B261217002/OrigoX-iOS-unsigned-3.3.3.ipa",
@@ -3720,14 +3736,6 @@
      "size": 52312888,
      "localizedDescription": "Origo X 3.2.1（v3.2.1+261202005）",
      "minOSVersion": "15.0"
-    },
-    {
-     "version": "3.2.0",
-     "date": "2026-11-24T09:17:45Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/miloquinn/origo-x/releases/download/v3.2.0%2B261124004/OrigoX-iOS-unsigned-3.2.0.ipa",
-     "size": 44312341,
-     "minOSVersion": "15.0",
-     "localizedDescription": "Origo X 3.2.0（v3.2.0+261124004）"
     }
    ],
    "subtitle": "miloquinn · 3 个版本",
@@ -3796,27 +3804,27 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "1.2.16",
+     "date": "2026-12-20T18:19:57Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/7788dev/PandaTv/releases/download/v1.2.17/Panda-iOS-1.2.16-unsigned.ipa",
+     "size": 3827022,
+     "localizedDescription": "Panda 1.2.16（v1.2.17）",
+     "minOSVersion": "15.0"
+    },
+    {
+     "version": "1.2.15",
+     "date": "2026-12-20T07:39:10Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/7788dev/PandaTv/releases/download/v1.2.16/Panda-iOS-1.2.15-unsigned.ipa",
+     "size": 3821687,
+     "localizedDescription": "Panda 1.2.15（v1.2.16）",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "1.2.14",
      "date": "2026-12-19T19:44:48Z",
      "downloadURL": "https://gh-proxy.com/https://github.com/7788dev/PandaTv/releases/download/v1.2.15/Panda-iOS-1.2.14-unsigned.ipa",
      "size": 3821237,
      "localizedDescription": "Panda 1.2.14（v1.2.15）",
-     "minOSVersion": "15.0"
-    },
-    {
-     "version": "1.2.13",
-     "date": "2026-12-18T19:55:31Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/7788dev/PandaTv/releases/download/v1.2.14/Panda-iOS-1.2.13-unsigned.ipa",
-     "size": 3781826,
-     "localizedDescription": "Panda 1.2.13（v1.2.14）",
-     "minOSVersion": "15.0"
-    },
-    {
-     "version": "1.2.12",
-     "date": "2026-12-15T23:57:47Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/7788dev/PandaTv/releases/download/v1.2.13/Panda-iOS-1.2.12-unsigned.ipa",
-     "size": 3654064,
-     "localizedDescription": "Panda 1.2.12（v1.2.13）",
      "minOSVersion": "15.0"
     }
    ],
@@ -4212,6 +4220,14 @@
    "tintColor": "#34C759",
    "versions": [
     {
+     "version": "0.5.6",
+     "date": "2026-12-20T09:49:14Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/JosssphZhou/poki/releases/download/app-0.5.6-beta.1/Poki-external-0.5.6-3093.ipa",
+     "size": 156347264,
+     "localizedDescription": "Poki 0.5.6（app-0.5.6-beta.1）",
+     "minOSVersion": "18.0"
+    },
+    {
      "version": "0.5.5",
      "date": "2026-12-18T09:58:52Z",
      "downloadURL": "https://gh-proxy.com/https://github.com/JosssphZhou/poki/releases/download/app-0.5.5/Poki-external-0.5.5-3047.ipa",
@@ -4225,14 +4241,6 @@
      "downloadURL": "https://gh-proxy.com/https://github.com/JosssphZhou/poki/releases/download/app-0.5.4-beta.1/Poki-external-0.5.4-3043.ipa",
      "size": 155268802,
      "localizedDescription": "Poki 0.5.4（app-0.5.4-beta.1）",
-     "minOSVersion": "18.0"
-    },
-    {
-     "version": "0.5.3",
-     "date": "2026-12-07T09:16:52Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/JosssphZhou/poki/releases/download/app-0.5.3/Poki-external-0.5.3-2994.ipa",
-     "size": 154916597,
-     "localizedDescription": "Poki 0.5.3（app-0.5.3）",
      "minOSVersion": "18.0"
     }
    ],
@@ -4743,10 +4751,10 @@
    "versions": [
     {
      "version": "1.1.0",
-     "date": "2026-12-19T18:19:28Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/haikiseven/SwiftPili/releases/download/v1.1.0-rc1/SwiftPili-v1.1.0-rc1.ipa",
-     "size": 69850953,
-     "localizedDescription": "SwiftPili 1.1.0（v1.1.0-rc1）",
+     "date": "2026-12-20T20:47:31Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/haikiseven/SwiftPili/releases/download/v1.1.0-rc2/SwiftPili-v1.1.0-rc2.ipa",
+     "size": 62198463,
+     "localizedDescription": "SwiftPili 1.1.0（v1.1.0-rc2）",
      "minOSVersion": "18.0"
     },
     {
@@ -5226,27 +5234,27 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
-     "version": "0.31.272",
-     "date": "2026-12-19T15:45:34Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/gybeyond1/Veyra/releases/download/v0.31.272/Veyra-iOS-0.31.272.ipa",
-     "size": 3157141,
-     "localizedDescription": "Veyra 0.31.272（v0.31.272）",
+     "version": "0.31.309",
+     "date": "2026-12-20T13:49:35Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/gybeyond1/Veyra/releases/download/v0.31.309/Veyra-iOS-0.31.309.ipa",
+     "size": 3678517,
+     "localizedDescription": "Veyra 0.31.309（v0.31.309）",
      "minOSVersion": "15.0"
     },
     {
-     "version": "0.31.271",
-     "date": "2026-12-18T17:49:22Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/gybeyond1/Veyra/releases/download/v0.31.271/Veyra-iOS-0.31.271.ipa",
-     "size": 2910460,
-     "localizedDescription": "Veyra 0.31.271（v0.31.271）",
+     "version": "0.31.308",
+     "date": "2026-12-20T13:31:24Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/gybeyond1/Veyra/releases/download/v0.31.308/Veyra-iOS-0.31.308.ipa",
+     "size": 3666664,
+     "localizedDescription": "Veyra 0.31.308（v0.31.308）",
      "minOSVersion": "15.0"
     },
     {
-     "version": "0.31.269",
-     "date": "2026-12-18T17:04:14Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/gybeyond1/Veyra/releases/download/v0.31.269/Veyra-iOS-0.31.269.ipa",
-     "size": 2673766,
-     "localizedDescription": "Veyra 0.31.269（v0.31.269）",
+     "version": "0.31.307",
+     "date": "2026-12-20T13:11:43Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/gybeyond1/Veyra/releases/download/v0.31.307/Veyra-iOS-0.31.307.ipa",
+     "size": 3661312,
+     "localizedDescription": "Veyra 0.31.307（v0.31.307）",
      "minOSVersion": "15.0"
     }
    ],
@@ -5521,9 +5529,9 @@
    "versions": [
     {
      "version": "1.0.207",
-     "date": "2026-12-19T13:00:57Z",
+     "date": "2026-12-20T22:44:16Z",
      "downloadURL": "https://gh-proxy.com/https://github.com/ch6vip/novel-sound/releases/download/preview/fqapp-ios-v1.0.207-unsigned.ipa",
-     "size": 39199571,
+     "size": 39225751,
      "localizedDescription": "什锦铺 1.0.207（preview）",
      "minOSVersion": "15.0"
     }
@@ -5947,6 +5955,28 @@
    "screenshots": []
   },
   {
+   "bundleIdentifier": "com.aiyakuaile.tvlive",
+   "name": "极简TV",
+   "developerName": "aiyakuaile",
+   "description": "极简TV 是一款轻量级 IPTV 播放器，支持全平台与安卓电视大屏，可解析 m3u 与 txt 订阅源、合并分组相同频道，并内置可定时更新的电视源。",
+   "iconURL": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fin-face%2Fgithub_imgs%40main%2Favatars%2Favatar-13814081.webp&w=160&h=160&output=png&fit=cover",
+   "category": "Entertainment",
+   "tintColor": "#FF2D55",
+   "versions": [
+    {
+     "version": "3.0.0",
+     "date": "2026-12-20T17:11:50Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/aiyakuaile/easy_tv_live/releases/download/3.0.0/easyTV-3.0.0.ipa",
+     "size": 17938637,
+     "localizedDescription": "极简TV 3.0.0（3.0.0）",
+     "minOSVersion": "15.6"
+    }
+   ],
+   "subtitle": "aiyakuaile · 1 个版本",
+   "localizedDescription": "极简TV 是一款轻量级 IPTV 播放器，支持全平台与安卓电视大屏，可解析 m3u 与 txt 订阅源、合并分组相同频道，并内置可定时更新的电视源。",
+   "screenshots": []
+  },
+  {
    "bundleIdentifier": "com.guomu.huangguo",
    "name": "果幕",
    "developerName": "DearLicy",
@@ -6174,27 +6204,27 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "1.6.4",
+     "date": "2026-12-20T09:51:36Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/upchr/meow/releases/download/release-v1.6.4/Meow-unsigned.ipa",
+     "size": 109973816,
+     "localizedDescription": "猫窝 1.6.4（release-v1.6.4）",
+     "minOSVersion": "15.0"
+    },
+    {
+     "version": "1.6.3",
+     "date": "2026-12-20T08:15:36Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/upchr/meow/releases/download/release-v1.6.3/Meow-unsigned.ipa",
+     "size": 109973572,
+     "localizedDescription": "猫窝 1.6.3（release-v1.6.3）",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "1.6.2",
      "date": "2026-12-19T04:43:06Z",
      "downloadURL": "https://gh-proxy.com/https://github.com/upchr/meow/releases/download/release-v1.6.2/Meow-unsigned.ipa",
      "size": 109966328,
      "localizedDescription": "猫窝 1.6.2（release-v1.6.2）",
-     "minOSVersion": "15.0"
-    },
-    {
-     "version": "1.6.1",
-     "date": "2026-12-19T02:03:02Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/upchr/meow/releases/download/release-v1.6.1/Meow-unsigned.ipa",
-     "size": 109940938,
-     "localizedDescription": "猫窝 1.6.1（release-v1.6.1）",
-     "minOSVersion": "15.0"
-    },
-    {
-     "version": "1.6.0",
-     "date": "2026-12-18T08:47:14Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/upchr/meow/releases/download/release-v1.6.0/Meow-unsigned.ipa",
-     "size": 109940833,
-     "localizedDescription": "猫窝 1.6.0（release-v1.6.0）",
      "minOSVersion": "15.0"
     }
    ],
@@ -6506,6 +6536,14 @@
    "tintColor": "#34C759",
    "versions": [
     {
+     "version": "4.2.0",
+     "date": "2026-12-20T11:03:37Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/TNT-Likely/BeeCount/releases/download/4.2.0/beecount-4.2.0-unsigned.ipa",
+     "size": 24971079,
+     "localizedDescription": "蜜蜂记账 4.2.0（4.2.0）",
+     "minOSVersion": "15.5"
+    },
+    {
      "version": "4.1.1",
      "date": "2026-12-04T13:00:10Z",
      "downloadURL": "https://gh-proxy.com/https://github.com/TNT-Likely/BeeCount/releases/download/4.1.1/beecount-4.1.1-unsigned.ipa",
@@ -6520,14 +6558,6 @@
      "size": 24000149,
      "localizedDescription": "蜜蜂记账 4.1.0（4.1.0）",
      "minOSVersion": "15.5"
-    },
-    {
-     "version": "4.0.1",
-     "date": "2026-11-22T12:00:00Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/TNT-Likely/BeeCount/releases/download/4.0.1/beecount-4.0.1-unsigned.ipa",
-     "size": 21388048,
-     "minOSVersion": "15.5",
-     "localizedDescription": "蜜蜂记账 4.0.1（4.0.1）"
     }
    ],
    "subtitle": "TNT-Likely · 3 个版本",
@@ -6544,6 +6574,14 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "1.38.29",
+     "date": "2026-12-20T15:23:53Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/sunweike/VisionMPV/releases/download/v1.38.29/VisionMPV-iOS-arm64-v1.38.29-unsigned.ipa",
+     "size": 47828386,
+     "localizedDescription": "视界 MPV 1.38.29（v1.38.29）",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "1.38.28",
      "date": "2026-12-18T18:51:37Z",
      "downloadURL": "https://gh-proxy.com/https://github.com/sunweike/VisionMPV/releases/download/v1.38.28/VisionMPV-iOS-arm64-v1.38.28-unsigned.ipa",
@@ -6557,14 +6595,6 @@
      "downloadURL": "https://gh-proxy.com/https://github.com/sunweike/VisionMPV/releases/download/v1.38.27/VisionMPV-iOS-arm64-v1.38.27-unsigned.ipa",
      "size": 45579608,
      "localizedDescription": "视界 MPV 1.38.27（v1.38.27）",
-     "minOSVersion": "15.0"
-    },
-    {
-     "version": "1.38.26",
-     "date": "2026-12-16T08:08:05Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/sunweike/VisionMPV/releases/download/v1.38.26/VisionMPV-iOS-arm64-v1.38.26-unsigned.ipa",
-     "size": 45134705,
-     "localizedDescription": "视界 MPV 1.38.26（v1.38.26）",
      "minOSVersion": "15.0"
     }
    ],
@@ -6620,6 +6650,14 @@
    "tintColor": "#FF2D55",
    "versions": [
     {
+     "version": "6.1",
+     "date": "2026-12-20T03:59:50Z",
+     "downloadURL": "https://gh-proxy.com/https://github.com/whykang/ssts--Android/releases/download/v6.1/ssts-ios-6.1-unsigned.ipa",
+     "size": 17141317,
+     "localizedDescription": "随身听书 6.1（v6.1）",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "6.0",
      "date": "2026-12-08T08:15:39Z",
      "downloadURL": "https://gh-proxy.com/https://github.com/whykang/ssts--Android/releases/download/v6.0/ssts-ios-6.0-unsigned.ipa",
@@ -6634,14 +6672,6 @@
      "size": 8134037,
      "minOSVersion": "15.0",
      "localizedDescription": "随身听书 5.8.1（v5.8）"
-    },
-    {
-     "version": "5.7",
-     "date": "2026-11-17T02:55:57Z",
-     "downloadURL": "https://gh-proxy.com/https://github.com/whykang/ssts--Android/releases/download/v5.7/ssts-ios-5.7-unsigned.ipa",
-     "size": 4292406,
-     "minOSVersion": "16.0",
-     "localizedDescription": "随身听书 5.7（v5.7）"
     }
    ],
    "subtitle": "whykang · 3 个版本",
