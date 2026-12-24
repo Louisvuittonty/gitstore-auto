@@ -2796,6 +2796,18 @@
    ],
    "version": "2.0"
   },
+  "https://github.com/Null9797/halo-tv/releases/download/v5.3-halo/HaloTV-Mobile-Assistant-iOS-2.0-unsigned.ipa": {
+   "bundle": "app.halotv.assistant.ios",
+   "date": "2026-12-23T10:11:54Z",
+   "minOS": "16.0",
+   "name": "HaloTV 手机助手",
+   "stamp": [
+    1279352,
+    "2026-12-23T10:11:54Z",
+    "2026-12-23T10:10:42Z"
+   ],
+   "version": "2.0"
+  },
   "https://github.com/OsmiumRemote/Osmium/releases/download/1.3.1.0/Osmium-iOS-unsigned.ipa": {
    "bundle": "com.osmium.osmiumMobile",
    "date": "2026-12-07T05:21:07Z",
@@ -3180,6 +3192,42 @@
    ],
    "version": "2026.12.22"
   },
+  "https://github.com/POf-L/Fanqie-novel-Downloader/releases/download/unsigned-v2026.12.23-1035-r959/FanqieNovelDownloader-2026.12.23-1035-Fanqie.Novel.Downloader.ipa": {
+   "bundle": "com.pofl.fanqienoveldownloader",
+   "date": "2026-12-23T12:42:32Z",
+   "minOS": "14.0",
+   "name": "Fanqie Novel Downloader",
+   "stamp": [
+    9016045,
+    "2026-12-23T12:42:32Z",
+    "2026-12-23T10:52:01Z"
+   ],
+   "version": "2026.12.23"
+  },
+  "https://github.com/POf-L/Fanqie-novel-Downloader/releases/download/unsigned-v2026.12.23-1705-r963/FanqieNovelDownloader-2026.12.23-1705-Fanqie.Novel.Downloader.ipa": {
+   "bundle": "com.pofl.fanqienoveldownloader",
+   "date": "2026-12-23T17:44:28Z",
+   "minOS": "14.0",
+   "name": "Fanqie Novel Downloader",
+   "stamp": [
+    9018750,
+    "2026-12-23T17:44:28Z",
+    "2026-12-23T17:23:02Z"
+   ],
+   "version": "2026.12.23"
+  },
+  "https://github.com/POf-L/Fanqie-novel-Downloader/releases/download/unsigned-v2026.12.23-933-r958/FanqieNovelDownloader-2026.12.23-933-Fanqie.Novel.Downloader.ipa": {
+   "bundle": "com.pofl.fanqienoveldownloader",
+   "date": "2026-12-23T10:09:03Z",
+   "minOS": "14.0",
+   "name": "Fanqie Novel Downloader",
+   "stamp": [
+    9015920,
+    "2026-12-23T10:09:03Z",
+    "2026-12-23T09:42:46Z"
+   ],
+   "version": "2026.12.23"
+  },
   "https://github.com/POf-L/Fanqie-novel-Downloader/releases/download/unsigned-v2026.12.8-841-r904/FanqieNovelDownloader-2026.12.8-841-Fanqie.Novel.Downloader.ipa": {
    "bundle": "com.pofl.fanqienoveldownloader",
    "date": "2026-12-08T09:01:37Z",
@@ -3251,6 +3299,30 @@
     "2026-12-18T09:32:26Z"
    ],
    "version": "1.3.6"
+  },
+  "https://github.com/Peteroooooooo/remote-control/releases/download/v1.3.7-rc.1/remote-control-ios-unsigned.ipa": {
+   "bundle": "com.rc.ios",
+   "date": "2026-12-20T19:57:43Z",
+   "minOS": "16.0",
+   "name": "Remote Control",
+   "stamp": [
+    5558545,
+    "2026-12-20T19:23:36Z",
+    "2026-12-20T19:57:43Z"
+   ],
+   "version": "1.3.7-rc.1"
+  },
+  "https://github.com/Peteroooooooo/remote-control/releases/download/v1.5.0/remote-control-ios-unsigned.ipa": {
+   "bundle": "com.rc.ios",
+   "date": "2026-12-23T14:51:03Z",
+   "minOS": "16.0",
+   "name": "Remote Control",
+   "stamp": [
+    8404965,
+    "2026-12-23T13:05:42Z",
+    "2026-12-23T14:51:03Z"
+   ],
+   "version": "1.5.0"
   },
   "https://github.com/Pilipala9919/MarcoMovie/releases/download/appletv-v0.2.1/MarcoMovie-0.2.1-appletv-unsigned.ipa": {
    "bundle": "com.pilipala.marcoMovie.tv",
@@ -4284,6 +4356,18 @@
    ],
    "version": "1.10.2"
   },
+  "https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.10.3/ApexDrama-1.10.3_ios_unsigned.ipa": {
+   "bundle": "com.apex.apexduanju",
+   "date": "2026-12-23T16:50:30Z",
+   "minOS": "15.0",
+   "name": "Apexduanju",
+   "stamp": [
+    21907514,
+    "2026-12-23T16:50:30Z",
+    "2026-12-23T16:50:18Z"
+   ],
+   "version": "1.10.3"
+  },
   "https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.7.4/ApexDrama-1.7.4_ios_unsigned.ipa": {
    "bundle": "com.apex.apexduanju",
    "date": "2026-12-03T03:35:30Z",
@@ -4860,6 +4944,42 @@
    ],
    "version": "3.3.6"
   },
+  "https://github.com/Tigerest/Tigerest-Theater/releases/download/v3.3.7/TigerestTheater-3.3.7-tvos.ipa": {
+   "bundle": "top.tigerest.theater.tv",
+   "date": "2026-12-23T08:34:09Z",
+   "minOS": "26.0",
+   "name": "大河影院",
+   "stamp": [
+    38426166,
+    "2026-12-23T08:34:09Z",
+    "2026-12-23T08:26:20Z"
+   ],
+   "version": "3.3.7"
+  },
+  "https://github.com/Tigerest/Tigerest-Theater/releases/download/v3.3.7/TigerestTheater-3.3.7-universal.ipa": {
+   "bundle": "top.tigerest.theater.universal",
+   "date": "2026-12-23T08:34:09Z",
+   "minOS": "26.0",
+   "name": "大河影院",
+   "stamp": [
+    60933757,
+    "2026-12-23T08:34:09Z",
+    "2026-12-23T08:26:19Z"
+   ],
+   "version": "3.3.7"
+  },
+  "https://github.com/Tigerest/Tigerest-Theater/releases/download/v3.3.8/TigerestTheater-3.3.8-universal.ipa": {
+   "bundle": "top.tigerest.theater.universal",
+   "date": "2026-12-23T22:49:27Z",
+   "minOS": "26.0",
+   "name": "大河影院",
+   "stamp": [
+    60971230,
+    "2026-12-23T22:49:27Z",
+    "2026-12-23T22:11:58Z"
+   ],
+   "version": "3.3.8"
+  },
   "https://github.com/TouchFriend/BiliBiliMApp/releases/download/3.0.0/BiliBiliMApp_8.89.0.v3.0.0.ipa": {
    "bundle": "tv.danmaku.bilianime",
    "date": "2026-05-31T05:46:55Z",
@@ -5174,15 +5294,15 @@
   },
   "https://github.com/YDERO3452/iOS-ADb/releases/download/latest/AdbToolkit.ipa": {
    "bundle": "com.ydero3452.adbtoolkit",
-   "date": "2026-12-19T11:43:31Z",
+   "date": "2026-12-23T14:25:28Z",
    "minOS": "17.0",
    "name": "Adb Toolkit",
    "stamp": [
-    84178119,
-    "2026-12-19T11:43:31Z",
-    "2026-12-19T11:43:30Z"
+    84181743,
+    "2026-12-23T14:25:28Z",
+    "2026-12-23T14:25:27Z"
    ],
-   "version": "5.3.4"
+   "version": "5.3.6"
   },
   "https://github.com/YDERO3452/iOS-ADb/releases/download/v5.0.96/AdbToolkit-5.0.96-unsigned.ipa": {
    "bundle": "com.example.PingTou",
@@ -5424,6 +5544,42 @@
    ],
    "version": "1.3.77"
   },
+  "https://github.com/a54731037/HG-ios/releases/download/v1.3.78-112/Hongguo-1.3.78-112-unsigned.ipa": {
+   "bundle": "com.kapul.hongguo",
+   "date": "2026-12-23T02:32:24Z",
+   "minOS": "17.0",
+   "name": "红果果",
+   "stamp": [
+    10247668,
+    "2026-12-23T02:32:24Z",
+    "2026-12-23T02:32:22Z"
+   ],
+   "version": "1.3.78"
+  },
+  "https://github.com/a54731037/HG-ios/releases/download/v1.3.79-113/Hongguo-1.3.79-113-unsigned.ipa": {
+   "bundle": "com.kapul.hongguo",
+   "date": "2026-12-23T10:03:10Z",
+   "minOS": "17.0",
+   "name": "红果果",
+   "stamp": [
+    10318197,
+    "2026-12-23T10:03:10Z",
+    "2026-12-23T10:03:09Z"
+   ],
+   "version": "1.3.79"
+  },
+  "https://github.com/a54731037/HG-ios/releases/download/v1.3.80-114/Hongguo-1.3.80-114-unsigned.ipa": {
+   "bundle": "com.kapul.hongguo",
+   "date": "2026-12-23T11:57:02Z",
+   "minOS": "17.0",
+   "name": "红果果",
+   "stamp": [
+    10324504,
+    "2026-12-23T11:57:02Z",
+    "2026-12-23T11:57:01Z"
+   ],
+   "version": "1.3.80"
+  },
   "https://github.com/a54731037/hongguo-ios-releases/releases/download/v1.3.59-93/Hongguo-1.3.59-93-unsigned.ipa": {
    "bundle": "com.kapul.hongguo",
    "date": "2026-12-04T05:27:03Z",
@@ -5568,6 +5724,18 @@
    ],
    "version": "3.0.1"
   },
+  "https://github.com/aiyakuaile/easy_tv_live/releases/download/3.0.2/easyTV-3.0.2.ipa": {
+   "bundle": "com.aiyakuaile.tvlive",
+   "date": "2026-12-23T17:05:25Z",
+   "minOS": "15.6",
+   "name": "极简TV",
+   "stamp": [
+    17991851,
+    "2026-12-23T17:05:25Z",
+    "2026-12-23T17:05:19Z"
+   ],
+   "version": "3.0.2"
+  },
   "https://github.com/ant-video/ant-video/releases/download/2.0.1/ant_video.ipa": {
    "bundle": "com.leospring.flutter_ant_video",
    "date": "2026-08-29T13:17:20Z",
@@ -5606,25 +5774,25 @@
   },
   "https://github.com/apache/maka/releases/download/nightly-previous/Maka-nightly-ios-arm64.ipa": {
    "bundle": "org.apache.maka.ios",
-   "date": "2026-12-22T23:12:14Z",
+   "date": "2026-12-23T17:55:23Z",
    "minOS": "15.0",
    "name": "Maka",
    "stamp": [
-    26695885,
-    "2026-12-22T23:12:14Z",
-    "2026-12-22T23:11:43Z"
+    28544951,
+    "2026-12-23T17:55:23Z",
+    "2026-12-23T17:54:23Z"
    ],
    "version": "0.4.0"
   },
   "https://github.com/apache/maka/releases/download/nightly/Maka-nightly-ios-arm64.ipa": {
    "bundle": "org.apache.maka.ios",
-   "date": "2026-12-22T23:12:43Z",
+   "date": "2026-12-23T17:56:01Z",
    "minOS": "15.0",
    "name": "Maka",
    "stamp": [
-    28504803,
-    "2026-12-22T23:12:43Z",
-    "2026-12-22T23:12:21Z"
+    28582881,
+    "2026-12-23T17:56:01Z",
+    "2026-12-23T17:55:35Z"
    ],
    "version": "0.4.0"
   },
@@ -6168,6 +6336,18 @@
    ],
    "version": "3.1.4"
   },
+  "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.5/Breeze-iOS-v3.1.5.ipa": {
+   "bundle": "com.zephyr.breeze",
+   "date": "2026-12-23T10:23:15Z",
+   "minOS": "15.0",
+   "name": "Breeze",
+   "stamp": [
+    29619872,
+    "2026-12-23T10:23:15Z",
+    "2026-12-23T10:23:13Z"
+   ],
+   "version": "3.1.5"
+  },
   "https://github.com/c344579765/guoapp/releases/download/app-v0.2.64-72/hongguojian-0.2.64%2B72-ios-unsigned.ipa": {
    "bundle": "com.duanju.duanjuApp",
    "date": "2026-10-09T13:49:04Z",
@@ -6492,6 +6672,30 @@
    ],
    "version": "1.0.207"
   },
+  "https://github.com/ch6vip/novel-sound/releases/download/preview/fqapp-ios-v1.0.208-unsigned.ipa": {
+   "bundle": "com.fqapp.fqapp",
+   "date": "2026-12-23T17:44:41Z",
+   "minOS": "15.0",
+   "name": "什锦铺",
+   "stamp": [
+    39950400,
+    "2026-12-23T17:44:41Z",
+    "2026-12-23T17:44:34Z"
+   ],
+   "version": "1.0.208"
+  },
+  "https://github.com/ch6vip/novel-sound/releases/download/v1.0.208/fqapp-ios-v1.0.208-unsigned.ipa": {
+   "bundle": "com.fqapp.fqapp",
+   "date": "2026-12-23T13:17:21Z",
+   "minOS": "15.0",
+   "name": "什锦铺",
+   "stamp": [
+    39904990,
+    "2026-12-23T13:17:21Z",
+    "2026-12-23T13:17:17Z"
+   ],
+   "version": "1.0.208"
+  },
   "https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa": {
    "bundle": "thewonderofyou.Feather",
    "date": "2026-12-09T05:49:34Z",
@@ -6815,6 +7019,30 @@
     "2026-12-22T14:21:32Z"
    ],
    "version": "0.6.2"
+  },
+  "https://github.com/debpalash/VoiceStudio/releases/download/v0.6.3-beta.1/VoiceStudio-0.6.3-beta.1-ios-unsigned.ipa": {
+   "bundle": "sh.voicestudio.mobile",
+   "date": "2026-12-23T04:04:57Z",
+   "minOS": "17.0",
+   "name": "VoiceStudio",
+   "stamp": [
+    28658614,
+    "2026-12-23T04:04:57Z",
+    "2026-12-23T04:04:16Z"
+   ],
+   "version": "0.6.3"
+  },
+  "https://github.com/debpalash/VoiceStudio/releases/download/v0.6.3-beta.2/VoiceStudio-0.6.3-beta.2-ios-unsigned.ipa": {
+   "bundle": "sh.voicestudio.mobile",
+   "date": "2026-12-23T13:30:53Z",
+   "minOS": "17.0",
+   "name": "VoiceStudio",
+   "stamp": [
+    28692818,
+    "2026-12-23T13:30:53Z",
+    "2026-12-23T13:30:03Z"
+   ],
+   "version": "0.6.3"
   },
   "https://github.com/dudt/HongGuoFree/releases/download/v1.0.0-build34/HongGuoFree-1.0.0-34-unsigned.ipa": {
    "bundle": "com.hongguofree.app",
@@ -7380,6 +7608,18 @@
    ],
    "version": "1.0.36.1"
   },
+  "https://github.com/feyakit/iDuanJu/releases/download/v1.0.38.0-android/iDuanJu-1.0.38.0-unsigned.ipa": {
+   "bundle": "app.iduanju",
+   "date": "2026-12-23T08:48:04Z",
+   "minOS": "16.0",
+   "name": "i短剧",
+   "stamp": [
+    55775727,
+    "2026-12-23T08:32:19Z",
+    "2026-12-23T08:48:04Z"
+   ],
+   "version": "1.0.38.0"
+  },
   "https://github.com/frs0n/placard/releases/download/v2.0.1/placard-v2.0.1-unsigned.ipa": {
    "bundle": "me.ssus.placard",
    "date": "2026-11-13T15:35:54Z",
@@ -7545,6 +7785,18 @@
     32639879,
     "2026-12-20T06:47:09Z",
     "2026-12-20T06:46:16Z"
+   ],
+   "version": "0.9.0"
+  },
+  "https://github.com/gstory0404/Cinetry/releases/download/0.9.0.5/Cinetry_0.9.0.5%2B54_ios.ipa": {
+   "bundle": "com.gstory.cinetry",
+   "date": "2026-12-23T08:25:12Z",
+   "minOS": "15.0",
+   "name": "Cinetry",
+   "stamp": [
+    32676332,
+    "2026-12-23T08:25:12Z",
+    "2026-12-23T08:09:51Z"
    ],
    "version": "0.9.0"
   },
@@ -7799,6 +8051,18 @@
     "2026-12-22T06:50:02Z"
    ],
    "version": "0.31.316"
+  },
+  "https://github.com/gybeyond1/Veyra/releases/download/v0.31.317/Veyra-iOS-0.31.317.ipa": {
+   "bundle": "com.veyra.gybeyond.ios",
+   "date": "2026-12-23T17:34:43Z",
+   "minOS": "15.0",
+   "name": "Veyra",
+   "stamp": [
+    3633165,
+    "2026-12-23T17:17:58Z",
+    "2026-12-23T17:34:43Z"
+   ],
+   "version": "0.31.317"
   },
   "https://github.com/haikiseven/SwiftPili/releases/download/nightly-develop/SwiftPili-nightly-develop.ipa": {
    "bundle": "com.swiftpili.app",
@@ -8604,6 +8868,18 @@
    ],
    "version": "2.2.1"
   },
+  "https://github.com/lemonteaau/PiliPlus/releases/download/v2.2.1-fork.5926/PiliPlus-custom-ios-unsigned.ipa": {
+   "bundle": "com.lemontea.piliplus",
+   "date": "2026-12-23T13:40:53Z",
+   "minOS": "15.0",
+   "name": "PiliPlus",
+   "stamp": [
+    25304150,
+    "2026-12-23T13:40:53Z",
+    "2026-12-23T13:40:26Z"
+   ],
+   "version": "2.2.1"
+  },
   "https://github.com/linroid/Ketch/releases/download/v0.10.1/ketch-ios-0.10.1.ipa": {
    "bundle": "com.linroid.ketch.app",
    "date": "2026-10-20T10:26:25Z",
@@ -9348,6 +9624,18 @@
    ],
    "version": "0.4.12"
   },
+  "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.13/mydouyin-ios-0.4.13-unsigned.ipa": {
+   "bundle": "dev.margbug.mydouyin.ios",
+   "date": "2026-12-23T09:22:50Z",
+   "minOS": "15.0",
+   "name": "MyDouyin",
+   "stamp": [
+    17674596,
+    "2026-12-23T09:22:50Z",
+    "2026-12-23T09:22:46Z"
+   ],
+   "version": "0.4.13"
+  },
   "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.2/mydouyin-ios-0.4.2-unsigned.ipa": {
    "bundle": "dev.margbug.mydouyin.ios",
    "date": "2026-12-17T13:50:34Z",
@@ -9708,6 +9996,18 @@
    ],
    "version": "0.16.2"
   },
+  "https://github.com/moeru-ai/airi/releases/download/v0.17.0/AIRI-0.17.0_.41.-ios.ipa": {
+   "bundle": "ai.moeru.airi-pocket",
+   "date": "2026-12-23T17:55:57Z",
+   "minOS": "15.0",
+   "name": "AIRI",
+   "stamp": [
+    188116477,
+    "2026-12-23T17:43:01Z",
+    "2026-12-23T17:55:57Z"
+   ],
+   "version": "0.17.0"
+  },
   "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.13-release/STV-1.0.13b14-unsigned.ipa": {
    "bundle": "com.local.STV",
    "date": "2026-12-04T12:05:11Z",
@@ -9996,6 +10296,18 @@
    ],
    "version": "1.0.37"
   },
+  "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.38-release/STV-1.0.38b39-unsigned.ipa": {
+   "bundle": "com.local.STV",
+   "date": "2026-12-23T06:35:37Z",
+   "minOS": "16.0",
+   "name": "i短剧",
+   "stamp": [
+    55813536,
+    "2026-12-23T06:35:37Z",
+    "2026-12-23T06:35:32Z"
+   ],
+   "version": "1.0.38"
+  },
   "https://github.com/netdoc1978/JiangHaoHuai-TV/releases/download/v2.23.2/JiangHaoHuaiTV-iPad-unsigned.ipa": {
    "bundle": "cn.jianghaohuai.tv",
    "date": "2026-11-16T06:45:13Z",
@@ -10116,15 +10428,27 @@
    ],
    "version": "1.0.0"
   },
+  "https://github.com/never88gone/THLRedGuo/releases/download/v1.0.0/THLRedLook-1.0.0%2B263571128-ios.ipa": {
+   "bundle": "com.never88gone.redlook",
+   "date": "2026-12-23T03:41:44Z",
+   "minOS": "15.1",
+   "name": "糖葫芦Haw",
+   "stamp": [
+    48025125,
+    "2026-11-07T15:12:04Z",
+    "2026-12-23T03:41:44Z"
+   ],
+   "version": "1.0.0"
+  },
   "https://github.com/never88gone/THLRedGuo/releases/download/v1.0.0/THLRedLook-1.0.0-tvos-signed.ipa": {
    "bundle": "com.never88gone.redlook",
-   "date": "2026-12-22T11:34:17Z",
+   "date": "2026-12-23T11:14:54Z",
    "minOS": "17.0",
    "name": "糖葫芦HawTF",
    "stamp": [
-    63438344,
+    63476251,
     "2026-11-07T15:12:04Z",
-    "2026-12-22T11:34:17Z"
+    "2026-12-23T11:14:54Z"
    ],
    "version": "1.0.0"
   },
@@ -10320,6 +10644,18 @@
    ],
    "version": "0.13.0"
   },
+  "https://github.com/onekb/OpenUU/releases/download/v0.13.0-exp.6/OpenUU-v0.13.0-exp.6-iOS-unsigned.ipa": {
+   "bundle": "ren.onekb.openuu",
+   "date": "2026-12-23T01:57:05Z",
+   "minOS": "17.0",
+   "name": "OpenUU",
+   "stamp": [
+    13211261,
+    "2026-12-23T01:57:05Z",
+    "2026-12-23T01:56:31Z"
+   ],
+   "version": "0.13.0"
+  },
   "https://github.com/opa334/Dopamine/releases/download/3.0.11/Dopamine.ipa": {
    "bundle": "com.opa334.Dopamine",
    "date": "2026-10-12T22:56:06Z",
@@ -10391,6 +10727,18 @@
     "2026-11-18T09:08:34Z"
    ],
    "version": "6.4.1"
+  },
+  "https://github.com/open-ani/animeko/releases/download/v6.5.0-beta01/ani-6.5.0-beta01.ipa": {
+   "bundle": "org.animeko.animeko",
+   "date": "2026-12-23T11:06:49Z",
+   "minOS": "16.0",
+   "name": "Animeko",
+   "stamp": [
+    48482842,
+    "2026-12-23T11:06:49Z",
+    "2026-12-22T09:34:56Z"
+   ],
+   "version": "6.5.0"
   },
   "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.6.8/AnimeFlow-ios-2.6.8.ipa": {
    "bundle": "com.ligg.animeflow",
@@ -10860,6 +11208,18 @@
    ],
    "version": "1.3.16"
   },
+  "https://github.com/sobranie2406/modureader/releases/download/v1.3.17/Modu-1.3.17-ios-arm64.ipa": {
+   "bundle": "com.modu.reader",
+   "date": "2026-12-23T14:34:50Z",
+   "minOS": "16.0",
+   "name": "Modu",
+   "stamp": [
+    59583798,
+    "2026-12-23T14:34:50Z",
+    "2026-12-23T14:34:44Z"
+   ],
+   "version": "1.3.17"
+  },
   "https://github.com/sourin-app/sourin/releases/download/v1.4.0-ios-rc1/sourin-ios-v1.4.0-ios-rc1-unsigned.ipa": {
    "bundle": "app.sourin.sourinSpike",
    "date": "2026-12-16T21:48:11Z",
@@ -11147,6 +11507,18 @@
     "2026-12-21T16:02:15Z"
    ],
    "version": "0.5.7"
+  },
+  "https://github.com/sqlpxc/airhand/releases/download/v0.5.8/Airhand_0.5.8_ios-unsigned.ipa": {
+   "bundle": "app.airhand.ios",
+   "date": "2026-12-23T14:14:16Z",
+   "minOS": "17.0",
+   "name": "Airhand",
+   "stamp": [
+    7901032,
+    "2026-12-23T14:14:16Z",
+    "2026-12-23T14:14:09Z"
+   ],
+   "version": "0.5.8"
   },
   "https://github.com/sunweike/VisionMPV/releases/download/mobile-v1.38.13/VisionMPV-iOS-arm64-v1.38.13-unsigned.ipa": {
    "bundle": "com.visionmpv.visionMpvMobile",
@@ -11781,6 +12153,18 @@
     16137522,
     "2026-12-22T06:30:01Z",
     "2026-12-22T06:29:14Z"
+   ],
+   "version": "2.2.4"
+  },
+  "https://github.com/try2love/codex-mobile-bridge/releases/download/v2.2.4-preview.3/Codex-Mobile-Bridge-2.2.4-preview.3-iOS-unsigned.ipa": {
+   "bundle": "io.github.try2love.codexbridge.preview",
+   "date": "2026-12-23T19:59:00Z",
+   "minOS": "15.0",
+   "name": "Codex Bridge",
+   "stamp": [
+    16153824,
+    "2026-12-23T19:59:00Z",
+    "2026-12-23T19:57:43Z"
    ],
    "version": "2.2.4"
   },
@@ -13248,6 +13632,18 @@
    ],
    "version": "1.2.14"
   },
+  "https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.15/WoTV-iOS-universal-1.2.15.ipa": {
+   "bundle": "com.example.tvboxFlutter",
+   "date": "2026-12-23T05:32:03Z",
+   "minOS": "15.0",
+   "name": "悠视界",
+   "stamp": [
+    32977890,
+    "2026-12-23T05:32:03Z",
+    "2026-12-23T05:31:35Z"
+   ],
+   "version": "1.2.15"
+  },
   "https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.2/WoTV-iOS-universal-1.2.2.ipa": {
    "bundle": "com.example.tvboxFlutter",
    "date": "2026-12-11T13:24:05Z",
@@ -13535,6 +13931,18 @@
     "2026-12-21T15:28:43Z"
    ],
    "version": "0.3.3"
+  },
+  "https://github.com/ybblab/DD-Remote/releases/download/v0.4.0/DD-Remote-Controller-0.4.0-ios.ipa": {
+   "bundle": "com.ybblab.ddremote.controller",
+   "date": "2026-12-23T14:34:54Z",
+   "minOS": "16.0",
+   "name": "DD-Remote",
+   "stamp": [
+    10800912,
+    "2026-12-23T14:34:54Z",
+    "2026-12-23T14:34:17Z"
+   ],
+   "version": "0.4.0"
   },
   "https://github.com/yc2334756386-tech/Dou-Lite/releases/download/v0.22.6/DouGlass-0.22.6-unsigned.ipa": {
    "bundle": "io.github.yc2334756386.douglass",
@@ -14243,6 +14651,18 @@
     "2026-12-21T13:01:22Z"
    ],
    "version": "3.9.2"
+  },
+  "https://github.com/zxsos/HGhubX/releases/download/v3.9.3/HGhubX_3.9.3_ios.ipa": {
+   "bundle": "com.hghubx.app",
+   "date": "2026-12-23T01:06:10Z",
+   "minOS": "15.0",
+   "name": "HGhubX",
+   "stamp": [
+    8208212,
+    "2026-12-23T01:06:10Z",
+    "2026-12-23T01:06:07Z"
+   ],
+   "version": "3.9.3"
   },
   "https://github.com/zxxf18/luoye-artboard/releases/download/v1.12.0/ios-ipad-unsigned-v1.12.0.ipa": {
    "bundle": "cn.com.yebuluo.luoyeartboard",
