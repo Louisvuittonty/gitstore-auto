@@ -528,6 +528,18 @@
    ],
    "version": "3.3.0"
   },
+  "https://github.com/81199000/DouDuo/releases/download/v3.4.0/DouDuo-3.4.0-unsigned.ipa": {
+   "bundle": "me.rrmm.douduo",
+   "date": "2026-12-31T16:13:59Z",
+   "minOS": "26.0",
+   "name": "抖多",
+   "stamp": [
+    25406829,
+    "2026-12-31T16:13:28Z",
+    "2026-12-31T16:13:59Z"
+   ],
+   "version": "3.4.0"
+  },
   "https://github.com/AimesSoft/NipaPlay-Reload/releases/download/v1.11.12/NipaPlay-1.11.12-tvOS-arm64-sideload.ipa": {
    "bundle": "com.aimessoft.nipaplay.tvos",
    "date": "2026-11-20T13:13:02Z",
@@ -731,6 +743,18 @@
     "2026-12-26T15:58:07Z"
    ],
    "version": "0.8.2"
+  },
+  "https://github.com/Amamiya23/Lilt/releases/download/v0.8.3/lilt-0.8.3-ios-arm64.ipa": {
+   "bundle": "dev.amamiya.qqmusic",
+   "date": "2026-12-31T07:45:46Z",
+   "minOS": "17.0",
+   "name": "Lilt",
+   "stamp": [
+    10694978,
+    "2026-12-31T07:45:46Z",
+    "2026-12-31T07:43:49Z"
+   ],
+   "version": "0.8.3"
   },
   "https://github.com/Aminark/legado-ios/releases/download/v0.1.18/legado-ios-v0.1.18-build33-unsigned.ipa": {
    "bundle": "com.epiboly.legado",
@@ -1716,6 +1740,18 @@
    ],
    "version": "0.5.7-pre"
   },
+  "https://github.com/Costben/BiliCO/releases/download/v0.6.0/BiliCO-0.6.0-unsigned.ipa": {
+   "bundle": "erl.bilico",
+   "date": "2026-12-31T09:53:31Z",
+   "minOS": "17.0",
+   "name": "BiliCO",
+   "stamp": [
+    28648652,
+    "2026-12-31T09:53:31Z",
+    "2026-12-31T09:53:28Z"
+   ],
+   "version": "0.6.0"
+  },
   "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.18.5/VeneraNext-ios-1.18.5%2B254.ipa": {
    "bundle": "com.github.cyrilpeng.veneranext",
    "date": "2026-11-25T04:24:33Z",
@@ -1799,6 +1835,18 @@
     "2026-12-22T12:13:37Z"
    ],
    "version": "1.21.0"
+  },
+  "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.22.0/VeneraNext-ios-1.22.0%2B261.ipa": {
+   "bundle": "com.github.cyrilpeng.veneranext",
+   "date": "2026-12-31T16:01:29Z",
+   "minOS": "14.0",
+   "name": "VeneraNext",
+   "stamp": [
+    22421966,
+    "2026-12-31T16:01:29Z",
+    "2026-12-31T15:59:26Z"
+   ],
+   "version": "1.22.0"
   },
   "https://github.com/DandanLLab/mr/releases/download/v2609125-dev/mr_v2609125_dev_2026-09-12_ios.ipa": {
    "bundle": "com.mr.app",
@@ -1943,6 +1991,18 @@
     "2026-12-14T19:10:17Z"
    ],
    "version": "1.4.40"
+  },
+  "https://github.com/DearLicy/Dramora/releases/download/v1.4.41/Dramora-1.4.41-unsigned.ipa": {
+   "bundle": "com.guomu.huangguo",
+   "date": "2026-12-31T09:56:30Z",
+   "minOS": "14.0",
+   "name": "果幕",
+   "stamp": [
+    14067259,
+    "2026-12-31T09:56:30Z",
+    "2026-12-31T09:56:14Z"
+   ],
+   "version": "1.4.41"
   },
   "https://github.com/Dey410/GardendlessLoader/releases/download/v0.8.2/GardendlessLoader-unsigned-0.8.2.ipa": {
    "bundle": "io.github.dey410.gardendlessloader",
@@ -2135,6 +2195,18 @@
     "2026-11-30T00:49:14Z"
    ],
    "version": "2.0.0"
+  },
+  "https://github.com/GopeedLab/gopeed/releases/download/v2.1.0/Gopeed-v2.1.0-ios.ipa": {
+   "bundle": "com.gopeed.gopeed",
+   "date": "2027-01-01T00:53:34Z",
+   "minOS": "14.0",
+   "name": "Gopeed",
+   "stamp": [
+    41640015,
+    "2027-01-01T00:53:34Z",
+    "2026-12-31T17:29:48Z"
+   ],
+   "version": "2.1.0"
   },
   "https://github.com/JERRY-SYSTEM/BiliMusic/releases/download/v1.3.0/bilimusic-v1.3.0-ios-unsigned.ipa": {
    "bundle": "com.bilimusic.player",
@@ -2592,6 +2664,30 @@
    ],
    "version": "2.8.3"
   },
+  "https://github.com/Kototoro-app/Kototoro/releases/download/v2.8.4/Kototoro-2.8.4-ios-release-unsigned.ipa": {
+   "bundle": "org.skepsun.kototoro.ios",
+   "date": "2026-12-31T07:22:50Z",
+   "minOS": "26.0",
+   "name": "Kototoro",
+   "stamp": [
+    134716663,
+    "2026-12-31T06:36:41Z",
+    "2026-12-31T07:22:50Z"
+   ],
+   "version": "2.8.4"
+  },
+  "https://github.com/Kototoro-app/Kototoro/releases/download/v2.8.5/Kototoro-2.8.5-ios-release-unsigned.ipa": {
+   "bundle": "org.skepsun.kototoro.ios",
+   "date": "2026-12-31T15:44:50Z",
+   "minOS": "26.0",
+   "name": "Kototoro",
+   "stamp": [
+    135070654,
+    "2026-12-31T14:51:51Z",
+    "2026-12-31T15:44:50Z"
+   ],
+   "version": "2.8.5"
+  },
   "https://github.com/L1Xu4n/FocuBili/releases/download/v1.8.1/FocuBili-v1.8.1-ios-unsigned.ipa": {
    "bundle": "com.focubili.app",
    "date": "2026-10-20T17:14:07Z",
@@ -3002,27 +3098,27 @@
   },
   "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa": {
    "bundle": "com.kdt.livecontainer",
-   "date": "2026-12-29T07:48:04Z",
+   "date": "2026-12-31T17:40:17Z",
    "minOS": "15.0",
    "name": "LiveContainer",
    "stamp": [
-    22123736,
-    "2026-12-27T13:27:13Z",
-    "2026-12-29T07:48:04Z"
+    22145596,
+    "2026-12-31T17:40:14Z",
+    "2026-12-31T17:40:17Z"
    ],
-   "version": "3.8.18"
+   "version": "3.8.19"
   },
   "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa": {
    "bundle": "com.kdt.livecontainer",
-   "date": "2026-12-27T13:27:15Z",
+   "date": "2026-12-31T17:40:21Z",
    "minOS": "15.0",
    "name": "LiveContainer",
    "stamp": [
-    3088770,
-    "2026-12-27T13:27:13Z",
-    "2026-12-27T13:27:15Z"
+    3110633,
+    "2026-12-31T17:40:14Z",
+    "2026-12-31T17:40:21Z"
    ],
-   "version": "3.8.18"
+   "version": "3.8.19"
   },
   "https://github.com/MicYou-Dev/MicYou-iOS/releases/download/v1.1.2/MicYou-1.1.2-LiveContainer.ipa": {
    "bundle": "com.chouchiu.micyou",
@@ -3275,6 +3371,18 @@
     "2026-12-18T08:42:51Z"
    ],
    "version": "2.0"
+  },
+  "https://github.com/Null9797/halo-tv/releases/download/assistant-ios-v3.0/HaloTV-Mobile-Assistant-iOS-3.0-unsigned.ipa": {
+   "bundle": "app.halotv.assistant.ios",
+   "date": "2026-12-31T07:50:45Z",
+   "minOS": "16.0",
+   "name": "HaloTV 手机助手",
+   "stamp": [
+    1262592,
+    "2026-12-31T07:50:45Z",
+    "2026-12-31T07:49:46Z"
+   ],
+   "version": "3.0"
   },
   "https://github.com/Null9797/halo-tv/releases/download/v4.3-halo/HaloTV-Mobile-Assistant-iOS-1.0-unsigned.ipa": {
    "bundle": "app.halotv.assistant.ios",
@@ -4019,6 +4127,18 @@
     "2026-12-30T07:32:38Z"
    ],
    "version": "2026.12.30"
+  },
+  "https://github.com/POf-L/Fanqie-novel-Downloader/releases/download/unsigned-v2026.12.31-911-r989/FanqieNovelDownloader-2026.12.31-911-Fanqie.Novel.Downloader.ipa": {
+   "bundle": "com.pofl.fanqienoveldownloader",
+   "date": "2026-12-31T09:29:53Z",
+   "minOS": "14.0",
+   "name": "Fanqie Novel Downloader",
+   "stamp": [
+    9575240,
+    "2026-12-31T09:29:53Z",
+    "2026-12-31T09:18:00Z"
+   ],
+   "version": "2026.12.31"
   },
   "https://github.com/POf-L/Fanqie-novel-Downloader/releases/download/unsigned-v2026.12.8-841-r904/FanqieNovelDownloader-2026.12.8-841-Fanqie.Novel.Downloader.ipa": {
    "bundle": "com.pofl.fanqienoveldownloader",
@@ -6360,6 +6480,30 @@
    ],
    "version": "3.5.0"
   },
+  "https://github.com/Tigerest/Tigerest-Theater/releases/download/v3.5.1/TigerestTheater-3.5.1-tvos.ipa": {
+   "bundle": "top.tigerest.theater.tv",
+   "date": "2026-12-31T16:49:38Z",
+   "minOS": "26.0",
+   "name": "大河影院",
+   "stamp": [
+    42340226,
+    "2026-12-31T16:49:38Z",
+    "2026-12-31T16:41:04Z"
+   ],
+   "version": "3.5.1"
+  },
+  "https://github.com/Tigerest/Tigerest-Theater/releases/download/v3.5.1/TigerestTheater-3.5.1-universal.ipa": {
+   "bundle": "top.tigerest.theater.universal",
+   "date": "2026-12-31T16:49:38Z",
+   "minOS": "26.0",
+   "name": "大河影院",
+   "stamp": [
+    84551088,
+    "2026-12-31T16:49:38Z",
+    "2026-12-31T16:40:17Z"
+   ],
+   "version": "3.5.1"
+  },
   "https://github.com/TouchFriend/BiliBiliMApp/releases/download/3.0.0/BiliBiliMApp_8.89.0.v3.0.0.ipa": {
    "bundle": "tv.danmaku.bilianime",
    "date": "2026-05-31T05:46:55Z",
@@ -8124,6 +8268,42 @@
    ],
    "version": "6.7.0"
   },
+  "https://github.com/cake-tech/cake_wallet/releases/download/v6.7.2/Cake_Wallet_v6.7.2.ipa": {
+   "bundle": "com.fotolockr.cakewallet",
+   "date": "2026-12-31T11:35:29Z",
+   "minOS": "15.0",
+   "name": "Cake Wallet",
+   "stamp": [
+    183005457,
+    "2026-12-31T11:35:29Z",
+    "2026-12-31T11:14:45Z"
+   ],
+   "version": "6.7.2"
+  },
+  "https://github.com/cake-tech/cake_wallet/releases/download/v6.7.2/Monero_com_v6.7.2.ipa": {
+   "bundle": "com.cakewallet.monero",
+   "date": "2026-12-31T11:35:29Z",
+   "minOS": "15.0",
+   "name": "Monero.com",
+   "stamp": [
+    85255558,
+    "2026-12-31T11:35:29Z",
+    "2026-12-31T11:13:56Z"
+   ],
+   "version": "6.7.2"
+  },
+  "https://github.com/caochuankuan/PineVault/releases/download/v1.0.10/Songxia-iOS-v1.0.10.ipa": {
+   "bundle": "app.pinevault.client",
+   "date": "2026-12-31T03:33:46Z",
+   "minOS": "15.0",
+   "name": "松匣",
+   "stamp": [
+    9982043,
+    "2026-12-31T03:33:46Z",
+    "2026-12-31T03:33:43Z"
+   ],
+   "version": "1.0.10"
+  },
   "https://github.com/caochuankuan/PineVault/releases/download/v1.0.9/Songxia-iOS-v1.0.9.ipa": {
    "bundle": "app.pinevault.client",
    "date": "2026-09-15T04:31:33Z",
@@ -8318,13 +8498,13 @@
   },
   "https://github.com/ch6vip/novel-sound/releases/download/preview/fqapp-ios-v1.0.209-unsigned.ipa": {
    "bundle": "com.fqapp.fqapp",
-   "date": "2026-12-30T23:31:26Z",
+   "date": "2026-12-31T18:02:51Z",
    "minOS": "15.0",
    "name": "什锦铺",
    "stamp": [
-    43541274,
-    "2026-12-30T23:31:26Z",
-    "2026-12-30T23:30:56Z"
+    43726403,
+    "2026-12-31T18:02:51Z",
+    "2026-12-31T18:02:17Z"
    ],
    "version": "1.0.209"
   },
@@ -8339,6 +8519,18 @@
     "2026-12-23T13:17:17Z"
    ],
    "version": "1.0.208"
+  },
+  "https://github.com/ch6vip/novel-sound/releases/download/v1.0.209/fqapp-ios-v1.0.209-unsigned.ipa": {
+   "bundle": "com.fqapp.fqapp",
+   "date": "2026-12-31T08:30:29Z",
+   "minOS": "15.0",
+   "name": "什锦铺",
+   "stamp": [
+    43621328,
+    "2026-12-31T08:30:29Z",
+    "2026-12-31T08:29:58Z"
+   ],
+   "version": "1.0.209"
   },
   "https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa": {
    "bundle": "thewonderofyou.Feather",
@@ -8495,6 +8687,18 @@
     "2026-12-21T18:38:24Z"
    ],
    "version": "4.3.5"
+  },
+  "https://github.com/concord-net/FlClash/releases/download/v0.9.8-pre.1%2B2/FlClash-0.9.8-pre.1.2-ios-arm64.ipa": {
+   "bundle": "com.follow.clash",
+   "date": "2026-12-31T16:02:25Z",
+   "minOS": "15.0",
+   "name": "FlClash",
+   "stamp": [
+    52978541,
+    "2026-12-31T16:02:18Z",
+    "2026-12-31T16:02:25Z"
+   ],
+   "version": "0.9.8"
   },
   "https://github.com/cwuom/NeriPlayer/releases/download/NeriPlayer-6a810de1f.12271707/NeriPlayer-iOS-preview-6a810de1f.12271707.ipa": {
    "bundle": "moe.ouom.neriplayer",
@@ -9744,6 +9948,18 @@
    ],
    "version": "1.0.2"
   },
+  "https://github.com/gstory0404/Cinetry/releases/download/1.0.3/Cinetry_1.0.3%2B59_ios.ipa": {
+   "bundle": "com.gstory.cinetry",
+   "date": "2026-12-31T14:30:18Z",
+   "minOS": "15.0",
+   "name": "Cinetry",
+   "stamp": [
+    32936359,
+    "2026-12-31T14:30:18Z",
+    "2026-12-31T14:28:35Z"
+   ],
+   "version": "1.0.3"
+  },
   "https://github.com/gybeyond1/Veyra/releases/download/v0.31.238/Veyra-iOS-0.31.238.ipa": {
    "bundle": "com.veyra.gybeyond.ios",
    "date": "2026-12-16T05:34:25Z",
@@ -10188,6 +10404,42 @@
    ],
    "version": "0.31.367"
   },
+  "https://github.com/gybeyond1/Veyra/releases/download/v0.31.375/Veyra-iOS-iPad-0.31.375.ipa": {
+   "bundle": "com.veyra.gybeyond.ios",
+   "date": "2026-12-31T15:18:12Z",
+   "minOS": "15.0",
+   "name": "Veyra",
+   "stamp": [
+    4608573,
+    "2026-12-31T15:18:12Z",
+    "2026-12-31T15:17:50Z"
+   ],
+   "version": "0.31.375"
+  },
+  "https://github.com/gybeyond1/Veyra/releases/download/v0.31.376/Veyra-iOS-iPad-0.31.376.ipa": {
+   "bundle": "com.veyra.gybeyond.ios",
+   "date": "2026-12-31T22:54:09Z",
+   "minOS": "15.0",
+   "name": "Veyra",
+   "stamp": [
+    4609187,
+    "2026-12-31T22:54:09Z",
+    "2026-12-31T22:52:12Z"
+   ],
+   "version": "0.31.376"
+  },
+  "https://github.com/gybeyond1/Veyra/releases/download/v0.31.377/Veyra-iOS-iPad-0.31.377.ipa": {
+   "bundle": "com.veyra.gybeyond.ios",
+   "date": "2026-12-31T22:59:10Z",
+   "minOS": "15.0",
+   "name": "Veyra",
+   "stamp": [
+    4608442,
+    "2026-12-31T22:59:10Z",
+    "2026-12-31T22:57:06Z"
+   ],
+   "version": "0.31.377"
+  },
   "https://github.com/haikiseven/SwiftPili/releases/download/nightly-develop/SwiftPili-nightly-develop.ipa": {
    "bundle": "com.swiftpili.app",
    "date": "2026-12-11T07:34:27Z",
@@ -10202,13 +10454,13 @@
   },
   "https://github.com/haikiseven/SwiftPili/releases/download/nightly/SwiftPili.ipa": {
    "bundle": "com.swiftpili.app",
-   "date": "2026-12-29T23:23:20Z",
+   "date": "2026-12-31T23:29:09Z",
    "minOS": "18.0",
    "name": "SwiftPili",
    "stamp": [
-    61099487,
-    "2026-12-29T23:23:20Z",
-    "2026-12-29T23:23:19Z"
+    61308768,
+    "2026-12-31T23:29:09Z",
+    "2026-12-31T23:29:08Z"
    ],
    "version": "1.1.1"
   },
@@ -10370,15 +10622,15 @@
   },
   "https://github.com/hiddify/hiddify-app/releases/download/draft/Hiddify-iOS.ipa": {
    "bundle": "apple.hiddify.com",
-   "date": "2026-12-30T20:33:53Z",
+   "date": "2026-12-31T23:41:27Z",
    "minOS": "15.5",
    "name": "Hiddify",
    "stamp": [
-    125111615,
-    "2026-12-30T20:33:36Z",
-    "2026-12-30T20:33:53Z"
+    129194803,
+    "2026-12-31T23:40:43Z",
+    "2026-12-31T23:41:27Z"
    ],
-   "version": "6.2.2"
+   "version": "6.4.0"
   },
   "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-iOS.ipa": {
    "bundle": "apple.hiddify.com",
@@ -10499,6 +10751,30 @@
     "2026-12-30T20:32:09Z"
    ],
    "version": "6.2.2"
+  },
+  "https://github.com/hiddify/hiddify-app/releases/download/v6.3.0/Hiddify-iOS.ipa": {
+   "bundle": "apple.hiddify.com",
+   "date": "2026-12-31T20:33:26Z",
+   "minOS": "15.5",
+   "name": "Hiddify",
+   "stamp": [
+    128708488,
+    "2026-12-31T20:33:07Z",
+    "2026-12-31T20:33:26Z"
+   ],
+   "version": "6.3.0"
+  },
+  "https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-iOS.ipa": {
+   "bundle": "apple.hiddify.com",
+   "date": "2026-12-31T23:39:42Z",
+   "minOS": "15.5",
+   "name": "Hiddify",
+   "stamp": [
+    129194803,
+    "2026-12-31T23:39:21Z",
+    "2026-12-31T23:39:42Z"
+   ],
+   "version": "6.4.0"
   },
   "https://github.com/huajideshutiao/legado/releases/download/3.26.090112/legado-3.26.090112-ios-unsigned.ipa": {
    "bundle": "shutiao.reader.release",
@@ -10992,6 +11268,42 @@
    ],
    "version": "0.19.604"
   },
+  "https://github.com/is-hp-is-mad/Flutify/releases/download/v0.19.628-beta/Flutify-v0.19.628-beta-ios-unsigned.ipa": {
+   "bundle": "com.flutify.music.flutifyApp",
+   "date": "2026-12-31T17:46:47Z",
+   "minOS": "15.0",
+   "name": "Flutify",
+   "stamp": [
+    50368806,
+    "2026-12-31T17:46:41Z",
+    "2026-12-31T17:46:47Z"
+   ],
+   "version": "0.19.628"
+  },
+  "https://github.com/is-hp-is-mad/Flutify/releases/download/v1.0.629-beta/Flutify-v1.0.629-beta-ios-unsigned.ipa": {
+   "bundle": "com.flutify.music.flutifyApp",
+   "date": "2027-01-01T00:00:00Z",
+   "minOS": "15.0",
+   "name": "Flutify",
+   "stamp": [
+    50479540,
+    "2027-01-01T00:00:00Z",
+    "2026-12-31T18:17:39Z"
+   ],
+   "version": "1.0.629"
+  },
+  "https://github.com/is-hp-is-mad/Flutify/releases/download/v1.0.629-selftest/Flutify-v1.0.629-selftest-ios-unsigned.ipa": {
+   "bundle": "com.flutify.music.flutifyApp",
+   "date": "2026-12-31T17:58:27Z",
+   "minOS": "15.0",
+   "name": "Flutify",
+   "stamp": [
+    50479550,
+    "2026-12-31T17:25:33Z",
+    "2026-12-31T17:58:27Z"
+   ],
+   "version": "1.0.629"
+  },
   "https://github.com/jiajia2222/Moumusic/releases/download/v1.0.32/Moumusic-unsigned.ipa": {
    "bundle": "com.jiajia2222.moumusic.ios",
    "date": "2026-09-24T13:01:55Z",
@@ -11063,6 +11375,18 @@
     "2026-11-09T09:06:05Z"
    ],
    "version": "1.2"
+  },
+  "https://github.com/kiroswu/hongguo-shortdramabox/releases/download/v0.10.2/ShortDramaBox-v0.10.2-ios-arm64-unsigned.ipa": {
+   "bundle": "cn.shortdramabox.mobile",
+   "date": "2026-12-31T03:38:17Z",
+   "minOS": "15.0",
+   "name": "短剧盒",
+   "stamp": [
+    5600191,
+    "2026-12-31T03:38:17Z",
+    "2026-12-31T03:30:48Z"
+   ],
+   "version": "0.10.2"
   },
   "https://github.com/kunkundi/crossdesk/releases/download/latest/crossdesk-ios-arm64-unsigned-v1.7.10-20261211.ipa": {
    "bundle": "com.chunkdash.crossdesk",
@@ -11280,6 +11604,18 @@
    ],
    "version": "0.1.3"
   },
+  "https://github.com/kuscholar/iDeck/releases/download/v0.2.0-beta.1/iDeck-0.2.0-build810.ipa": {
+   "bundle": "com.kuscholar.ideck.native",
+   "date": "2026-12-31T06:01:52Z",
+   "minOS": "27.0",
+   "name": "iDeck",
+   "stamp": [
+    61517171,
+    "2026-12-31T06:01:52Z",
+    "2026-12-31T06:01:16Z"
+   ],
+   "version": "0.2.0"
+  },
   "https://github.com/lemonteaau/PiliPlus/releases/download/v2.2.1-fork.5869/PiliPlus-custom-ios-unsigned.ipa": {
    "bundle": "com.lemontea.piliplus",
    "date": "2026-11-16T04:35:39Z",
@@ -11385,6 +11721,18 @@
     25244707,
     "2026-12-28T00:40:48Z",
     "2026-12-28T00:40:30Z"
+   ],
+   "version": "2.2.2"
+  },
+  "https://github.com/lemonteaau/PiliPlus/releases/download/v2.2.2-pre3-fork.6017/PiliPlus-custom-ios-unsigned.ipa": {
+   "bundle": "com.lemontea.piliplus",
+   "date": "2026-12-31T00:15:56Z",
+   "minOS": "15.0",
+   "name": "PiliPlus",
+   "stamp": [
+    25500885,
+    "2026-12-30T14:39:07Z",
+    "2026-12-31T00:15:56Z"
    ],
    "version": "2.2.2"
   },
@@ -12408,6 +12756,30 @@
    ],
    "version": "0.4.24"
   },
+  "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.25/mydouyin-ios-0.4.25-unsigned.ipa": {
+   "bundle": "dev.margbug.mydouyin.ios",
+   "date": "2026-12-31T05:55:41Z",
+   "minOS": "15.0",
+   "name": "MyDouyin",
+   "stamp": [
+    23171093,
+    "2026-12-31T05:55:41Z",
+    "2026-12-31T05:55:35Z"
+   ],
+   "version": "0.4.25"
+  },
+  "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.26/mydouyin-ios-0.4.26-unsigned.ipa": {
+   "bundle": "dev.margbug.mydouyin.ios",
+   "date": "2026-12-31T15:16:14Z",
+   "minOS": "15.0",
+   "name": "MyDouyin",
+   "stamp": [
+    23202543,
+    "2026-12-31T15:16:14Z",
+    "2026-12-31T15:15:35Z"
+   ],
+   "version": "0.4.26"
+  },
   "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.3/mydouyin-ios-0.4.3-unsigned.ipa": {
    "bundle": "dev.margbug.mydouyin.ios",
    "date": "2026-12-18T04:38:14Z",
@@ -13224,6 +13596,42 @@
    ],
    "version": "0.2.1"
   },
+  "https://github.com/net900/freeplayer/releases/download/v0.3.1/FreePlayer-iOS-unsigned.ipa": {
+   "bundle": "cn.freeplayer.mini",
+   "date": "2026-12-31T11:13:50Z",
+   "minOS": "17.0",
+   "name": "FreePlayer Mini",
+   "stamp": [
+    8813840,
+    "2026-12-31T11:13:50Z",
+    "2026-12-31T11:13:37Z"
+   ],
+   "version": "0.3.1"
+  },
+  "https://github.com/net900/freeplayer/releases/download/v0.3.2/FreePlayer-iOS-unsigned.ipa": {
+   "bundle": "cn.freeplayer.mini",
+   "date": "2026-12-31T13:01:28Z",
+   "minOS": "17.0",
+   "name": "FreePlayer Mini",
+   "stamp": [
+    8814893,
+    "2026-12-31T13:01:28Z",
+    "2026-12-31T13:01:18Z"
+   ],
+   "version": "0.3.2"
+  },
+  "https://github.com/net900/freeplayer/releases/download/v0.3.3/FreePlayer-iOS-unsigned.ipa": {
+   "bundle": "cn.freeplayer.mini",
+   "date": "2026-12-31T20:55:59Z",
+   "minOS": "17.0",
+   "name": "FreePlayer Mini",
+   "stamp": [
+    8814897,
+    "2026-12-31T20:55:59Z",
+    "2026-12-31T20:55:46Z"
+   ],
+   "version": "0.3.3"
+  },
   "https://github.com/netdoc1978/JiangHaoHuai-TV/releases/download/v2.23.2/JiangHaoHuaiTV-iPad-unsigned.ipa": {
    "bundle": "cn.jianghaohuai.tv",
    "date": "2026-11-16T06:45:13Z",
@@ -13692,6 +14100,18 @@
    ],
    "version": "0.13.1"
   },
+  "https://github.com/onekb/OpenUU/releases/download/v0.14.0-exp.2/OpenUU-v0.14.0-exp.2-iOS-unsigned.ipa": {
+   "bundle": "ren.onekb.openuu",
+   "date": "2026-12-31T06:29:44Z",
+   "minOS": "17.0",
+   "name": "OpenUU",
+   "stamp": [
+    13393840,
+    "2026-12-31T06:29:44Z",
+    "2026-12-31T06:29:26Z"
+   ],
+   "version": "0.14.0"
+  },
   "https://github.com/opa334/Dopamine/releases/download/3.0.11/Dopamine.ipa": {
    "bundle": "com.opa334.Dopamine",
    "date": "2026-10-12T22:56:06Z",
@@ -14028,6 +14448,18 @@
    ],
    "version": "2.3.1"
   },
+  "https://github.com/qucomic/ikan_source/releases/download/v2.4.0/Ikan-unsigned.ipa": {
+   "bundle": "org.ikanapp.ikan",
+   "date": "2026-12-31T07:36:04Z",
+   "minOS": "15.0",
+   "name": "爱看",
+   "stamp": [
+    25181699,
+    "2026-12-31T05:12:49Z",
+    "2026-12-31T07:36:04Z"
+   ],
+   "version": "2.4.0"
+  },
   "https://github.com/raoxwup/haka_comic/releases/download/1.2.10/no-codesign-ios-v1.2.10.ipa": {
    "bundle": "com.github.raoxwup.hakacomic",
    "date": "2026-12-27T13:23:18Z",
@@ -14351,6 +14783,18 @@
     "2026-12-26T01:15:43Z"
    ],
    "version": "1.3.18"
+  },
+  "https://github.com/sobranie2406/modureader/releases/download/v1.3.19/Modu-1.3.19-ios-arm64.ipa": {
+   "bundle": "com.modu.reader",
+   "date": "2026-12-31T01:45:53Z",
+   "minOS": "16.0",
+   "name": "Modu",
+   "stamp": [
+    59769050,
+    "2026-12-31T01:45:53Z",
+    "2026-12-31T01:45:30Z"
+   ],
+   "version": "1.3.19"
   },
   "https://github.com/sourin-app/sourin/releases/download/v1.4.0-ios-rc1/sourin-ios-v1.4.0-ios-rc1-unsigned.ipa": {
    "bundle": "app.sourin.sourinSpike",
@@ -15168,6 +15612,18 @@
    ],
    "version": "1.39.6"
   },
+  "https://github.com/sunweike/VisionMPV/releases/download/v1.39.7/VisionMPV-iOS-arm64-v1.39.7-unsigned.ipa": {
+   "bundle": "com.visionmpv.visionMpvMobile",
+   "date": "2026-12-31T12:22:26Z",
+   "minOS": "15.0",
+   "name": "视界 MPV",
+   "stamp": [
+    71386845,
+    "2026-12-31T12:22:26Z",
+    "2026-12-31T12:20:22Z"
+   ],
+   "version": "1.39.7"
+  },
   "https://github.com/swipt-automation/swipt/releases/download/nightly/Swipt.ipa": {
    "bundle": "io.nekohasekai.swipt",
    "date": "2026-12-25T18:04:32Z",
@@ -15515,6 +15971,18 @@
     "2026-12-29T12:04:53Z"
    ],
    "version": "2.2.4"
+  },
+  "https://github.com/try2love/codex-mobile-bridge/releases/download/v2.2.5/Codex-Mobile-Bridge-2.2.5-iOS-unsigned.ipa": {
+   "bundle": "io.github.try2love.codexbridge.preview",
+   "date": "2026-12-31T21:40:42Z",
+   "minOS": "15.0",
+   "name": "Codex Bridge",
+   "stamp": [
+    18744371,
+    "2026-12-31T21:40:42Z",
+    "2026-12-31T21:39:49Z"
+   ],
+   "version": "2.2.5"
   },
   "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.15.4/HentaiPark-0.15.4-85-ios-arm64-unsigned.ipa": {
    "bundle": "com.hentaipark.hentaiPark",
@@ -16488,6 +16956,30 @@
    ],
    "version": "1.7.0"
   },
+  "https://github.com/upchr/meow/releases/download/release-v1.8.1/Meow-unsigned.ipa": {
+   "bundle": "com.meow.player.ios",
+   "date": "2026-12-31T08:48:41Z",
+   "minOS": "15.0",
+   "name": "Meow",
+   "stamp": [
+    112540533,
+    "2026-12-31T08:48:41Z",
+    "2026-12-31T07:46:24Z"
+   ],
+   "version": "1.8.1"
+  },
+  "https://github.com/upchr/meow/releases/download/release-v1.8.1/MeowTV_03_ios_1.8.1.ipa": {
+   "bundle": "com.meow.player.ios",
+   "date": "2026-12-31T08:48:41Z",
+   "minOS": "15.0",
+   "name": "Meow",
+   "stamp": [
+    112540533,
+    "2026-12-31T08:48:41Z",
+    "2026-12-31T07:46:14Z"
+   ],
+   "version": "1.8.1"
+  },
   "https://github.com/utmapp/UTM/releases/download/v5.0.8/UTM-HV.ipa": {
    "bundle": "com.utmapp.UTM",
    "date": "2026-10-17T03:20:29Z",
@@ -16895,6 +17387,18 @@
     "2026-12-30T20:50:29Z"
    ],
    "version": "0.2.2"
+  },
+  "https://github.com/vibex-ai/vibex/releases/download/v0.2.3/vibex-0.2.3-ios-unsigned.ipa": {
+   "bundle": "ai.vibex.mobile",
+   "date": "2026-12-31T20:44:29Z",
+   "minOS": "17.0",
+   "name": "Vibex",
+   "stamp": [
+    33317969,
+    "2026-12-31T20:44:29Z",
+    "2026-12-31T20:43:54Z"
+   ],
+   "version": "0.2.3"
   },
   "https://github.com/wa1028/LXserver-iOS-client/releases/download/1.0.8/LXserver-iOS-client.v1.0.8.ipa": {
    "bundle": "com.lxmusic.client",
@@ -17460,6 +17964,18 @@
    ],
    "version": "1.2.23"
   },
+  "https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.25/WoTV-iOS-universal-1.2.25.ipa": {
+   "bundle": "com.example.tvboxFlutter",
+   "date": "2026-12-31T10:28:48Z",
+   "minOS": "15.0",
+   "name": "悠视界",
+   "stamp": [
+    33205719,
+    "2026-12-31T10:28:48Z",
+    "2026-12-31T10:28:18Z"
+   ],
+   "version": "1.2.25"
+  },
   "https://github.com/wuzhenghua-xijiang/wotv-releases/releases/download/v1.2.3/WoTV-iOS-universal-1.2.3.ipa": {
    "bundle": "com.example.tvboxFlutter",
    "date": "2026-12-11T13:58:10Z",
@@ -17628,6 +18144,78 @@
    ],
    "version": "5.9.0"
   },
+  "https://github.com/wzgrx/PureLive/releases/download/v6.1.2/PureLive-6.1.2-6103-ios-trollstore.ipa": {
+   "bundle": "com.mystyle.purelive.liu",
+   "date": "2026-12-30T18:26:05Z",
+   "minOS": "15.0",
+   "name": "纯粹直播",
+   "stamp": [
+    71345809,
+    "2026-12-30T17:24:58Z",
+    "2026-12-30T18:26:05Z"
+   ],
+   "version": "6.1.2"
+  },
+  "https://github.com/wzgrx/PureLive/releases/download/v6.1.2/PureLive-6.1.2-6103-ios-unsigned.ipa": {
+   "bundle": "com.mystyle.purelive.liu",
+   "date": "2026-12-30T18:26:15Z",
+   "minOS": "15.0",
+   "name": "纯粹直播",
+   "stamp": [
+    71025006,
+    "2026-12-30T17:24:58Z",
+    "2026-12-30T18:26:15Z"
+   ],
+   "version": "6.1.2"
+  },
+  "https://github.com/wzgrx/PureLive/releases/download/v6.1.3/PureLive-6.1.3-6104-ios-trollstore.ipa": {
+   "bundle": "com.mystyle.purelive.liu",
+   "date": "2026-12-31T05:35:33Z",
+   "minOS": "15.0",
+   "name": "纯粹直播",
+   "stamp": [
+    71362504,
+    "2026-12-31T05:24:15Z",
+    "2026-12-31T05:35:33Z"
+   ],
+   "version": "6.1.3"
+  },
+  "https://github.com/wzgrx/PureLive/releases/download/v6.1.3/PureLive-6.1.3-6104-ios-unsigned.ipa": {
+   "bundle": "com.mystyle.purelive.liu",
+   "date": "2026-12-31T05:35:28Z",
+   "minOS": "15.0",
+   "name": "纯粹直播",
+   "stamp": [
+    71041706,
+    "2026-12-31T05:24:15Z",
+    "2026-12-31T05:35:28Z"
+   ],
+   "version": "6.1.3"
+  },
+  "https://github.com/wzgrx/PureLive/releases/download/v6.1.4/PureLive-6.1.4-6105-ios-trollstore.ipa": {
+   "bundle": "com.mystyle.purelive.liu",
+   "date": "2026-12-31T16:07:35Z",
+   "minOS": "15.0",
+   "name": "纯粹直播",
+   "stamp": [
+    71381334,
+    "2026-12-31T15:19:41Z",
+    "2026-12-31T16:07:35Z"
+   ],
+   "version": "6.1.4"
+  },
+  "https://github.com/wzgrx/PureLive/releases/download/v6.1.4/PureLive-6.1.4-6105-ios-unsigned.ipa": {
+   "bundle": "com.mystyle.purelive.liu",
+   "date": "2026-12-31T16:07:35Z",
+   "minOS": "15.0",
+   "name": "纯粹直播",
+   "stamp": [
+    71060543,
+    "2026-12-31T15:19:41Z",
+    "2026-12-31T16:07:35Z"
+   ],
+   "version": "6.1.4"
+  },
   "https://github.com/xiaosu19/QQ-Zone-Restore-Archive/releases/download/nightly/QzoneArchive-nightly-ios-arm64-unsigned.ipa": {
    "bundle": "top.ehre.qzonearchive",
    "date": "2026-10-10T05:18:22Z",
@@ -17697,6 +18285,30 @@
     17543972,
     "2026-12-30T11:14:51Z",
     "2026-12-30T10:58:25Z"
+   ],
+   "version": "0.1.0"
+  },
+  "https://github.com/xinzhihong-ship-it/lx-music-desktop-enhanced/releases/download/v0.1.0-native.13/LX-Music-0.1.0-ios-unsigned.ipa": {
+   "bundle": "lx.music.mobile",
+   "date": "2026-12-31T01:44:28Z",
+   "minOS": "15.0",
+   "name": "LX Music",
+   "stamp": [
+    17583615,
+    "2026-12-31T01:44:28Z",
+    "2026-12-31T00:53:58Z"
+   ],
+   "version": "0.1.0"
+  },
+  "https://github.com/xinzhihong-ship-it/lx-music-desktop-enhanced/releases/download/v0.1.0-native.14/LX-Music-0.1.0-ios-unsigned.ipa": {
+   "bundle": "lx.music.mobile",
+   "date": "2026-12-31T16:35:04Z",
+   "minOS": "15.0",
+   "name": "LX Music",
+   "stamp": [
+    17628256,
+    "2026-12-31T16:35:04Z",
+    "2026-12-31T16:16:40Z"
    ],
    "version": "0.1.0"
   },
@@ -17904,6 +18516,18 @@
    ],
    "version": "0.5.0"
   },
+  "https://github.com/ybblab/DD-Remote/releases/download/v0.5.1/DD-Remote-Controller-0.5.1-ios.ipa": {
+   "bundle": "com.ybblab.ddremote.controller",
+   "date": "2026-12-31T01:37:38Z",
+   "minOS": "16.0",
+   "name": "DD-Remote",
+   "stamp": [
+    10852617,
+    "2026-12-31T01:37:38Z",
+    "2026-12-31T01:37:06Z"
+   ],
+   "version": "0.5.1"
+  },
   "https://github.com/yc2334756386-tech/Dou-Lite/releases/download/v0.22.6/DouGlass-0.22.6-unsigned.ipa": {
    "bundle": "io.github.yc2334756386.douglass",
    "date": "2026-12-17T17:36:30Z",
@@ -17951,6 +18575,18 @@
     "2026-12-21T05:01:59Z"
    ],
    "version": "0.24.2"
+  },
+  "https://github.com/yc2334756386-tech/Dou-Lite/releases/download/v0.25.0/DouGlass-0.25.0-unsigned.ipa": {
+   "bundle": "io.github.yc2334756386.douglass",
+   "date": "2026-12-31T08:34:10Z",
+   "minOS": "18.0",
+   "name": "Dou Lite",
+   "stamp": [
+    13759265,
+    "2026-12-31T08:34:10Z",
+    "2026-12-31T08:34:07Z"
+   ],
+   "version": "0.25.0"
   },
   "https://github.com/yc2334756386-tech/DouGlass/releases/download/v0.21.24/DouGlass-0.21.24-unsigned.ipa": {
    "bundle": "io.github.yc2334756386.douglass",
